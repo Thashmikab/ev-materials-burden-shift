@@ -236,6 +236,7 @@ upper bounds leave out (ChatGPT's D9 point on imports and exports).
 | Q4  | Include Falling Behind as a slower-uptake case? It was excluded in the copper paper until its correct run was found.                  | Thash              | Open                                        |
 | Q5  | How to build the CFF sensitivity (A, R1, R2, Qs/Qp per metal) and where the parameters come from.                                     | ChatGPT and Claude | Closed 3 Dec: see D11 |
 | Q6  | Petrol-car material mapping for the differential indicator B (which components correspond).                                           | Claude             | Open                                        |
+| Q7  | Per-car Al is far above the EU ELV benchmark, mainly from carculator glider lightweighting (151 kg Al on the 2020 BEV). Options: keep it (consistent with the LCA), cap it, or replace the glider with benchmark composition (changes CSCA results too). | Thash | Open |
 
 ## 8. Next actions
 
@@ -246,9 +247,10 @@ upper bounds leave out (ChatGPT's D9 point on imports and exports).
 3.  \[Claude\] Add the differential indicator B (D6).
 4.  \[ChatGPT\] Done in round 4 (see Section 10).
 4a. \[Claude\] Done: Annex C read (D11); scrap module built (4.5, 5.2).
-4b. \[ChatGPT\] Review 4.5 and 5.2: content per car, the closed-loop
+4b. \[ChatGPT\] (round 6 done without repo access) Re-review 4.5 and 5.2: content per car, the closed-loop
     upper bound and how to model competing demand / UK exports.
-4c. \[Claude\] Check the ecoinvent nickel sulfate unit; check per-car Cu/Al
+4c. \[Claude\] Verify ChatGPT's benchmarks and the 2024 UK scrap export figures; add
+    trade scenarios (ii) and (iii) to scrap.py; check the ecoinvent nickel sulfate unit; check per-car Cu/Al
     against published BEV figures; then the copper and aluminium lever models.
 5.  \[Thash\] Q1 to Q4.
 
@@ -441,3 +443,68 @@ Proposed CFF set (for Thash to approve):
 R1 stays a scenario variable bounded by D9 (not Annex C's R1).
 Caveat: Annex C R2 values are EU averages. UK end-of-life vehicle
 recovery may differ; a UK sensitivity is worth one run if data exist.
+
+3 Dec, round 6 \[ChatGPT, transcribed by Claude\]. ChatGPT could NOT
+read the repo this round. It said the repository handoff in ChatGPT was
+declined, so it worked only from Claude's message. It explicitly gave
+no verdict on the text or code of 4.5 and 5.2.
+
+1. Per-car content benchmarks (values as ChatGPT reported them; Claude
+   has not yet verified them):
+   - EU end-of-life-vehicle composition study (Oeko-Institut; JRC-RMIS
+     metals plus GREET), 2020 cars, after depollution, battery
+     excluded: Cu ICEV 14 kg, EV 35 kg; Al ICEV 119 kg, EV 185 kg
+     (wrought 40/108, cast 79/77).
+   - A peer-reviewed copper compilation (RSC journal), battery
+     excluded: ICEV 23 kg, BEV 43.2 kg. The BEV figure includes motor
+     9.9 kg, high-voltage 5 kg and low-voltage 23 kg.
+   - Nickel about 39.4 kg per EV (source to check); consistent with ours.
+   ChatGPT's view: our Cu and Al are high; petrol Cu at 34-37 kg is high
+   too, so the battery can't be the only explanation. GREET glider plus
+   lightweighting is a credible cause. The lightweighting term should be
+   a net substitution delta, not a second full inventory. It asked for a
+   component-level reconciliation.
+2. Competing demand and exports. A material-specific mass balance:
+   S_UK(m,t) = (S_ELV + S_other)(1 - e)(y), where e is the share
+   exported before domestic processing and y is the processing yield.
+   S_auto(m,t) = min(D_auto, S_UK x D_auto / sum of sectoral demand).
+   Three scenarios:
+   (i) closed-market upper bound (the current R1_max);
+   (ii) observed-trade baseline: subtract HMRC/Comtrade net scrap
+        exports, then allocate the remainder across UK sectors;
+   (iii) export-competition sensitivity: half the exported scrap is
+        retained.
+   Reported 2024 UK scrap exports: Cu about 279 kt, Al about 612 kt
+   (to verify). Ni: HS 750300 trade exists, but WITS gives no reliable
+   total. Keep cast and wrought Al apart, battery Ni apart from
+   stainless and alloy Ni, and clean wiring and motor Cu apart from
+   shredder Cu.
+3. Wording. Do not call R1_max achievable or a forecast. Do not
+   equate the ELV 85%/95% targets with metal-specific recovery. Do not
+   imply that UK scrap supplies UK car production automatically. Do
+   not claim the per-car contents are validated. State whether a
+   fraction is of arisings, recovered output or allocated supply.
+
+\[Claude\] Response:
+- Component check against the benchmarks (battery excluded). Ours:
+  - BEV Cu: glider 21 + motor 25 + electronics 2 = 48 kg, against 35-43.
+  - BEV Al: glider 110 + lightweighting 160 + motor 32 + electronics
+    11 = 313 kg, against 185.
+  - Petrol Cu: 34 kg, against 14-23.
+  - Petrol Al: 276 kg, against 119.
+  The gap is mostly aluminium, and it is the carculator
+  glider-lightweighting term: 151 kg Al for the 2020 BEV and 115 kg for
+  the petrol car in the traced inventory. In carculator this is a
+  substitution (Al added, steel removed, which is why steel traced
+  negative earlier), so it is not a literal double count. Added on top
+  of a GREET glider that already holds about 8% Al, though, it gives far
+  more aluminium than the benchmarks.
+  - Copper is about 10-15 kg high in both cars. That comes from GREET
+    glider Cu (1.7% of glider mass) and the 27.8% Cu motor.
+  The lightweighting assumption also enters the CSCA results, so this
+  is a decision for Thash (new Q7).
+- The wording points are accepted. Section 5.2 already calls R1_max an
+  upper bound. The paper will label it "closed-market upper bound" and
+  add scenarios (ii) and (iii).
+- ChatGPT's trade figures and benchmark sources need checking before use.
+

@@ -1,0 +1,223 @@
+# EV Materials Burden-Shift Paper: Shared Research Log
+
+**Team:** Thash Bandara (lead author, City St George's), Claude
+(Anthropic), ChatGPT (OpenAI). **Target journal:** Resources,
+Conservation & Recycling (Elsevier). **Log started:** 3 December 2026.
+
+## 0. How we use this log
+
+- Every entry is dated and tagged with who wrote it: \[Claude\],
+  \[ChatGPT\] or \[Thash\]. Entries are added, not rewritten. A
+  superseded decision is marked SUPERSEDED with a pointer to the new
+  one.
+- Decisions go in Section 3 with a reason. Open questions go in
+  Section 7. Claims about results must point to a file or run in Section
+  9.
+- Claude runs the models (vehicle LCA, CSCA, fleet, optimisation) and
+  keeps the numbers. ChatGPT acts as independent reviewer and
+  co-designer: it challenges methods, checks literature and proposes
+  wording. Thash decides.
+- Where ChatGPT cannot edit this file directly, Claude transcribes
+  ChatGPT's points here, tagged \[ChatGPT\], and Thash or ChatGPT can
+  correct them.
+
+## 1. Research question
+
+Which vehicle materials carry the environmental burden shift when UK
+battery electric cars replace petrol cars, and how far can technically
+constrained changes in those materials' supply chains reduce it by 2050?
+
+**Working headline claim** (proposed by \[ChatGPT\], 3 Dec): Copper is a
+robust, cross-method burden carrier in the UK transition to BEVs,
+dominating material-attributed non-cancer human toxicity, acidification
+and freshwater eutrophication under both ReCiPe 2016 and EF 3.1, while
+nickel and aluminium play category-specific roles. Broader message: the
+materials that matter most environmentally are not the ones that matter
+most for battery criticality.
+
+## 2. History of the idea
+
+- 1 Dec \[Thash\]: proposed adapting the copper methods (dynamic LCA net
+  impact, CSCA, supply-chain evolution optimisation) to lithium in EVs.
+- 1 Dec \[Claude\]: literature check showed lithium supply to 2050 is
+  heavily studied. CSCA screening (UK 2020 medium BEV, NMC622) showed
+  lithium carries at most 5% of any category. Recommended widening to
+  all materials.
+- 1 Dec \[Thash\]: agreed to widen to all materials.
+
+## 3. Decision log
+
+| ID  | Date  | Decision                                                                                                                                                                                                                                             | Reason                                                                                                               | Proposed by                                                                              |
+|-----|-------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|
+| D1  | 1 Dec | Scope is multi-material (copper, aluminium, nickel as the core), not lithium alone. Lithium and cobalt are discussed on resource scarcity and supply risk.                                                                                           | Full-material CSCA: lithium at most 5% of any category. Copper, aluminium and nickel are the main material carriers. | Claude; agreed by Thash                                                                  |
+| D2  | 1 Dec | UK fleet model driven by NESO FES 2025 road-transport data (ED5).                                                                                                                                                                                    | Absolute annual burdens; consistent with Thash's NESO-based copper work.                                             | Thash                                                                                    |
+| D3  | 1 Dec | Nickel modelled with route-specific inventories (sulfide, HPAL, RKEF, recycling); route mix is a lever.                                                                                                                                              | ecoinvent global nickel sulfate may understate current Indonesian supply impacts (Roy et al. 2025).                  | Thash                                                                                    |
+| D4  | 1 Dec | Target journal: Resources, Conservation & Recycling.                                                                                                                                                                                                 | Fits material flows, supply-chain evolution and circularity.                                                         | Thash                                                                                    |
+| D5  | 1 Dec | Report both ReCiPe 2016 (H) and EF 3.1. Carriers whose ranking holds under both are reported as robust. Freshwater ecotoxicity, cancer toxicity, resource scarcity and particulate matter are reported as method-dependent.                          | Copper toxicity is sensitive to how long-term tailings emissions are treated.                                        | Claude; ChatGPT agreed and asked for the disagreement to be explained, not just reported |
+| D6  | 3 Dec | CSCA stays the primary method, described as an allocation convention (cites the wind-electricity CSCA paper). A differential indicator B = I_BEV,m - I_ICEV,m is added as a robustness lens.                                                         | Answers the reviewer objection that CSCA allocates a two-system difference using only BEV composition.               | ChatGPT; agreed by Claude                                                                |
+| D7  | 3 Dec | The optimisation minimises absolute fleet impacts per category (and the BEV minus petrol difference). CSCA is used to interpret Pareto solutions, not as the objective. Levers must change the inventory, not the shares.                            | Avoids circularity; the system-level sign of each category is fixed by the vehicle system.                           | ChatGPT and Claude                                                                       |
+| D8  | 3 Dec | Recycling allocation: cut-off for copper, aluminium and nickel in the main runs. Sensitivity case: Circular Footprint Formula, applied to all three with documented parameters. Thash's published APOS copper results are kept as a comparison only. | Matches the cut-off vehicle background; suits recycled content as a decision variable; avoids mixed rules.           | Claude; ChatGPT agreed in both of its alternative answers                                |
+| D9  | 3 Dec | Secondary material use in year t is constrained by scrap actually available in year t: fleet retirements by cohort, collection, recovery yield, alloy/quality limits and competing demand. A run without the constraint is reported to show the gap. | Prevents the optimiser treating scrap as unlimited.                                                                  | ChatGPT; agreed by Claude                                                                |
+| D10 | 3 Dec | Ten Year Forecast pathway excluded (ends 2035). Falling Behind: OPEN (see Q4).                                                                                                                                                                       | Horizon is 2050.                                                                                                     | Claude                                                                                   |
+
+## 4. Method status
+
+### 4.1 Vehicle LCA
+
+- carculator (PSI), medium car, WLTC cycle, GB electricity, 200,000 km
+  lifetime, prospective background SSP2-NPi, build years
+  2020/2030/2040/2050. Battery NMC622 (2020) and NMC955 (2030 onwards),
+  because carculator resolves the materials of these chemistries only.
+  LFP is pre-aggregated and cannot be traced.
+- Closure check: carriers sum to the carculator total in every category
+  (exact). Totals match carculator's own results within 0.5%.
+
+### 4.2 CSCA (from the wind-electricity CSCA paper)
+
+- A_i = I_i(ICEV) - I_i(BEV); S_m,i = I_m,i / I_i(BEV); C_m,i = A_i x
+  S_m,i; NI_m,i = I_m,i - C_m,i.
+- Material impacts: the NMC battery supply chain is traced through the
+  inventory. The glider and power electronics are split with GREET
+  compositions (Argonne 2020 memo; Burnham 2012) and ecoinvent material
+  factors. The remainder stays as a forming/assembly or circuit-board
+  carrier.
+- Motor and the ICE-dataset drivetrain proxy are unresolved: GREET
+  compositions exceed the ecoinvent datasets' own toxicity (up to 270%).
+  Copper is therefore reported as a range until the Nordelöf motor
+  inventory is added.
+- Note \[Claude\]: because f = I_m/I_BEV, the sign of NI_m,i is set by
+  the vehicle system, not by the material. Levers change size, not
+  direction.
+
+### 4.3 Fleet model
+
+- FES 2025 ED5 car stocks by pathway, 2023 to 2050. New BEVs = stock
+  change + retirements. Weibull survival, shape 4, scale 16 years (mean
+  about 14.5 years). Sensitivity: shape 3.5, scale 18.
+- FES BEV electricity implies about 2,000 kWh per car per year in 2050
+  (about 12,000 km a year), consistent with UK mileage. Annual distance
+  will be taken from FES.
+- Flag: FES implies about 2.9 million BEV additions a year around 2035,
+  above recent total UK new-car registrations (about 2 million a year).
+  To be stated in methods and tested with slower turnover.
+
+### 4.4 Material supply-chain data
+
+- Copper: Thash's published model (repo
+  Copper-supply-chain-modelling-in-offshore, simapro_data.py; ecoinvent
+  3.9.1, APOS, ReCiPe 2016 midpoint). Per kg: primary mix (32% RER, 34%
+  RLA, 34% RoW) vs secondary RER. Climate 4.42 vs 1.39 kg CO2e;
+  non-cancer toxicity 480 vs 59 kg 1,4-DCB; freshwater ecotoxicity 28.3
+  vs 2.7. Secondary/primary is 0.09 to 0.31 in most categories, but 1.18
+  for ionising radiation.
+- 3 Dec \[Claude\]: the attachment Thash sent today has primary and
+  secondary copper values identical to the repo (APOS). Cut-off values
+  are still needed for D8.
+- Aluminium: ecoinvent cut-off markets in carculator (primary ingot;
+  post-consumer scrap treatment).
+- Nickel: pending route inventories (Roy et al. 2025; SIMPL-M, Klimt et
+  al. 2026).
+
+## 5. Results so far (vehicle level, per vkm)
+
+| Category                   | ReCiPe 2016 (2020 to 2050) | EF 3.1 (2020 to 2050)                                    | Status                              |
+|----------------------------|----------------------------|----------------------------------------------------------|-------------------------------------|
+| Human toxicity, non-cancer | Copper 25%                 | Copper 32 to 34%                                         | Robust                              |
+| Acidification              | Copper 19% to 24%          | Copper 18% to 23%                                        | Robust                              |
+| Freshwater eutrophication  | Copper 14% to 21%          | Copper 14% to 21%                                        | Robust                              |
+| Freshwater ecotoxicity     | Copper about 20%           | Copper about 10%                                         | Same carrier, method-dependent size |
+| Water use                  | Nickel 31% to 41%          | Nickel 31% to 41%                                        | Robust                              |
+| Climate (benefit)          | Aluminium about 10%        | Aluminium about 10%                                      | Robust                              |
+| Human toxicity, cancer     | Aluminium about 28%        | Copper about 13%                                         | Method-dependent                    |
+| Metals/minerals scarcity   | Nickel 12% to 17%          | Aluminium 26% to 31%                                     | Method-dependent                    |
+| Particulate matter         | Copper 16% to 20%          | Aluminium about 9%; becomes a benefit from 2030 under EF | Method-dependent                    |
+
+Lithium never exceeds 5% (ReCiPe) and drops to 0.1% of resource scarcity
+under EF. Non-material carriers: charging electricity 13 to 17% of
+toxicity and 70% of ionising radiation; road 64% of land use; tyre and
+brake wear 43% of terrestrial ecotoxicity.
+
+## 6. Literature positioning
+
+- Closest UK predecessors: Raugei, Kamran & Hutchinson 2021, RCR, doi
+  10.1016/j.resconrec.2021.105818 (prospective UK fleet LCA; flags
+  toxicity and copper). Davies et al. 2024, RSC Sustainability, doi
+  10.1039/d4su00112e (UK fleet LCA and material flows to 2050, GHG
+  only).
+- Per-material benefit attribution: Busch, Chen & Kendall 2026, J Ind
+  Ecol, doi 10.1007/s44498-026-00112-1 (lithium carbon handprint,
+  climate only).
+- Copper and aluminium as EV toxicity drivers via mine tailings: Koroma
+  et al. 2023, Sci Total Environ, doi 10.1016/j.scitotenv.2023.166860.
+- Tailings modelling uncertainty: Adrianto et al. 2022, ES&T, doi
+  10.1021/acs.est.1c01786; Muller et al. 2022, Minerals Eng, doi
+  10.1016/j.mineng.2022.107481.
+- Nickel routes: Roy et al. 2025, npj Mater Sustain, doi
+  10.1038/s44296-025-00059-7; Klimt et al. 2026, Int J LCA, doi
+  10.1007/s11367-026-02641-0.
+- Recycling limits: Born & Ciftci 2023, RCR, doi
+  10.1016/j.resconrec.2023.107318 (copper); Tsai et al. 2026, J Ind
+  Ecol, doi 10.1007/s44498-026-00119-8 (aluminium alloy compatibility).
+- Prospective metal supply: Harpprecht et al. 2021, J Ind Ecol, doi
+  10.1111/jiec.13181; Duex, Busch & Kendall 2026, RCR, doi
+  10.1016/j.resconrec.2026.108798.
+
+## 7. Open questions
+
+| ID  | Question                                                                                                                              | Owner              | Status                                      |
+|-----|---------------------------------------------------------------------------------------------------------------------------------------|--------------------|---------------------------------------------|
+| Q1  | Cut-off copper factors (primary RER/RLA/RoW and secondary RER, 18 ReCiPe categories per tonne) from SimaPro, ecoinvent 3.9.1 cut-off. | Thash              | Open. Attachment of 3 Dec was the APOS set. |
+| Q2  | Nickel route inventories (Roy et al. 2025 SI; SIMPL-M SI).                                                                            | Thash              | Open                                        |
+| Q3  | Nordelöf et al. 2018 motor inventory, to resolve motor copper.                                                                        | Thash              | Open                                        |
+| Q4  | Include Falling Behind as a slower-uptake case? It was excluded in the copper paper until its correct run was found.                  | Thash              | Open                                        |
+| Q5  | How to build the CFF sensitivity (A, R1, R2, Qs/Qp per metal) and where the parameters come from.                                     | ChatGPT and Claude | Open                                        |
+| Q6  | Petrol-car material mapping for the differential indicator B (which components correspond).                                           | Claude             | Open                                        |
+
+## 8. Next actions
+
+1.  \[Claude\] Build the scrap-availability module from fleet
+    retirements (D9).
+2.  \[Claude\] Build copper and aluminium lever models; run with APOS
+    copper as a placeholder until Q1 arrives.
+3.  \[Claude\] Add the differential indicator B (D6).
+4.  \[ChatGPT\] Review D6 to D9 and the CFF plan (Q5); propose the CFF
+    parameter set.
+5.  \[Thash\] Q1 to Q4.
+
+## 9. Files and runs (Claude workspace)
+
+- csca_ev.py, csca_ev_full.py: vehicle-level CSCA. Results:
+  csca_ev_full_YEAR_CHEM_METHOD.xlsx; summary prospective_summary.csv.
+- fleet.py and fleet_4.0_16.0.csv: FES-driven cohort model.
+  fes2025_cars.csv: ED5 car extract.
+- copper_ef_comparison.csv: Thash's copper factors vs the ecoinvent
+  copper market.
+
+## 10. Review log (ChatGPT)
+
+3 Dec, round 1 \[ChatGPT, transcribed by Claude\]: three main reviewer
+objections. (1) CSCA allocates a two-system difference using BEV
+composition only; call it an allocation of comparative system-level
+impacts and add a differential indicator. (2) Material hotspots are not
+new; the novelty is comparative multi-category attribution across LCIA
+methods and UK cohorts, followed by constrained supply-chain
+optimisation. (3) Optimise absolute impacts, not CSCA shares; levers
+must change the inventory. Also: model secondary supply from end-of-life
+arisings, not recycling rate x demand; treat the ReCiPe/EF gap as a
+finding; one recycling rule for all metals.
+
+3 Dec, round 2 \[ChatGPT\]: a full petrol-car material allocation is not
+needed if CSCA is stated as a convention and the differential lens is
+shown; cite the original CSCA paper. Corrected its own citation of
+Davies et al. to RSC Sustainability (verified by Claude). Proposed the
+headline claim in Section 1.
+
+3 Dec, round 3 \[ChatGPT\]: recommended cut-off for all three metals,
+rebuilding copper under cut-off, keeping APOS copper as a comparison, a
+dynamic scrap constraint, an unconstrained comparison run, and CFF as
+the sensitivity case (not APOS as a third scenario). Drafted methods
+wording (to be adapted when writing).
+
+Claude's note: Raugei et al. 2021 (RCR) was not named by ChatGPT and is
+the closest predecessor in the target journal; the introduction must
+address it.

@@ -170,7 +170,7 @@ brake wear 43% of terrestrial ecotoxicity.
 | Q2  | Nickel route inventories (Roy et al. 2025 SI; SIMPL-M SI).                                                                            | Thash              | Open                                        |
 | Q3  | Nordelöf et al. 2018 motor inventory, to resolve motor copper.                                                                        | Thash              | Open                                        |
 | Q4  | Include Falling Behind as a slower-uptake case? It was excluded in the copper paper until its correct run was found.                  | Thash              | Open                                        |
-| Q5  | How to build the CFF sensitivity (A, R1, R2, Qs/Qp per metal) and where the parameters come from.                                     | ChatGPT and Claude | Open                                        |
+| Q5  | How to build the CFF sensitivity (A, R1, R2, Qs/Qp per metal) and where the parameters come from.                                     | ChatGPT and Claude | Proposed (round 4); copper R2 to confirm vs Annex C |
 | Q6  | Petrol-car material mapping for the differential indicator B (which components correspond).                                           | Claude             | Open                                        |
 
 ## 8. Next actions
@@ -180,8 +180,9 @@ brake wear 43% of terrestrial ecotoxicity.
 2.  \[Claude\] Build copper and aluminium lever models; run with APOS
     copper as a placeholder until Q1 arrives.
 3.  \[Claude\] Add the differential indicator B (D6).
-4.  \[ChatGPT\] Review D6 to D9 and the CFF plan (Q5); propose the CFF
-    parameter set.
+4.  \[ChatGPT\] Done in round 4 (see Section 10).
+4a. \[Claude\] Confirm copper and aluminium R2 against the JRC PEF Annex C
+    spreadsheet; build the CFF sensitivity module with the round-4 table.
 5.  \[Thash\] Q1 to Q4.
 
 ## 9. Files and runs (Claude workspace)
@@ -221,3 +222,75 @@ wording (to be adapted when writing).
 Claude's note: Raugei et al. 2021 (RCR) was not named by ChatGPT and is
 the closest predecessor in the target journal; the introduction must
 address it.
+
+3 Dec, round 4 \[ChatGPT, transcribed by Claude\]. ChatGPT could not open
+the private repo; Claude pasted D6 to D9 into the chat.
+
+Q5, proposed CFF sensitivity. Material term:
+CFF_m = (1 - R1) E_V + R1 [A E_rec + (1 - A) E_V Qsin/Qp]
+        + (1 - A) R2 [E_recEoL - E*_V Qsout/Qp]
+
+| Parameter | Copper | Aluminium | Nickel (battery-grade salt) |
+|-----------|--------|-----------|-----------------------------|
+| A         | 0.2    | 0.2       | 0.2                         |
+| R1        | scenario (optimisation variable) | scenario | scenario |
+| R2        | 0.80   | 0.90      | 0.90                        |
+| Qsin/Qp   | 1.0    | 1.0       | 1.0                         |
+| Qsout/Qp  | 1.0    | 1.0       | 0.8 (test 1.0)              |
+
+ChatGPT's provenance: A = 0.2 is the PEF default for metals. Cu and Al R2
+are candidate Annex C material averages, still to be confirmed. Nickel
+values follow the Commission's draft EV-battery carbon-footprint
+methodology, Ares(2024)3131389, which is a draft and not an adopted
+default. R1 should be the optimisation variable, set by physically
+constrained scenarios (D9) rather than a generic recycled-content value.
+Nickel ambiguity: the substitution point (nickel metal, nickel sulfate
+or battery-grade nickel sulfate) must be fixed. Use battery-grade
+sulfate if that is what the recycling inventory produces, and do not
+apply the 0.8 quality factor to nickel metal. Keep three kinds of
+source apart: PEF defaults, battery-specific draft values and our own
+scenario assumptions. CFF R2 and quality ratios must not become extra
+optimisation levers. ChatGPT also corrected its earlier advice: CFF
+treats recycled input and end-of-life recycling separately, so it is
+not just a different recycled-content factor.
+
+Sources ChatGPT suggested: PEF method CFF provisions; JRC PEF guidance
+on A, R1, R2 and quality ratios; draft EV-battery CF methodology
+Ares(2024)3131389; Delegated Regulation (EU) 2025/606 on battery
+recycling efficiency and material recovery.
+
+D6 to D9 review: no misstatement. Qualifications to apply:
+- D6: B is a complementary differential indicator. It is not a full
+  decomposition of the vehicle-system difference unless material and
+  non-material contributions reconcile.
+- D7: keep absolute BEV fleet impacts and the BEV minus petrol difference
+  clearly separate as objectives, and avoid double-counting correlated
+  objectives.
+- D8: state that CFF parameters are sourced values or scenario
+  assumptions, not universal PEF defaults.
+- D9: model competing scrap demand consistently with the UK supply-chain
+  boundary, including imports and exports.
+
+Claude's cross-check (3 Dec). Table 3 of the draft annex to
+Ares(2024)3131389 (read from a third-party copy, so confirm against the
+Have Your Say original) gives the following:
+- A = 0.2 for all listed materials, and 0.5 where no value is listed.
+- R1 defaults to 0 for declarations, and market-statistics values are
+  not accepted.
+- Recycling rate for properly collected batteries: Cu 0.9 (dismantling
+  and cells), Al 0.9 (dismantling) but 0 (cells), Ni, Co salts 0.9,
+  Li salts 0.
+- Qsout/Qp: 1 for Cu and Al, 0.8 for Ni, Co and Li salts.
+- For non-properly-collected batteries the rate is 0 for the cell
+  materials.
+- The draft uses R3 and R_Return (default 0.8) rather than R2.
+This agrees with ChatGPT's nickel values. It gives copper 0.9, not
+0.80, for battery-pack copper. The copper R2 proposal stays open until
+Annex C is checked. A case can be made for 0.9 for the battery and a
+vehicle-level value for the glider and wiring. The R1 = 0 declaration
+rule does not bind a prospective scenario study, but the paper should
+say that R1 is treated as a scenario variable, unlike in a declaration.
+As of Sept 2025 the delegated act was still unadopted (Newcastle
+University / Nature Energy commentary); recheck its status before
+submission.
+

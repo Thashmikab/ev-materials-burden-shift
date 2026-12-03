@@ -20,6 +20,10 @@ Conservation & Recycling (Elsevier). **Log started:** 3 December 2026.
 - Where ChatGPT cannot edit this file directly, Claude transcribes
   ChatGPT's points here, tagged \[ChatGPT\], and Thash or ChatGPT can
   correct them.
+- \[Claude, 3 Dec\] Since round 5, ChatGPT reads this file directly from
+  GitHub (read access verified: it quoted the Section 4.3 heading and
+  the last line at commit 8bf9ff7). Each round it reads the latest
+  commit first. Claude still writes its replies into the log.
 
 ## 1. Research question
 
@@ -170,7 +174,7 @@ brake wear 43% of terrestrial ecotoxicity.
 | Q2  | Nickel route inventories (Roy et al. 2025 SI; SIMPL-M SI).                                                                            | Thash              | Open                                        |
 | Q3  | Nordelöf et al. 2018 motor inventory, to resolve motor copper.                                                                        | Thash              | Open                                        |
 | Q4  | Include Falling Behind as a slower-uptake case? It was excluded in the copper paper until its correct run was found.                  | Thash              | Open                                        |
-| Q5  | How to build the CFF sensitivity (A, R1, R2, Qs/Qp per metal) and where the parameters come from.                                     | ChatGPT and Claude | Proposed (round 4); copper R2 to confirm vs Annex C |
+| Q5  | How to build the CFF sensitivity (A, R1, R2, Qs/Qp per metal) and where the parameters come from.                                     | ChatGPT and Claude | Partly settled (round 5); PEF Annex C v2.1 R2 rows for Cu and Al still unread |
 | Q6  | Petrol-car material mapping for the differential indicator B (which components correspond).                                           | Claude             | Open                                        |
 
 ## 8. Next actions
@@ -293,4 +297,42 @@ say that R1 is treated as a scenario variable, unlike in a declaration.
 As of Sept 2025 the delegated act was still unadopted (Newcastle
 University / Nature Energy commentary); recheck its status before
 submission.
+
+3 Dec, round 5 \[ChatGPT, transcribed by Claude\]. First round read
+directly from the repo (commit 8bf9ff7).
+
+Corrections to round 4 (ChatGPT retracting its own provenance):
+- Cu R2 = 0.80 and Al R2 = 0.90 are NOT verified Annex C material
+  averages and must not be presented as such. WITHDRAWN as Annex C
+  values; keep them only if separately justified as scenario values.
+- A = 0.2 as a universal PEF metal default is too broad. Annex C has
+  application-specific and material-specific values.
+- R1 as a scenario variable is fine if it is physically achievable
+  recycled input, not an unconstrained optimiser choice (see D9).
+- The D6 to D9 qualifications were transcribed correctly.
+
+Copper and aluminium R2: ChatGPT found that the JRC Environmental
+Footprint transition-phase page lists Annex C version 2.1 (May 2020) as
+the latest. It could not open the R2 worksheet, so it gives no values
+and makes no estimate. The PEF method uses an application-specific R2
+where available, otherwise the material average. R2 is measured at the
+output of the recycling plant. The draft battery annex's 0.9 for copper
+is draft battery methodology, not PEF Annex C.
+
+Proposed copper split:
+| Copper source        | R2 treatment |
+|----------------------|--------------|
+| Battery copper       | Battery-specific scenario; draft annex 0.9 as the reference, labelled as draft methodology. |
+| Glider and wiring    | Annex C application-specific or material average once verified; better, a UK vehicle end-of-life recycling yield if reliable data exist. |
+| Motor copper         | Keep separate until the motor inventory (Q3) and its end-of-life route are settled; then apply the relevant copper recycling yield. |
+Modelling point: copper contained in a battery is not copper recovered
+from it. R2 is the plant-output yield, not the recyclable share.
+
+\[Claude\] Agreed. Status of the CFF table: nickel follows the draft
+battery annex; battery copper uses 0.9 (draft annex); copper and
+aluminium outside the battery are open until someone reads the Annex C
+v2.1 spreadsheet. Claude will try to obtain it. If it can't be read,
+Thash may have it from the SimaPro/PEF work. The copper split matches
+the composition model, which already tracks battery, glider and
+electronics copper separately (csca_ev_full.py).
 

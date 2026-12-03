@@ -1,0 +1,285 @@
+powertrain,year,parameter,value
+BEV,2020,average passenger mass,75.0
+BEV,2020,battery BoP mass,120.00000762939453
+BEV,2020,battery cell mass,280.0
+BEV,2020,battery cell mass share,0.699999988079071
+BEV,2020,"battery cell mass share, LFP",0.800000011920929
+BEV,2020,"battery cell mass share, Li-O2",0.699999988079071
+BEV,2020,"battery cell mass share, Li-S",0.699999988079071
+BEV,2020,"battery cell mass share, NCA",0.699999988079071
+BEV,2020,"battery cell mass share, NMC-111",0.699999988079071
+BEV,2020,"battery cell mass share, NMC-523",0.699999988079071
+BEV,2020,"battery cell mass share, NMC-622",0.699999988079071
+BEV,2020,"battery cell mass share, NMC-811",0.699999988079071
+BEV,2020,"battery cell mass share, NMC-955",0.699999988079071
+BEV,2020,"battery cell mass share, SiB",0.699999988079071
+BEV,2020,battery lifetime kilometers,200000.0
+BEV,2020,cargo mass,20.0
+BEV,2020,charger mass,5.960869789123535
+BEV,2020,converter mass,4.470652103424072
+BEV,2020,curb mass,1764.139892578125
+BEV,2020,driving mass,1904.139892578125
+BEV,2020,electric engine mass,89.91337585449219
+BEV,2020,electric fixed mass,19.34782600402832
+BEV,2020,electric mass per power,0.5
+BEV,2020,energy battery mass,400.0
+BEV,2020,glider base mass,1350.0
+BEV,2020,inverter mass,8.941304206848145
+BEV,2020,kilometers per year,12000.0
+BEV,2020,lifetime,16.66666603088379
+BEV,2020,lifetime kilometers,200000.0
+BEV,2020,power distribution unit mass,3.9739129543304443
+BEV,2020,power to mass ratio,80.0
+BEV,2020,powertrain fixed mass,34.34782791137695
+BEV,2020,powertrain mass,89.87985229492188
+BEV,2020,powertrain mass per power,0.39347827434539795
+BEV,2020,total cargo mass,140.0
+BEV,2030,average passenger mass,75.0
+BEV,2030,battery BoP mass,100.0
+BEV,2030,battery cell mass,300.0
+BEV,2030,battery cell mass share,0.75
+BEV,2030,"battery cell mass share, LFP",0.8500000238418579
+BEV,2030,"battery cell mass share, Li-O2",0.75
+BEV,2030,"battery cell mass share, Li-S",0.75
+BEV,2030,"battery cell mass share, NCA",0.75
+BEV,2030,"battery cell mass share, NMC-111",0.75
+BEV,2030,"battery cell mass share, NMC-523",0.75
+BEV,2030,"battery cell mass share, NMC-622",0.75
+BEV,2030,"battery cell mass share, NMC-811",0.75
+BEV,2030,"battery cell mass share, NMC-955",0.75
+BEV,2030,"battery cell mass share, SiB",0.75
+BEV,2030,battery lifetime kilometers,200000.0
+BEV,2030,cargo mass,20.0
+BEV,2030,charger mass,5.830434799194336
+BEV,2030,converter mass,4.372826099395752
+BEV,2030,curb mass,1748.3629150390625
+BEV,2030,driving mass,1888.3629150390625
+BEV,2030,electric engine mass,87.1083984375
+BEV,2030,electric fixed mass,17.173913955688477
+BEV,2030,electric mass per power,0.5
+BEV,2030,energy battery mass,400.0
+BEV,2030,glider base mass,1350.0
+BEV,2030,inverter mass,8.745652198791504
+BEV,2030,kilometers per year,12000.0
+BEV,2030,lifetime,16.66666603088379
+BEV,2030,lifetime kilometers,200000.0
+BEV,2030,power distribution unit mass,3.8869564533233643
+BEV,2030,power to mass ratio,80.0
+BEV,2030,powertrain fixed mass,32.173912048339844
+BEV,2030,powertrain mass,84.16868591308594
+BEV,2030,powertrain mass per power,0.37173911929130554
+BEV,2030,total cargo mass,140.0
+BEV,2040,average passenger mass,75.0
+BEV,2040,battery BoP mass,92.00000762939453
+BEV,2040,battery cell mass,308.0
+BEV,2040,battery cell mass share,0.7699999809265137
+BEV,2040,"battery cell mass share, LFP",0.8999999761581421
+BEV,2040,"battery cell mass share, Li-O2",0.7699999809265137
+BEV,2040,"battery cell mass share, Li-S",0.7699999809265137
+BEV,2040,"battery cell mass share, NCA",0.7699999809265137
+BEV,2040,"battery cell mass share, NMC-111",0.7699999809265137
+BEV,2040,"battery cell mass share, NMC-523",0.7699999809265137
+BEV,2040,"battery cell mass share, NMC-622",0.7699999809265137
+BEV,2040,"battery cell mass share, NMC-811",0.7699999809265137
+BEV,2040,"battery cell mass share, NMC-955",0.7699999809265137
+BEV,2040,"battery cell mass share, SiB",0.7699999809265137
+BEV,2040,battery lifetime kilometers,200000.0
+BEV,2040,cargo mass,20.0
+BEV,2040,charger mass,5.699999809265137
+BEV,2040,converter mass,4.275000095367432
+BEV,2040,curb mass,1732.644775390625
+BEV,2040,driving mass,1872.644775390625
+BEV,2040,electric engine mass,84.3057632446289
+BEV,2040,electric fixed mass,15.0
+BEV,2040,electric mass per power,0.5
+BEV,2040,energy battery mass,400.0
+BEV,2040,glider base mass,1350.0
+BEV,2040,inverter mass,8.550000190734863
+BEV,2040,kilometers per year,12000.0
+BEV,2040,lifetime,16.66666603088379
+BEV,2040,lifetime kilometers,200000.0
+BEV,2040,power distribution unit mass,3.799999952316284
+BEV,2040,power to mass ratio,80.0
+BEV,2040,powertrain fixed mass,30.0
+BEV,2040,powertrain mass,78.5140380859375
+BEV,2040,powertrain mass per power,0.3499999940395355
+BEV,2040,total cargo mass,140.0
+BEV,2050,average passenger mass,75.0
+BEV,2050,battery BoP mass,79.99999237060547
+BEV,2050,battery cell mass,320.0
+BEV,2050,battery cell mass share,0.800000011920929
+BEV,2050,"battery cell mass share, LFP",0.8999999761581421
+BEV,2050,"battery cell mass share, Li-O2",0.800000011920929
+BEV,2050,"battery cell mass share, Li-S",0.800000011920929
+BEV,2050,"battery cell mass share, NCA",0.800000011920929
+BEV,2050,"battery cell mass share, NMC-111",0.800000011920929
+BEV,2050,"battery cell mass share, NMC-523",0.800000011920929
+BEV,2050,"battery cell mass share, NMC-622",0.800000011920929
+BEV,2050,"battery cell mass share, NMC-811",0.800000011920929
+BEV,2050,"battery cell mass share, NMC-955",0.800000011920929
+BEV,2050,"battery cell mass share, SiB",0.800000011920929
+BEV,2050,battery lifetime kilometers,200000.0
+BEV,2050,cargo mass,20.0
+BEV,2050,charger mass,5.699999809265137
+BEV,2050,converter mass,4.275000095367432
+BEV,2050,curb mass,1732.644775390625
+BEV,2050,driving mass,1872.644775390625
+BEV,2050,electric engine mass,84.3057632446289
+BEV,2050,electric fixed mass,15.0
+BEV,2050,electric mass per power,0.5
+BEV,2050,energy battery mass,400.0
+BEV,2050,glider base mass,1350.0
+BEV,2050,inverter mass,8.550000190734863
+BEV,2050,kilometers per year,12000.0
+BEV,2050,lifetime,16.66666603088379
+BEV,2050,lifetime kilometers,200000.0
+BEV,2050,power distribution unit mass,3.799999952316284
+BEV,2050,power to mass ratio,80.0
+BEV,2050,powertrain fixed mass,30.0
+BEV,2050,powertrain mass,78.5140380859375
+BEV,2050,powertrain mass per power,0.3499999940395355
+BEV,2050,total cargo mass,140.0
+ICEV-p,2020,average passenger mass,75.0
+ICEV-p,2020,battery cell mass share,0.699999988079071
+ICEV-p,2020,"battery cell mass share, LFP",0.800000011920929
+ICEV-p,2020,"battery cell mass share, Li-O2",0.699999988079071
+ICEV-p,2020,"battery cell mass share, Li-S",0.699999988079071
+ICEV-p,2020,"battery cell mass share, NCA",0.699999988079071
+ICEV-p,2020,"battery cell mass share, NMC-111",0.699999988079071
+ICEV-p,2020,"battery cell mass share, NMC-523",0.699999988079071
+ICEV-p,2020,"battery cell mass share, NMC-622",0.699999988079071
+ICEV-p,2020,"battery cell mass share, NMC-811",0.699999988079071
+ICEV-p,2020,"battery cell mass share, NMC-955",0.699999988079071
+ICEV-p,2020,"battery cell mass share, SiB",0.699999988079071
+ICEV-p,2020,battery lifetime kilometers,200000.0
+ICEV-p,2020,cargo mass,20.0
+ICEV-p,2020,combustion engine mass,146.2793731689453
+ICEV-p,2020,combustion fixed mass,58.69565200805664
+ICEV-p,2020,combustion mass per power,0.6934782862663269
+ICEV-p,2020,curb mass,1578.7061767578125
+ICEV-p,2020,driving mass,1718.7061767578125
+ICEV-p,2020,electric fixed mass,15.0
+ICEV-p,2020,electric mass per power,0.5
+ICEV-p,2020,fuel mass,55.0
+ICEV-p,2020,fuel tank mass,48.2440185546875
+ICEV-p,2020,fuel tank mass per energy,0.07500000298023224
+ICEV-p,2020,glider base mass,1350.0
+ICEV-p,2020,kilometers per year,12000.0
+ICEV-p,2020,lifetime,16.66666603088379
+ICEV-p,2020,lifetime kilometers,200000.0
+ICEV-p,2020,power to mass ratio,80.0
+ICEV-p,2020,powertrain fixed mass,54.34782791137695
+ICEV-p,2020,powertrain mass,122.98710632324219
+ICEV-p,2020,powertrain mass per power,0.54347825050354
+ICEV-p,2020,total cargo mass,140.0
+ICEV-p,2030,average passenger mass,75.0
+ICEV-p,2030,battery BoP mass,1.25
+ICEV-p,2030,battery cell mass,3.75
+ICEV-p,2030,battery cell mass share,0.75
+ICEV-p,2030,"battery cell mass share, LFP",0.8500000238418579
+ICEV-p,2030,"battery cell mass share, Li-O2",0.75
+ICEV-p,2030,"battery cell mass share, Li-S",0.75
+ICEV-p,2030,"battery cell mass share, NCA",0.75
+ICEV-p,2030,"battery cell mass share, NMC-111",0.75
+ICEV-p,2030,"battery cell mass share, NMC-523",0.75
+ICEV-p,2030,"battery cell mass share, NMC-622",0.75
+ICEV-p,2030,"battery cell mass share, NMC-811",0.75
+ICEV-p,2030,"battery cell mass share, NMC-955",0.75
+ICEV-p,2030,"battery cell mass share, SiB",0.75
+ICEV-p,2030,battery lifetime kilometers,200000.0
+ICEV-p,2030,cargo mass,20.0
+ICEV-p,2030,combustion engine mass,133.095947265625
+ICEV-p,2030,combustion fixed mass,54.34782791137695
+ICEV-p,2030,combustion mass per power,0.6717391014099121
+ICEV-p,2030,curb mass,1542.505126953125
+ICEV-p,2030,driving mass,1682.505126953125
+ICEV-p,2030,electric engine mass,18.085006713867188
+ICEV-p,2030,electric fixed mass,15.0
+ICEV-p,2030,electric mass per power,0.5
+ICEV-p,2030,energy battery mass,5.0
+ICEV-p,2030,fuel mass,49.5
+ICEV-p,2030,fuel tank mass,43.419612884521484
+ICEV-p,2030,fuel tank mass per energy,0.07500000298023224
+ICEV-p,2030,glider base mass,1350.0
+ICEV-p,2030,kilometers per year,12000.0
+ICEV-p,2030,lifetime,16.66666603088379
+ICEV-p,2030,lifetime kilometers,200000.0
+ICEV-p,2030,power to mass ratio,80.0
+ICEV-p,2030,powertrain fixed mass,52.173912048339844
+ICEV-p,2030,powertrain mass,116.556640625
+ICEV-p,2030,powertrain mass per power,0.52173912525177
+ICEV-p,2030,total cargo mass,140.0
+ICEV-p,2040,average passenger mass,75.0
+ICEV-p,2040,battery BoP mass,1.1500000953674316
+ICEV-p,2040,battery cell mass,3.8499999046325684
+ICEV-p,2040,battery cell mass share,0.7699999809265137
+ICEV-p,2040,"battery cell mass share, LFP",0.8999999761581421
+ICEV-p,2040,"battery cell mass share, Li-O2",0.7699999809265137
+ICEV-p,2040,"battery cell mass share, Li-S",0.7699999809265137
+ICEV-p,2040,"battery cell mass share, NCA",0.7699999809265137
+ICEV-p,2040,"battery cell mass share, NMC-111",0.7699999809265137
+ICEV-p,2040,"battery cell mass share, NMC-523",0.7699999809265137
+ICEV-p,2040,"battery cell mass share, NMC-622",0.7699999809265137
+ICEV-p,2040,"battery cell mass share, NMC-811",0.7699999809265137
+ICEV-p,2040,"battery cell mass share, NMC-955",0.7699999809265137
+ICEV-p,2040,"battery cell mass share, SiB",0.7699999809265137
+ICEV-p,2040,battery lifetime kilometers,200000.0
+ICEV-p,2040,cargo mass,20.0
+ICEV-p,2040,combustion engine mass,119.49447631835938
+ICEV-p,2040,combustion fixed mass,50.0
+ICEV-p,2040,combustion mass per power,0.6499999761581421
+ICEV-p,2040,curb mass,1484.9263916015625
+ICEV-p,2040,driving mass,1624.9263916015625
+ICEV-p,2040,electric engine mass,20.939701080322266
+ICEV-p,2040,electric fixed mass,15.0
+ICEV-p,2040,electric mass per power,0.5
+ICEV-p,2040,energy battery mass,5.0
+ICEV-p,2040,fuel mass,44.0
+ICEV-p,2040,fuel tank mass,38.595211029052734
+ICEV-p,2040,fuel tank mass per energy,0.07500000298023224
+ICEV-p,2040,glider base mass,1350.0
+ICEV-p,2040,kilometers per year,12000.0
+ICEV-p,2040,lifetime,16.66666603088379
+ICEV-p,2040,lifetime kilometers,200000.0
+ICEV-p,2040,power to mass ratio,80.0
+ICEV-p,2040,powertrain fixed mass,50.0
+ICEV-p,2040,powertrain mass,109.39698791503906
+ICEV-p,2040,powertrain mass per power,0.5
+ICEV-p,2040,total cargo mass,140.0
+ICEV-p,2050,average passenger mass,75.0
+ICEV-p,2050,battery BoP mass,0.9999999403953552
+ICEV-p,2050,battery cell mass,4.0
+ICEV-p,2050,battery cell mass share,0.800000011920929
+ICEV-p,2050,"battery cell mass share, LFP",0.8999999761581421
+ICEV-p,2050,"battery cell mass share, Li-O2",0.800000011920929
+ICEV-p,2050,"battery cell mass share, Li-S",0.800000011920929
+ICEV-p,2050,"battery cell mass share, NCA",0.800000011920929
+ICEV-p,2050,"battery cell mass share, NMC-111",0.800000011920929
+ICEV-p,2050,"battery cell mass share, NMC-523",0.800000011920929
+ICEV-p,2050,"battery cell mass share, NMC-622",0.800000011920929
+ICEV-p,2050,"battery cell mass share, NMC-811",0.800000011920929
+ICEV-p,2050,"battery cell mass share, NMC-955",0.800000011920929
+ICEV-p,2050,"battery cell mass share, SiB",0.800000011920929
+ICEV-p,2050,battery lifetime kilometers,200000.0
+ICEV-p,2050,cargo mass,20.0
+ICEV-p,2050,combustion engine mass,119.06932830810547
+ICEV-p,2050,combustion fixed mass,50.0
+ICEV-p,2050,combustion mass per power,0.6499999761581421
+ICEV-p,2050,curb mass,1475.842041015625
+ICEV-p,2050,driving mass,1615.842041015625
+ICEV-p,2050,electric engine mass,20.903362274169922
+ICEV-p,2050,electric fixed mass,15.0
+ICEV-p,2050,electric mass per power,0.5
+ICEV-p,2050,energy battery mass,5.0
+ICEV-p,2050,fuel mass,39.599998474121094
+ICEV-p,2050,fuel tank mass,34.73569107055664
+ICEV-p,2050,fuel tank mass per energy,0.07500000298023224
+ICEV-p,2050,glider base mass,1350.0
+ICEV-p,2050,kilometers per year,12000.0
+ICEV-p,2050,lifetime,16.66666603088379
+ICEV-p,2050,lifetime kilometers,200000.0
+ICEV-p,2050,power to mass ratio,80.0
+ICEV-p,2050,powertrain fixed mass,50.0
+ICEV-p,2050,powertrain mass,109.03361511230469
+ICEV-p,2050,powertrain mass per power,0.5
+ICEV-p,2050,total cargo mass,140.0

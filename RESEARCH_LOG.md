@@ -63,6 +63,7 @@ most for battery criticality.
 | D8  | 3 Dec | Recycling allocation: cut-off for copper, aluminium and nickel in the main runs. Sensitivity case: Circular Footprint Formula, applied to all three with documented parameters. Thash's published APOS copper results are kept as a comparison only. | Matches the cut-off vehicle background; suits recycled content as a decision variable; avoids mixed rules.           | Claude; ChatGPT agreed in both of its alternative answers                                |
 | D9  | 3 Dec | Secondary material use in year t is constrained by scrap actually available in year t: fleet retirements by cohort, collection, recovery yield, alloy/quality limits and competing demand. A run without the constraint is reported to show the gap. | Prevents the optimiser treating scrap as unlimited.                                                                  | ChatGPT; agreed by Claude                                                                |
 | D10 | 3 Dec | Ten Year Forecast pathway excluded (ends 2035). Falling Behind: OPEN (see Q4).                                                                                                                                                                       | Horizon is 2050.                                                                                                     | Claude                                                                                   |
+| D11 | 3 Dec | CFF sensitivity parameters fixed: A = 0.2; R2 by component from PEF Annex C v2.1 (Al automotive 0.90; Cu cables 0.95; Cu electronic 0.80; Cu mechanical 0.80 for motors, 0.95 tested) and the draft EV-battery annex for the battery (Cu 0.9; Ni salts 0.9, Qsout/Qp 0.8; Al pack 0.9, Al in cells 0); Qs/Qp = 1 otherwise; R1 is a scenario variable bounded by D9. The same R2 values drive the scrap module. | Settles Q5 with sourced values; one parameter set for CFF and scrap supply. | Claude and ChatGPT; approved by Thash |
 
 ## 4. Method status
 
@@ -122,6 +123,31 @@ most for battery criticality.
 - Nickel: pending route inventories (Roy et al. 2025; SIMPL-M, Klimt et
   al. 2026).
 
+### 4.5 Scrap availability (D9) \[Claude, 3 Dec\]
+
+models/scrap.py. For each FES pathway and year 2024-2050:
+- Cohorts of BEVs and of petrol cars (ICE + PHEV stock, PHEV given petrol
+  content). Weibull survival (shape 4, scale 16 yr) as in fleet.py.
+  BEVs are back-cast from 2012 at 45%/yr; petrol cars use constant
+  historical sales from 1990.
+- Per-car content by component and vintage:
+  results/material_content_per_car.csv, from carculator 1.9.5 masses
+  (results/carculator_mass_params.csv), GREET compositions and the traced
+  inventory. Battery Al and Cu and glider lightweighting Al were traced
+  per purchasing activity in the 2020 inventory and scaled to later
+  vintages by battery BoP and cell mass. Ni = traced nickel sulfate x
+  58.69/154.75, which assumes the ecoinvent product is anhydrous NiSO4
+  (to verify; if it is the hexahydrate, Ni falls by about 42%).
+- Recovered = retirements x content x R2 (D11). Demand = new cars x
+  content. R1_max = recovered / demand is an upper bound: it assumes all
+  metal recovered from UK cars returns to UK new cars.
+
+Per-car content (kg; BEV 2020 / 2050; petrol 2020): Cu 93 / 97 vs 34;
+Al 384 / 373 vs 276; Ni 40 / 43 (BEV only). These are high against
+published BEV figures (roughly 60-85 kg Cu, 250-300 kg Al) because the
+GREET glider and carculator's lightweighting Al are both counted, and the
+motor is included. Treat as an upper estimate until checked.
+
 ## 5. Results so far (vehicle level, per vkm)
 
 | Category                   | ReCiPe 2016 (2020 to 2050) | EF 3.1 (2020 to 2050)                                    | Status                              |
@@ -140,6 +166,40 @@ Lithium never exceeds 5% (ReCiPe) and drops to 0.1% of resource scarcity
 under EF. Non-material carriers: charging electricity 13 to 17% of
 toxicity and 70% of ionising radiation; road 64% of land use; tyre and
 brake wear 43% of terrestrial ecotoxicity.
+
+### 5.2 Scrap availability, Holistic Transition (results/scrap_4.0_16.0_motorR2-0.8.csv) \[Claude, 3 Dec\]
+
+Closed-loop upper bound R1_max (recovered from UK car retirements / metal
+in new UK cars):
+
+| Year | Cu   | Al   | Ni   |
+|------|------|------|------|
+| 2030 | 0.37 | 0.68 | 0.02 |
+| 2035 | 0.29 | 0.52 | 0.07 |
+| 2040 | 0.50 | 0.70 | 0.30 |
+| 2045 | 0.99 | 1.10 | 0.88 |
+| 2050 | 1.16 | 1.16 | 1.17 |
+
+- Electric Engagement and Hydrogen Evolution are close to HT. Falling
+  Behind is lower after 2040 (2050: Cu 0.75, Al 0.81, Ni 0.70).
+- To 2035, almost all secondary Cu and Al comes from retiring petrol cars
+  (HT 2030: Al 549 of 567 kt, Cu 67 of 72 kt). By 2050 it comes from
+  retiring BEVs (Al 764 of 800 kt, Cu 203 of 208 kt).
+- Nickel is the binding case: under 10% of new-car demand can be met
+  from UK fleet scrap before 2035, about 30% by 2040.
+- The pinch is around 2035, when FES implies the highest sales (about
+  2.9M additions a year; see the fleet flag in 4.3).
+- Values above 1 after 2045 mean UK car scrap exceeds UK car demand:
+  the surplus has to go to other uses or exports.
+- Sensitivity (results/scrap_sensitivity_HT.csv): Weibull scale 14/18
+  and motor Cu R2 0.95 change R1_max by at most about 0.07 to 2040.
+  The timing conclusions do not change.
+
+Implication for the optimisation: before about 2040, recycled-content
+levers for nickel, and to a lesser degree copper, are capped well below
+the technical recycling rate. After 2045 the constraint stops binding
+for UK cars alone. The open question is competing demand, which these
+upper bounds leave out (ChatGPT's D9 point on imports and exports).
 
 ## 6. Literature positioning
 
@@ -174,7 +234,7 @@ brake wear 43% of terrestrial ecotoxicity.
 | Q2  | Nickel route inventories (Roy et al. 2025 SI; SIMPL-M SI).                                                                            | Thash              | Open                                        |
 | Q3  | Nordelöf et al. 2018 motor inventory, to resolve motor copper.                                                                        | Thash              | Open                                        |
 | Q4  | Include Falling Behind as a slower-uptake case? It was excluded in the copper paper until its correct run was found.                  | Thash              | Open                                        |
-| Q5  | How to build the CFF sensitivity (A, R1, R2, Qs/Qp per metal) and where the parameters come from.                                     | ChatGPT and Claude | Annex C v2.1 read (3 Dec); proposed set below, Thash to approve |
+| Q5  | How to build the CFF sensitivity (A, R1, R2, Qs/Qp per metal) and where the parameters come from.                                     | ChatGPT and Claude | Closed 3 Dec: see D11 |
 | Q6  | Petrol-car material mapping for the differential indicator B (which components correspond).                                           | Claude             | Open                                        |
 
 ## 8. Next actions
@@ -185,8 +245,11 @@ brake wear 43% of terrestrial ecotoxicity.
     copper as a placeholder until Q1 arrives.
 3.  \[Claude\] Add the differential indicator B (D6).
 4.  \[ChatGPT\] Done in round 4 (see Section 10).
-4a. \[Claude\] Confirm copper and aluminium R2 against the JRC PEF Annex C
-    spreadsheet; build the CFF sensitivity module with the round-4 table.
+4a. \[Claude\] Done: Annex C read (D11); scrap module built (4.5, 5.2).
+4b. \[ChatGPT\] Review 4.5 and 5.2: content per car, the closed-loop
+    upper bound and how to model competing demand / UK exports.
+4c. \[Claude\] Check the ecoinvent nickel sulfate unit; check per-car Cu/Al
+    against published BEV figures; then the copper and aluminium lever models.
 5.  \[Thash\] Q1 to Q4.
 
 ## 9. Files and runs (Claude workspace)
@@ -378,4 +441,3 @@ Proposed CFF set (for Thash to approve):
 R1 stays a scenario variable bounded by D9 (not Annex C's R1).
 Caveat: Annex C R2 values are EU averages. UK end-of-life vehicle
 recovery may differ; a UK sensitivity is worth one run if data exist.
-

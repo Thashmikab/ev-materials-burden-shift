@@ -174,7 +174,7 @@ brake wear 43% of terrestrial ecotoxicity.
 | Q2  | Nickel route inventories (Roy et al. 2025 SI; SIMPL-M SI).                                                                            | Thash              | Open                                        |
 | Q3  | Nordelöf et al. 2018 motor inventory, to resolve motor copper.                                                                        | Thash              | Open                                        |
 | Q4  | Include Falling Behind as a slower-uptake case? It was excluded in the copper paper until its correct run was found.                  | Thash              | Open                                        |
-| Q5  | How to build the CFF sensitivity (A, R1, R2, Qs/Qp per metal) and where the parameters come from.                                     | ChatGPT and Claude | Partly settled (round 5); PEF Annex C v2.1 R2 rows for Cu and Al still unread |
+| Q5  | How to build the CFF sensitivity (A, R1, R2, Qs/Qp per metal) and where the parameters come from.                                     | ChatGPT and Claude | Annex C v2.1 read (3 Dec); proposed set below, Thash to approve |
 | Q6  | Petrol-car material mapping for the differential indicator B (which components correspond).                                           | Claude             | Open                                        |
 
 ## 8. Next actions
@@ -335,4 +335,47 @@ v2.1 spreadsheet. Claude will try to obtain it. If it can't be read,
 Thash may have it from the SimaPro/PEF work. The copper split matches
 the composition model, which already tracks battery, glider and
 electronics copper separately (csca_ev_full.py).
+
+3 Dec \[Claude\]: PEF Annex C v2.1 (May 2020), supplied by Thash as
+Annex_C_V2.1_May2020.xlsx. Read from sheets "A - R1 - R2" and "Qs-Qp".
+The extract is in data/annexC_v2.1_metals_extract.csv.
+
+Relevant rows (R2 measured at the recycling-plant output unless noted):
+| Material  | Application                      | A   | R1   | R2   | R2 source |
+|-----------|----------------------------------|-----|------|------|-----------|
+| Aluminium | MATERIAL                         | 0.2 | 0    | 0.85 | European Aluminium Association |
+| Aluminium | automotive                       | 0.2 | 0    | 0.90 | European Aluminium Association |
+| Copper    | MATERIAL                         | 0.2 | 0    | 0 (blank in effect: no material average given) | none |
+| Copper    | electrical applications (cables) | 0.2 | 0.30 | 0.95 | European Copper Institute |
+| Copper    | electronic applications          | 0.2 | 0.72 | 0.80 | European Copper Institute |
+| Copper    | mechanical applications          | 0.2 | 0.79 | 0.80 | European Copper Institute |
+- Nickel: no rows in Annex C v2.1.
+- Qs-Qp sheet: Qsin/Qp = Qsout/Qp = 1 for aluminium and for "other metals".
+- The Annex C note for aluminium automotive says R1 must be
+  application-specific; material values are not valid.
+- The copper R1 values are built from R1,2clean + (1 - R1,2clean) x 0.3
+  (secondary cathode share). This is ECI's convention, and it is in the
+  comments column.
+
+What this settles:
+- Aluminium R2 = 0.90 is a real Annex C value, for the "automotive" row
+  (not a material average). It is kept.
+- Copper has no material-average R2 in Annex C. ChatGPT's 0.80 matches
+  the "electronic" and "mechanical" application rows, not an average.
+  The round-5 withdrawal stands as worded.
+
+Proposed CFF set (for Thash to approve):
+| Component                     | Material  | R2   | Qsout/Qp | Source |
+|-------------------------------|-----------|------|----------|--------|
+| Glider, chassis               | Aluminium | 0.90 | 1   | Annex C v2.1, Aluminium / automotive |
+| Wiring harness                | Copper    | 0.95 | 1   | Annex C v2.1, Copper / electrical applications (cables) |
+| Power electronics, electronics| Copper    | 0.80 | 1   | Annex C v2.1, Copper / electronic applications |
+| Motor (once resolved, Q3)     | Copper    | 0.80 | 1   | Annex C v2.1, Copper / mechanical applications (closest; motor windings are arguably electrical, so test 0.95) |
+| Battery pack and cells        | Copper    | 0.9  | 1   | Draft EV-battery annex, Ares(2024)3131389 (draft) |
+| Battery pack (dismantling)    | Aluminium | 0.9  | 1   | Draft EV-battery annex (cells: 0) |
+| Battery cells                 | Nickel salts | 0.9 | 0.8 (test 1.0) | Draft EV-battery annex (draft) |
+| All                           | A         | 0.2  |     | Annex C v2.1 and the draft annex agree |
+R1 stays a scenario variable bounded by D9 (not Annex C's R1).
+Caveat: Annex C R2 values are EU averages. UK end-of-life vehicle
+recovery may differ; a UK sensitivity is worth one run if data exist.
 

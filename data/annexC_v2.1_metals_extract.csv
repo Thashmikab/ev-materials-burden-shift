@@ -1,0 +1,31 @@
+Material,Application,A,R1,R2_EU,R2_measured_at,src_R2
+Aluminum,MATERIAL,0.2,0,0.85,output_plant_R2,European Aluminum Association
+Aluminum,automotive,0.2,0,0.9,output_plant_R2,European Aluminum Association
+Aluminum,building - sheet,0.2,0,0.95,output_plant_R2,PEFCR metal sheets for various applications 17 June 2016
+Aluminum,"building - e.g. doors, windows ",0.2,0,0.9,output_plant_R2,European Aluminum Association
+Aluminum,appliances - sheet,0.2,0,0.9,output_plant_R2,PEFCR metal sheets for various applications 17 June 2016
+Aluminum,"other packaging - food cans, closures, trays",0.2,0,0.6,output_plant_R2,EAA - Packaging Working Group
+Aluminum,packaging - liquid beverage carton,0.2,0,0.43*,,ACE + other sources - Packaging Working Group
+Aluminum,packaging - beverage can body (final product),0.2,0.55,0.745,,
+Aluminum,packaging - beverage can end (final product),0.2,0.03,0.745,,
+Aluminum,photovoltaic panel - not specified,0.2,0.32,0,unspecified,
+Aluminum,photovoltaic panel - mounting structure;  electric installation,0.2,0.32,0.95,output_plant_R2,
+Aluminum,building - water supply pipes - Pol/Al/Pol pipe ,0.2,0,0,unspecified,"PEFCR for hot and cold water supply piping systems in the building, v 3.4"
+Aluminum,building - water supply pipes - copper alloy fittings,0.2,0,0,unspecified,"PEFCR for hot and cold water supply piping systems in the building, v 3.4"
+Aluminum,building - water supply pipes - production waste,0.2,0,1,unspecified,"PEFCR for hot and cold water supply piping systems in the building, v 3.4"
+Aluminum,sheet - uniterruptible power supply (UPS),0.2,0,0.9,output_plant_R2,IEC TR 62635:2012 (RCR recycling rate) Table D.4
+Aluminum alloys,AlMg3 - photovoltaic panel,0.2,0.77,0,unspecified,
+Copper,MATERIAL,0.2,0,0,,
+Copper,building - sheet,0.2,0.79,0.95,output_plant_R2,European Copper Institute
+Copper,building - pipes,0.2,0.79,0.95,output_plant_R2,European Copper Institute
+Copper,electronic applications,0.2,0.72,0.8,output_plant_R2,European Copper Institute
+Copper,electrical applications (cables),0.2,0.3,0.95,output_plant_R2,European Copper Institute
+Copper,mechanical applications,0.2,0.79,0.8,output_plant_R2,European Copper Institute
+Copper,photovoltaic panel - PV modules or not specified,0.2,0.44,0,unspecified,
+Copper,photovoltaic panel - mounting structure;  electric installation,0.2,0.44,0.95,output_plant_R2,
+Copper,building - water supply pipes,0.2,0.79,0.95,unspecified,European Copper Institute
+Copper,tube/sheet in uniterruptible power supply (UPS),0.2,0,0.93,output_plant_R2,IEC TR 62635:2012 (RCR recycling rate) Table D.4
+Copper alloys,building - water supply pipes,0.2,0.8,0.95,unspecified,"PEFCR for hot and cold water supply piping systems in the building, v 3.4"
+Copper alloys,CuZn38 cast - uniterruptible power supply (UPS),0.2,0,0.93,output_plant_R2,IEC TR 62635:2012 (RCR recycling rate) Table D.4
+Copper telluride,photovoltaic panel,0.2,0,0,unspecified,
+Aluminum,insulation - Al facing in PU insulation product,0.2,0,0,,Same as R1

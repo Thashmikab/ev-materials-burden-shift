@@ -3,14 +3,14 @@
 For material m, product p, year t, case k, the cradle-to-gate factor per kg is
     EF_k(t) = r_k(t) * EF_sec,p(t) + (1 - r_k(t)) * sum_j w_k,j * EF_prim,j(t)
 Cases (r = recycled input share; w = primary sourcing mix):
-  REF   : r = global reference (D12: Cu 0.17, Al 0.34); w = reference mix
-          (Cu: copper-model mix RER 0.32 / RLA 0.34 / RoW 0.34;
-           Al: RoW primary market, the global-average proxy)
+  REF   : r = global reference (D12: Cu 0.17, Al 0.34); w = world
+          production-share mix (D14; Cu RER/RLA/RNA/RAS/AU/RoW, Al EU27&EFTA/RoW)
   L1    : r = GSSE-2050 global bound, linear 2024->2050 (Cu 0.41, Al 0.50)
-  L2    : w = 100% lowest-climate-change primary route in that year
-          (Cu RER, static; Al EU27&EFTA to the late 2030s, then RoW as the
-          RoW background decarbonises faster)
-  L1+L2 : both
+  L2k   : preferential sourcing (D14): regions filled lowest-climate-change
+          first, each capped at k x its world production share (k = 1, 2, 3);
+          k = 1 reproduces REF. Chosen per year (the Al ranking changes as
+          backgrounds decarbonise; Cu factors are static).
+  L1+L2k: both
 Effects are reported as ratios EF_k / EF_REF within this route model, then
 applied to the vehicle-level material impacts I_m from the CSCA workbooks, so
 the ecoinvent-market baseline of the vehicle LCA is kept.
@@ -48,6 +48,22 @@ CU_CAT = {  # copper model category -> carculator ReCiPe category
     "Mineral resource scarcity": "material resources: metals/minerals",
     "Fossil resource scarcity": "energy resources: non-renewable", "Water consumption": "water use"}
 
+# World production shares, 2024 (round 9, ChatGPT from BGS World Mineral Production
+# 2020-2024; refined copper includes secondary, used as an availability proxy).
+CU_SHARE = {"RER": 0.093, "RLA": 0.095, "RNA": 0.043, "RAS": 0.626, "AU": 0.015}
+CU_SHARE["RoW"] = 1 - sum(CU_SHARE.values())            # rest of world (Africa etc.)
+AL_SHARE = {"Al primary EU27&EFTA": 0.044, "Al primary RoW": 0.956}
+KS = (1, 2, 3)   # L2: UK car sector may source up to k x a region's world share
+
+
+def greedy_mix(factor_cc, shares, k):
+    """Fill lowest-climate-change regions first, each capped at k x world share."""
+    w, left = {}, 1.0
+    for r in sorted(shares, key=lambda r: factor_cc[r]):
+        w[r] = min(k * shares[r], left); left -= w[r]
+    return w
+
+
 WROUGHT = {"glider": 0.295, "glider lightweighting": 1.0, "battery pack": 1.0, "battery cells": 1.0,
            "motor": 0.0, "electronics": 0.0}
 
@@ -63,13 +79,10 @@ def copper_factors():
     sc = yaml.safe_load(open("scenario.yaml")); os.chdir(cwd)
     prod = sc["production"]
     f = {"sec": I.first_impact_secondary(prod)}
-    for r in ("RER", "RLA"):
+    for r in ("RER", "RLA", "RNA", "RAS", "AU", "RoW"):
         f[r] = I.first_impact_primary(r, prod)
-    f["RoW"] = I.first_impact_world(prod, sc["supply"]["row_subregions"])
     df = pd.DataFrame(f, index=[CU_CAT[c] for c in I.categories]) / 1000.0   # per kg
-    ref_mix = sc["supply"]["primary_regions"]
-    prim_ref = sum(df[r] * w for r, w in ref_mix.items())
-    return df["sec"], prim_ref, df["RER"]
+    return df["sec"], df.drop(columns="sec")
 
 
 def al_factors(method):
@@ -92,27 +105,35 @@ def case_ratios(method):
         c = alc[alc.vintage == (2020 if y < 2030 else 2030 if y < 2040 else 2040 if y < 2050 else 2050)]
         ws = (c.kg_per_car * c.component.map(WROUGHT)).sum() / c.kg_per_car.sum()
         cc = "climate change"
-        low = min(("Al primary RoW", "Al primary EU27&EFTA"), key=lambda r: al.loc[v, (r, cc)])
+        prim = {r: {cat: al.loc[v, (r, cat)] for cat in cats} for r in AL_SHARE}
+        mixes = {"REF": AL_SHARE}
+        for k in KS:
+            mixes[f"L2k{k}"] = greedy_mix({r: prim[r][cc] for r in AL_SHARE}, AL_SHARE, k)
         for cat in cats:
             sec = ws * al.loc[v, ("Al secondary wrought (remelter)", cat)] + (1 - ws) * al.loc[v, ("Al secondary cast (refiner)", cat)]
-            p_ref = al.loc[v, ("Al primary RoW", cat)]
-            p_low = al.loc[v, (low, cat)]          # lowest-climate-change primary route that year
-            ef = {"REF": REF["Al"] * sec + (1 - REF["Al"]) * p_ref,
-                  "L1": gsse(y, "Al") * sec + (1 - gsse(y, "Al")) * p_ref,
-                  "L2": REF["Al"] * sec + (1 - REF["Al"]) * p_low,
-                  "L1+L2": gsse(y, "Al") * sec + (1 - gsse(y, "Al")) * p_low}
-            for k, e in ef.items():
-                out.append(("Al", y, cat, k, e, e / ef["REF"] if ef["REF"] else np.nan))
+            P = {name: sum(w * prim[r][cat] for r, w in mx.items()) for name, mx in mixes.items()}
+            ef = {"REF": REF["Al"] * sec + (1 - REF["Al"]) * P["REF"],
+                  "L1": gsse(y, "Al") * sec + (1 - gsse(y, "Al")) * P["REF"]}
+            for k in KS:
+                ef[f"L2k{k}"] = REF["Al"] * sec + (1 - REF["Al"]) * P[f"L2k{k}"]
+                ef[f"L1+L2k{k}"] = gsse(y, "Al") * sec + (1 - gsse(y, "Al")) * P[f"L2k{k}"]
+            for kk, e in ef.items():
+                out.append(("Al", y, cat, kk, e, e / ef["REF"] if ef["REF"] else np.nan))
     if method == "recipe":
-        sec, p_ref, p_low = copper_factors()
+        sec, prim = copper_factors()
+        mixes = {"REF": CU_SHARE}
+        for k in KS:
+            mixes[f"L2k{k}"] = greedy_mix(prim.loc["climate change"].to_dict(), CU_SHARE, k)
+        P = {name: sum(prim[r] * w for r, w in mx.items()) for name, mx in mixes.items()}
         for y in YEARS:
             for cat in sec.index:
-                ef = {"REF": REF["Cu"] * sec[cat] + (1 - REF["Cu"]) * p_ref[cat],
-                      "L1": gsse(y, "Cu") * sec[cat] + (1 - gsse(y, "Cu")) * p_ref[cat],
-                      "L2": REF["Cu"] * sec[cat] + (1 - REF["Cu"]) * p_low[cat],
-                      "L1+L2": gsse(y, "Cu") * sec[cat] + (1 - gsse(y, "Cu")) * p_low[cat]}
-                for k, e in ef.items():
-                    out.append(("Cu", y, cat, k, e, e / ef["REF"] if ef["REF"] else np.nan))
+                ef = {"REF": REF["Cu"] * sec[cat] + (1 - REF["Cu"]) * P["REF"][cat],
+                      "L1": gsse(y, "Cu") * sec[cat] + (1 - gsse(y, "Cu")) * P["REF"][cat]}
+                for k in KS:
+                    ef[f"L2k{k}"] = REF["Cu"] * sec[cat] + (1 - REF["Cu"]) * P[f"L2k{k}"][cat]
+                    ef[f"L1+L2k{k}"] = gsse(y, "Cu") * sec[cat] + (1 - gsse(y, "Cu")) * P[f"L2k{k}"][cat]
+                for kk, e in ef.items():
+                    out.append(("Cu", y, cat, kk, e, e / ef["REF"] if ef["REF"] else np.nan))
     return pd.DataFrame(out, columns=["material", "year", "category", "case", "EF_per_kg", "ratio_to_REF"])
 
 
@@ -126,7 +147,7 @@ def vehicle_effect(ratios, method):
         for m, col in (("Cu", "Copper"), ("Al", "Aluminium")):
             r = ratios[(ratios.material == m) & (ratios.year == y)].pivot(index="category", columns="case", values="ratio_to_REF")
             for cat in r.index.intersection(sysd.index):
-                for k in ("L1", "L2", "L1+L2"):
+                for k in [c for c in r.columns if c != "REF"]:
                     d = Im.loc[cat, col] * (r.loc[cat, k] - 1)
                     rows.append((y, m, cat, sysd.loc[cat, "direction"], k, 100 * d / sysd.loc[cat, "I_BEV"],
                                  100 * d / abs(sysd.loc[cat, "A"]) if sysd.loc[cat, "A"] else np.nan))

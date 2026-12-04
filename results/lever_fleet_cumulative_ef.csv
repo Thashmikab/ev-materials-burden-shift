@@ -1,401 +1,801 @@
 pathway,material,category,case,impact
-Electric Engagement,Al,acidification,L1,745343470.8296636
-Electric Engagement,Al,acidification,L1+L2,731633813.429137
-Electric Engagement,Al,acidification,L2,816312611.8347908
-Electric Engagement,Al,acidification,REF,830374828.5541732
-Electric Engagement,Al,climate change,L1,104088128528.54451
-Electric Engagement,Al,climate change,L1+L2,91661599385.31438
-Electric Engagement,Al,climate change,L2,103777396641.67294
-Electric Engagement,Al,climate change,REF,117124886613.49174
-Electric Engagement,Al,climate change: biogenic,L1,186125941.0596702
-Electric Engagement,Al,climate change: biogenic,L1+L2,299303487.2415499
-Electric Engagement,Al,climate change: biogenic,L2,322276261.9210443
-Electric Engagement,Al,climate change: biogenic,REF,196534752.91246033
-Electric Engagement,Al,climate change: fossil,L1,103661282404.63779
-Electric Engagement,Al,climate change: fossil,L1+L2,90097136944.73567
-Electric Engagement,Al,climate change: fossil,L2,102043430810.84076
-Electric Engagement,Al,climate change: fossil,REF,116654131059.92462
-Electric Engagement,Al,climate change: land use and land use change,L1,240720182.84705803
-Electric Engagement,Al,climate change: land use and land use change,L1+L2,1265158953.33716
-Electric Engagement,Al,climate change: land use and land use change,L2,1411689568.9111276
-Electric Engagement,Al,climate change: land use and land use change,REF,274220800.65467256
-Electric Engagement,Al,ecotoxicity: freshwater,L1,396185617310.14185
-Electric Engagement,Al,ecotoxicity: freshwater,L1+L2,407060876565.9734
-Electric Engagement,Al,ecotoxicity: freshwater,L2,418039632393.4817
-Electric Engagement,Al,ecotoxicity: freshwater,REF,404582244195.0084
-Electric Engagement,Al,"ecotoxicity: freshwater, inorganics ",L1,368669589085.91705
-Electric Engagement,Al,"ecotoxicity: freshwater, inorganics ",L1+L2,297758578925.2729
-Electric Engagement,Al,"ecotoxicity: freshwater, inorganics ",L2,295667531803.1898
-Electric Engagement,Al,"ecotoxicity: freshwater, inorganics ",REF,373139962847.83453
-Electric Engagement,Al,"ecotoxicity: freshwater, organics ",L1,27516028224.22481
-Electric Engagement,Al,"ecotoxicity: freshwater, organics ",L1+L2,109302297640.70053
-Electric Engagement,Al,"ecotoxicity: freshwater, organics ",L2,122372100590.2919
-Electric Engagement,Al,"ecotoxicity: freshwater, organics ",REF,31442281347.173912
-Electric Engagement,Al,energy resources: non-renewable,L1,1008034491335.8245
-Electric Engagement,Al,energy resources: non-renewable,L1+L2,1059829006768.8658
-Electric Engagement,Al,energy resources: non-renewable,L2,1197171021413.2585
-Electric Engagement,Al,energy resources: non-renewable,REF,1135051989516.9604
-Electric Engagement,Al,eutrophication: freshwater,L1,31733814.16955636
-Electric Engagement,Al,eutrophication: freshwater,L1+L2,33123449.870530173
-Electric Engagement,Al,eutrophication: freshwater,L2,36135221.24676314
-Electric Engagement,Al,eutrophication: freshwater,REF,34410175.57771848
-Electric Engagement,Al,eutrophication: marine,L1,80706158.53304757
-Electric Engagement,Al,eutrophication: marine,L1+L2,78287430.43790379
-Electric Engagement,Al,eutrophication: marine,L2,87843401.247828
-Electric Engagement,Al,eutrophication: marine,REF,90254439.64266518
-Electric Engagement,Al,eutrophication: terrestrial,L1,821908279.1014836
-Electric Engagement,Al,eutrophication: terrestrial,L1+L2,786571865.1757784
-Electric Engagement,Al,eutrophication: terrestrial,L2,879058825.4087849
-Electric Engagement,Al,eutrophication: terrestrial,REF,915632875.0200229
-Electric Engagement,Al,human toxicity: carcinogenic,L1,166.90702879798647
-Electric Engagement,Al,human toxicity: carcinogenic,L1+L2,417.4933492150742
-Electric Engagement,Al,human toxicity: carcinogenic,L2,467.70215526601
-Electric Engagement,Al,human toxicity: carcinogenic,REF,189.09713392867798
-Electric Engagement,Al,"human toxicity: carcinogenic, inorganics ",L1,24.853503759347706
-Electric Engagement,Al,"human toxicity: carcinogenic, inorganics ",L1+L2,24.752062777761186
-Electric Engagement,Al,"human toxicity: carcinogenic, inorganics ",L2,25.63149001748214
-Electric Engagement,Al,"human toxicity: carcinogenic, inorganics ",REF,25.72182612089209
-Electric Engagement,Al,"human toxicity: carcinogenic, organics ",L1,142.05352503863878
-Electric Engagement,Al,"human toxicity: carcinogenic, organics ",L1+L2,392.7412864373131
-Electric Engagement,Al,"human toxicity: carcinogenic, organics ",L2,442.07066524852786
-Electric Engagement,Al,"human toxicity: carcinogenic, organics ",REF,163.37530780778593
-Electric Engagement,Al,human toxicity: non-carcinogenic,L1,1667.561953366014
-Electric Engagement,Al,human toxicity: non-carcinogenic,L1+L2,1678.0909833374335
-Electric Engagement,Al,human toxicity: non-carcinogenic,L2,1662.8019475176025
-Electric Engagement,Al,human toxicity: non-carcinogenic,REF,1649.3605335069471
-Electric Engagement,Al,"human toxicity: non-carcinogenic, inorganics ",L1,1610.1718692732825
-Electric Engagement,Al,"human toxicity: non-carcinogenic, inorganics ",L1+L2,1622.8859168317924
-Electric Engagement,Al,"human toxicity: non-carcinogenic, inorganics ",L2,1611.8304431395422
-Electric Engagement,Al,"human toxicity: non-carcinogenic, inorganics ",REF,1595.9912436996867
-Electric Engagement,Al,"human toxicity: non-carcinogenic, organics ",L1,57.39008409273157
-Electric Engagement,Al,"human toxicity: non-carcinogenic, organics ",L1+L2,55.20506650564129
-Electric Engagement,Al,"human toxicity: non-carcinogenic, organics ",L2,50.971504378060175
-Electric Engagement,Al,"human toxicity: non-carcinogenic, organics ",REF,53.36928980726045
-Electric Engagement,Al,ionising radiation: human health,L1,6923175064.991194
-Electric Engagement,Al,ionising radiation: human health,L1+L2,11764845443.264109
-Electric Engagement,Al,ionising radiation: human health,L2,13231958205.703691
-Electric Engagement,Al,ionising radiation: human health,REF,7844517268.322734
-Electric Engagement,Al,land use,L1,467939625451.83185
-Electric Engagement,Al,land use,L1+L2,292986801384.6364
-Electric Engagement,Al,land use,L2,324321978290.0321
-Electric Engagement,Al,land use,REF,519043595504.74255
-Electric Engagement,Al,material resources: metals/minerals,L1,484124.93208924815
-Electric Engagement,Al,material resources: metals/minerals,L1+L2,425316.84616404655
-Electric Engagement,Al,material resources: metals/minerals,L2,423328.7839651516
-Electric Engagement,Al,material resources: metals/minerals,REF,489796.2585221047
-Electric Engagement,Al,ozone depletion,L1,1115.950380872151
-Electric Engagement,Al,ozone depletion,L1+L2,1653.5835430322097
-Electric Engagement,Al,ozone depletion,L2,1857.605794358955
-Electric Engagement,Al,ozone depletion,REF,1261.9623426071635
-Electric Engagement,Al,particulate matter formation,L1,9452.953935983736
-Electric Engagement,Al,particulate matter formation,L1+L2,8457.685791687381
-Electric Engagement,Al,particulate matter formation,L2,9624.728249977465
-Electric Engagement,Al,particulate matter formation,REF,10707.530221579707
-Electric Engagement,Al,photochemical oxidant formation: human health,L1,282616184.2594248
-Electric Engagement,Al,photochemical oxidant formation: human health,L1+L2,310292976.8931086
-Electric Engagement,Al,photochemical oxidant formation: human health,L2,347975676.40498763
-Electric Engagement,Al,photochemical oxidant formation: human health,REF,316526864.1159397
-Electric Engagement,Al,water use,L1,34051552045.580482
-Electric Engagement,Al,water use,L1+L2,91750524040.5686
-Electric Engagement,Al,water use,L2,102626489757.14058
-Electric Engagement,Al,water use,REF,38492102915.29439
-Falling Behind,Al,acidification,L1,659521145.2129089
-Falling Behind,Al,acidification,L1+L2,651855902.3628751
-Falling Behind,Al,acidification,L2,737269622.1211853
-Falling Behind,Al,acidification,REF,744869326.7141984
-Falling Behind,Al,climate change,L1,89416552126.59872
-Falling Behind,Al,climate change,L1+L2,81010944369.94322
-Falling Behind,Al,climate change,L2,93207540679.33258
-Falling Behind,Al,climate change,REF,102246497312.30626
-Falling Behind,Al,climate change: biogenic,L1,166766761.26217747
-Falling Behind,Al,climate change: biogenic,L1+L2,255160827.03052098
-Falling Behind,Al,climate change: biogenic,L2,276325383.77181834
-Falling Behind,Al,climate change: biogenic,REF,177135675.59497133
-Falling Behind,Al,climate change: fossil,L1,89036581109.48843
-Falling Behind,Al,climate change: fossil,L1+L2,79744891383.02736
-Falling Behind,Al,climate change: fossil,L2,91789702156.09102
-Falling Behind,Al,climate change: fossil,REF,101822352510.38034
-Falling Behind,Al,climate change: land use and land use change,L1,213204255.84809962
-Falling Behind,Al,climate change: land use and land use change,L1+L2,1010892159.8853374
-Falling Behind,Al,climate change: land use and land use change,L2,1141513139.4697285
-Falling Behind,Al,climate change: land use and land use change,REF,247009126.33094507
-Falling Behind,Al,ecotoxicity: freshwater,L1,350712985245.58105
-Falling Behind,Al,ecotoxicity: freshwater,L1+L2,363127273754.02496
-Falling Behind,Al,ecotoxicity: freshwater,L2,373346849676.5437
-Falling Behind,Al,ecotoxicity: freshwater,REF,358237115662.4794
-Falling Behind,Al,"ecotoxicity: freshwater, inorganics ",L1,326089102325.31824
-Falling Behind,Al,"ecotoxicity: freshwater, inorganics ",L1+L2,274460934239.69333
-Falling Behind,Al,"ecotoxicity: freshwater, inorganics ",L2,272812757582.26028
-Falling Behind,Al,"ecotoxicity: freshwater, inorganics ",REF,329621844375.34515
-Falling Behind,Al,"ecotoxicity: freshwater, organics ",L1,24623882920.26288
-Falling Behind,Al,"ecotoxicity: freshwater, organics ",L1+L2,88666339514.33165
-Falling Behind,Al,"ecotoxicity: freshwater, organics ",L2,100534092094.2834
-Falling Behind,Al,"ecotoxicity: freshwater, organics ",REF,28615271287.13423
-Falling Behind,Al,energy resources: non-renewable,L1,861433858240.5049
-Falling Behind,Al,energy resources: non-renewable,L1+L2,914685620676.0175
-Falling Behind,Al,energy resources: non-renewable,L2,1049743573023.7847
-Falling Behind,Al,energy resources: non-renewable,REF,986068839034.408
-Falling Behind,Al,eutrophication: freshwater,L1,26968528.17383021
-Falling Behind,Al,eutrophication: freshwater,L1+L2,28547650.621903893
-Falling Behind,Al,eutrophication: freshwater,L2,31441121.73759471
-Falling Behind,Al,eutrophication: freshwater,REF,29513612.085024286
-Falling Behind,Al,eutrophication: marine,L1,70253131.11835282
-Falling Behind,Al,eutrophication: marine,L1+L2,69081490.66774337
-Falling Behind,Al,eutrophication: marine,L2,78661253.07524803
-Falling Behind,Al,eutrophication: marine,REF,79739459.1511589
-Falling Behind,Al,eutrophication: terrestrial,L1,717118046.1771826
-Falling Behind,Al,eutrophication: terrestrial,L1+L2,696471400.0397217
-Falling Behind,Al,eutrophication: terrestrial,L2,789418782.2129986
-Falling Behind,Al,eutrophication: terrestrial,REF,810287875.1168264
-Falling Behind,Al,human toxicity: carcinogenic,L1,150.16242074746538
-Falling Behind,Al,human toxicity: carcinogenic,L1+L2,346.4217701149469
-Falling Behind,Al,human toxicity: carcinogenic,L2,393.16769549426226
-Falling Behind,Al,human toxicity: carcinogenic,REF,172.7674275290474
-Falling Behind,Al,"human toxicity: carcinogenic, inorganics ",L1,22.438012820352686
-Falling Behind,Al,"human toxicity: carcinogenic, inorganics ",L1+L2,22.422512160720395
-Falling Behind,Al,"human toxicity: carcinogenic, inorganics ",L2,23.303054287979332
-Falling Behind,Al,"human toxicity: carcinogenic, inorganics ",REF,23.30123147033457
-Falling Behind,Al,"human toxicity: carcinogenic, organics ",L1,127.7244079271127
-Falling Behind,Al,"human toxicity: carcinogenic, organics ",L1+L2,323.9992579542265
-Falling Behind,Al,"human toxicity: carcinogenic, organics ",L2,369.86464120628295
-Falling Behind,Al,"human toxicity: carcinogenic, organics ",REF,149.46619605871285
-Falling Behind,Al,human toxicity: non-carcinogenic,L1,1510.9395891773756
-Falling Behind,Al,human toxicity: non-carcinogenic,L1+L2,1524.1791906515773
-Falling Behind,Al,human toxicity: non-carcinogenic,L2,1506.91090436591
-Falling Behind,Al,human toxicity: non-carcinogenic,REF,1490.555530033855
-Falling Behind,Al,"human toxicity: non-carcinogenic, inorganics ",L1,1458.2269538605663
-Falling Behind,Al,"human toxicity: non-carcinogenic, inorganics ",L1+L2,1473.0918535698988
-Falling Behind,Al,"human toxicity: non-carcinogenic, inorganics ",L2,1460.134177801314
-Falling Behind,Al,"human toxicity: non-carcinogenic, inorganics ",REF,1441.9804899055628
-Falling Behind,Al,"human toxicity: non-carcinogenic, organics ",L1,52.71263531680938
-Falling Behind,Al,"human toxicity: non-carcinogenic, organics ",L1+L2,51.087337081678534
-Falling Behind,Al,"human toxicity: non-carcinogenic, organics ",L2,46.77672656459609
-Falling Behind,Al,"human toxicity: non-carcinogenic, organics ",REF,48.57504012829211
-Falling Behind,Al,ionising radiation: human health,L1,6087056016.254545
-Falling Behind,Al,ionising radiation: human health,L1+L2,9893164227.650503
-Falling Behind,Al,ionising radiation: human health,L2,11292795190.07992
-Falling Behind,Al,ionising radiation: human health,REF,7014682865.666523
-Falling Behind,Al,land use,L1,429360648416.797
-Falling Behind,Al,land use,L1+L2,292060133978.3832
-Falling Behind,Al,land use,L2,327842472410.44037
-Falling Behind,Al,land use,REF,482193254933.243
-Falling Behind,Al,material resources: metals/minerals,L1,451673.1377088793
-Falling Behind,Al,material resources: metals/minerals,L1+L2,402635.4277320779
-Falling Behind,Al,material resources: metals/minerals,L2,402395.43013225205
-Falling Behind,Al,material resources: metals/minerals,REF,458386.67541795474
-Falling Behind,Al,ozone depletion,L1,1010.5830363047937
-Falling Behind,Al,ozone depletion,L1+L2,1424.2366931355243
-Falling Behind,Al,ozone depletion,L2,1622.2383061407904
-Falling Behind,Al,ozone depletion,REF,1159.5291113577111
-Falling Behind,Al,particulate matter formation,L1,8338.094356302754
-Falling Behind,Al,particulate matter formation,L1+L2,7622.4855949518105
-Falling Behind,Al,particulate matter formation,L2,8816.84878859064
-Falling Behind,Al,particulate matter formation,REF,9600.208340768728
-Falling Behind,Al,photochemical oxidant formation: human health,L1,247899721.41025358
-Falling Behind,Al,photochemical oxidant formation: human health,L1+L2,271296033.8157027
-Falling Behind,Al,photochemical oxidant formation: human health,L2,308640245.3789115
-Falling Behind,Al,photochemical oxidant formation: human health,REF,281788438.6697837
-Falling Behind,Al,water use,L1,30069451787.876606
-Falling Behind,Al,water use,L1+L2,75201398391.82114
-Falling Behind,Al,water use,L2,85203714967.03825
-Falling Behind,Al,water use,REF,34534335773.30616
-Holistic Transition,Al,acidification,L1,722597488.3522524
-Holistic Transition,Al,acidification,L1+L2,708836402.5840905
-Holistic Transition,Al,acidification,L2,789090658.5918462
-Holistic Transition,Al,acidification,REF,803214052.148738
-Holistic Transition,Al,climate change,L1,101351952518.9726
-Holistic Transition,Al,climate change,L1+L2,88934107777.75812
-Holistic Transition,Al,climate change,L2,100426298460.71608
-Holistic Transition,Al,climate change,REF,113763722011.30293
-Holistic Transition,Al,climate change: biogenic,L1,180095685.85261783
-Holistic Transition,Al,climate change: biogenic,L1+L2,292775786.800148
-Holistic Transition,Al,climate change: biogenic,L2,315139623.3879042
-Holistic Transition,Al,climate change: biogenic,REF,189985347.08665892
-Holistic Transition,Al,climate change: fossil,L1,100938510733.7739
-Holistic Transition,Al,climate change: fossil,L1+L2,87387968247.19109
-Holistic Transition,Al,climate change: fossil,L2,98713838436.04692
-Holistic Transition,Al,climate change: fossil,REF,113308666381.11479
-Holistic Transition,Al,climate change: land use and land use change,L1,233346099.34608382
-Holistic Transition,Al,climate change: land use and land use change,L1+L2,1253363743.7668896
-Holistic Transition,Al,climate change: land use and land use change,L2,1397320401.2812479
-Holistic Transition,Al,climate change: land use and land use change,REF,265070283.1014851
-Holistic Transition,Al,ecotoxicity: freshwater,L1,383951165617.60706
-Holistic Transition,Al,ecotoxicity: freshwater,L1+L2,394640404828.7792
-Holistic Transition,Al,ecotoxicity: freshwater,L2,405327674758.0844
-Holistic Transition,Al,ecotoxicity: freshwater,REF,392090441198.0337
-Holistic Transition,Al,"ecotoxicity: freshwater, inorganics ",L1,357321181679.9035
-Holistic Transition,Al,"ecotoxicity: freshwater, inorganics ",L1+L2,286589628490.5033
-Holistic Transition,Al,"ecotoxicity: freshwater, inorganics ",L2,284487821295.55634
-Holistic Transition,Al,"ecotoxicity: freshwater, inorganics ",REF,361748943440.0529
-Holistic Transition,Al,"ecotoxicity: freshwater, organics ",L1,26629983937.70365
-Holistic Transition,Al,"ecotoxicity: freshwater, organics ",L1+L2,108050776338.27591
-Holistic Transition,Al,"ecotoxicity: freshwater, organics ",L2,120839853462.52812
-Holistic Transition,Al,"ecotoxicity: freshwater, organics ",REF,30341497757.98086
-Holistic Transition,Al,energy resources: non-renewable,L1,982294734756.3866
-Holistic Transition,Al,energy resources: non-renewable,L1+L2,1033407797897.056
-Holistic Transition,Al,energy resources: non-renewable,L2,1164613509837.4668
-Holistic Transition,Al,energy resources: non-renewable,REF,1103300707946.4265
-Holistic Transition,Al,eutrophication: freshwater,L1,30952190.57580158
-Holistic Transition,Al,eutrophication: freshwater,L1+L2,32317881.710846256
-Holistic Transition,Al,eutrophication: freshwater,L2,35216379.08105603
-Holistic Transition,Al,eutrophication: freshwater,REF,33519677.949892495
-Holistic Transition,Al,eutrophication: marine,L1,78441899.62506224
-Holistic Transition,Al,eutrophication: marine,L1+L2,76007465.8992978
-Holistic Transition,Al,eutrophication: marine,L2,85085685.38145666
-Holistic Transition,Al,eutrophication: marine,REF,87515372.95588121
-Holistic Transition,Al,eutrophication: terrestrial,L1,798564730.020698
-Holistic Transition,Al,eutrophication: terrestrial,L1+L2,763128121.4059454
-Holistic Transition,Al,eutrophication: terrestrial,L2,850924134.1108693
-Holistic Transition,Al,eutrophication: terrestrial,REF,887617515.2333937
-Holistic Transition,Al,human toxicity: carcinogenic,L1,161.40455814310758
-Holistic Transition,Al,human toxicity: carcinogenic,L1+L2,410.87000964051276
-Holistic Transition,Al,human toxicity: carcinogenic,L2,459.6555347284442
-Holistic Transition,Al,human toxicity: carcinogenic,REF,182.373765477033
-Holistic Transition,Al,"human toxicity: carcinogenic, inorganics ",L1,24.01595368561474
-Holistic Transition,Al,"human toxicity: carcinogenic, inorganics ",L1+L2,23.91270040947328
-Holistic Transition,Al,"human toxicity: carcinogenic, inorganics ",L2,24.748396521230152
-Holistic Transition,Al,"human toxicity: carcinogenic, inorganics ",REF,24.840881780202643
-Holistic Transition,Al,"human toxicity: carcinogenic, organics ",L1,137.38860445749285
-Holistic Transition,Al,"human toxicity: carcinogenic, organics ",L1+L2,386.95730923103946
-Holistic Transition,Al,"human toxicity: carcinogenic, organics ",L2,434.9071382072141
-Holistic Transition,Al,"human toxicity: carcinogenic, organics ",REF,157.53288369683037
-Holistic Transition,Al,human toxicity: non-carcinogenic,L1,1610.312823506064
-Holistic Transition,Al,human toxicity: non-carcinogenic,L1+L2,1620.6183863385563
-Holistic Transition,Al,human toxicity: non-carcinogenic,L2,1606.6697037726287
-Holistic Transition,Al,human toxicity: non-carcinogenic,REF,1593.4928647897032
-Holistic Transition,Al,"human toxicity: non-carcinogenic, inorganics ",L1,1555.0191027180554
-Holistic Transition,Al,"human toxicity: non-carcinogenic, inorganics ",L1+L2,1567.5029821641021
-Holistic Transition,Al,"human toxicity: non-carcinogenic, inorganics ",L2,1557.5571398429872
-Holistic Transition,Al,"human toxicity: non-carcinogenic, inorganics ",REF,1541.9904150422306
-Holistic Transition,Al,"human toxicity: non-carcinogenic, organics ",L1,55.293720788008656
-Holistic Transition,Al,"human toxicity: non-carcinogenic, organics ",L1+L2,53.11540417445421
-Holistic Transition,Al,"human toxicity: non-carcinogenic, organics ",L2,49.11256392964138
-Holistic Transition,Al,"human toxicity: non-carcinogenic, organics ",REF,51.50244974747264
-Holistic Transition,Al,ionising radiation: human health,L1,6719685328.987918
-Holistic Transition,Al,ionising radiation: human health,L1+L2,11539206751.35749
-Holistic Transition,Al,ionising radiation: human health,L2,12954114260.568472
-Holistic Transition,Al,ionising radiation: human health,REF,7592824408.653114
-Holistic Transition,Al,land use,L1,451302705089.06836
-Holistic Transition,Al,land use,L1+L2,277142310775.67804
-Holistic Transition,Al,land use,L2,305692157115.98785
-Holistic Transition,Al,land use,REF,499478480327.50696
-Holistic Transition,Al,material resources: metals/minerals,L1,465477.6331696166
-Holistic Transition,Al,material resources: metals/minerals,L1+L2,407037.69530310866
-Holistic Transition,Al,material resources: metals/minerals,L2,404635.44028521044
-Holistic Transition,Al,material resources: metals/minerals,REF,470667.9653732452
-Holistic Transition,Al,ozone depletion,L1,1078.158807435229
-Holistic Transition,Al,ozone depletion,L1+L2,1613.6342763687605
-Holistic Transition,Al,ozone depletion,L2,1809.213513934865
-Holistic Transition,Al,ozone depletion,REF,1216.1160235455236
-Holistic Transition,Al,particulate matter formation,L1,9168.444279769868
-Holistic Transition,Al,particulate matter formation,L1+L2,8175.325715398612
-Holistic Transition,Al,particulate matter formation,L2,9276.854450983092
-Holistic Transition,Al,particulate matter formation,REF,10357.127584937176
-Holistic Transition,Al,photochemical oxidant formation: human health,L1,274365557.920588
-Holistic Transition,Al,photochemical oxidant formation: human health,L1+L2,301855022.4535495
-Holistic Transition,Al,photochemical oxidant formation: human health,L2,337775137.297128
-Holistic Transition,Al,photochemical oxidant formation: human health,REF,306547721.9228568
-Holistic Transition,Al,water use,L1,33021892884.235672
-Holistic Transition,Al,water use,L1+L2,90464719962.62527
-Holistic Transition,Al,water use,L2,101062133020.24321
-Holistic Transition,Al,water use,REF,37230128412.86026
-Hydrogen Evolution,Al,acidification,L1,775897564.1151805
-Hydrogen Evolution,Al,acidification,L1+L2,762347723.6715103
-Hydrogen Evolution,Al,acidification,L2,853272514.0809402
-Hydrogen Evolution,Al,acidification,REF,867155942.4875115
-Hydrogen Evolution,Al,climate change,L1,107695128878.9262
-Hydrogen Evolution,Al,climate change,L1+L2,95307655468.46329
-Hydrogen Evolution,Al,climate change,L2,108300784585.79819
-Hydrogen Evolution,Al,climate change,REF,121608204346.13219
-Hydrogen Evolution,Al,climate change: biogenic,L1,194282087.42360792
-Hydrogen Evolution,Al,climate change: biogenic,L1+L2,307894203.7918285
-Hydrogen Evolution,Al,climate change: biogenic,L2,331709763.08899033
-Hydrogen Evolution,Al,climate change: biogenic,REF,205420555.5509147
-Hydrogen Evolution,Al,climate change: fossil,L1,107250216640.65225
-Hydrogen Evolution,Al,climate change: fossil,L1+L2,93720911105.58533
-Hydrogen Evolution,Al,climate change: fossil,L2,106540185024.30893
-Hydrogen Evolution,Al,climate change: fossil,REF,121116143468.40991
-Hydrogen Evolution,Al,climate change: land use and land use change,L1,250630150.85032243
-Hydrogen Evolution,Al,climate change: land use and land use change,L1+L2,1278850159.0861208
-Hydrogen Evolution,Al,climate change: land use and land use change,L2,1428889798.400261
-Hydrogen Evolution,Al,climate change: land use and land use change,REF,286640322.1713533
-Hydrogen Evolution,Al,ecotoxicity: freshwater,L1,412653340633.9179
-Hydrogen Evolution,Al,ecotoxicity: freshwater,L1+L2,423831342497.57355
-Hydrogen Evolution,Al,ecotoxicity: freshwater,L2,435206638918.21606
-Hydrogen Evolution,Al,ecotoxicity: freshwater,REF,421395202241.2935
-Hydrogen Evolution,Al,"ecotoxicity: freshwater, inorganics ",L1,383939769618.5491
-Hydrogen Evolution,Al,"ecotoxicity: freshwater, inorganics ",L1+L2,313006057269.1305
-Hydrogen Evolution,Al,"ecotoxicity: freshwater, inorganics ",L2,310924015258.01227
-Hydrogen Evolution,Al,"ecotoxicity: freshwater, inorganics ",REF,388451325584.5392
-Hydrogen Evolution,Al,"ecotoxicity: freshwater, organics ",L1,28713571015.368893
-Hydrogen Evolution,Al,"ecotoxicity: freshwater, organics ",L1+L2,110825285228.44307
-Hydrogen Evolution,Al,"ecotoxicity: freshwater, organics ",L2,124282623660.20378
-Hydrogen Evolution,Al,"ecotoxicity: freshwater, organics ",REF,32943876656.754387
-Hydrogen Evolution,Al,energy resources: non-renewable,L1,1041827665207.2969
-Hydrogen Evolution,Al,energy resources: non-renewable,L1+L2,1094678953301.3329
-Hydrogen Evolution,Al,energy resources: non-renewable,L2,1240625397353.8123
-Hydrogen Evolution,Al,energy resources: non-renewable,REF,1177265332821.572
-Hydrogen Evolution,Al,eutrophication: freshwater,L1,32754257.48840092
-Hydrogen Evolution,Al,eutrophication: freshwater,L1+L2,34183051.05682102
-Hydrogen Evolution,Al,eutrophication: freshwater,L2,37351839.330588974
-Hydrogen Evolution,Al,eutrophication: freshwater,REF,35581009.45434977
-Hydrogen Evolution,Al,eutrophication: marine,L1,83716081.01093586
-Hydrogen Evolution,Al,eutrophication: marine,L1+L2,81338167.03703289
-Hydrogen Evolution,Al,eutrophication: marine,L2,91566886.00516126
-Hydrogen Evolution,Al,eutrophication: marine,REF,93931827.50111681
-Hydrogen Evolution,Al,eutrophication: terrestrial,L1,852988475.399285
-Hydrogen Evolution,Al,eutrophication: terrestrial,L1+L2,818002557.9031819
-Hydrogen Evolution,Al,eutrophication: terrestrial,L2,917097531.8026992
-Hydrogen Evolution,Al,eutrophication: terrestrial,REF,953281715.0310892
-Hydrogen Evolution,Al,human toxicity: carcinogenic,L1,174.36262890288867
-Hydrogen Evolution,Al,human toxicity: carcinogenic,L1+L2,425.9480034807865
-Hydrogen Evolution,Al,human toxicity: carcinogenic,L2,478.1421199263164
-Hydrogen Evolution,Al,human toxicity: carcinogenic,REF,198.28191104029736
-Hydrogen Evolution,Al,"human toxicity: carcinogenic, inorganics ",L1,25.991387724740104
-Hydrogen Evolution,Al,"human toxicity: carcinogenic, inorganics ",L1+L2,25.893823923129315
-Hydrogen Evolution,Al,"human toxicity: carcinogenic, inorganics ",L2,26.83484984771026
-Hydrogen Evolution,Al,"human toxicity: carcinogenic, inorganics ",REF,26.920747112120225
-Hydrogen Evolution,Al,"human toxicity: carcinogenic, organics ",L1,148.37124117814858
-Hydrogen Evolution,Al,"human toxicity: carcinogenic, organics ",L1+L2,400.0541795576572
-Hydrogen Evolution,Al,"human toxicity: carcinogenic, organics ",L2,451.30727007860617
-Hydrogen Evolution,Al,"human toxicity: carcinogenic, organics ",REF,171.36116392817718
-Hydrogen Evolution,Al,human toxicity: non-carcinogenic,L1,1745.4980481982082
-Hydrogen Evolution,Al,human toxicity: non-carcinogenic,L1+L2,1756.402080727919
-Hydrogen Evolution,Al,human toxicity: non-carcinogenic,L2,1739.1826018413617
-Hydrogen Evolution,Al,human toxicity: non-carcinogenic,REF,1725.3035929024325
-Hydrogen Evolution,Al,"human toxicity: non-carcinogenic, inorganics ",L1,1685.2362840057306
-Hydrogen Evolution,Al,"human toxicity: non-carcinogenic, inorganics ",L1+L2,1698.328227459206
-Hydrogen Evolution,Al,"human toxicity: non-carcinogenic, inorganics ",L2,1685.6694427019852
-Hydrogen Evolution,Al,"human toxicity: non-carcinogenic, inorganics ",REF,1669.388416012044
-Hydrogen Evolution,Al,"human toxicity: non-carcinogenic, organics ",L1,60.26176419247772
-Hydrogen Evolution,Al,"human toxicity: non-carcinogenic, organics ",L1+L2,58.073853268713094
-Hydrogen Evolution,Al,"human toxicity: non-carcinogenic, organics ",L2,53.5131591393766
-Hydrogen Evolution,Al,"human toxicity: non-carcinogenic, organics ",REF,55.91517689038847
-Hydrogen Evolution,Al,ionising radiation: human health,L1,7195215328.276175
-Hydrogen Evolution,Al,ionising radiation: human health,L1+L2,12057114399.767849
-Hydrogen Evolution,Al,ionising radiation: human health,L2,13597333480.46346
-Hydrogen Evolution,Al,ionising radiation: human health,REF,8184566866.169274
-Hydrogen Evolution,Al,land use,L1,490644030719.1903
-Hydrogen Evolution,Al,land use,L1+L2,314974517598.9974
-Hydrogen Evolution,Al,land use,L2,350283500305.0281
-Hydrogen Evolution,Al,land use,REF,545902450887.94073
-Hydrogen Evolution,Al,material resources: metals/minerals,L1,509783.2207332763
-Hydrogen Evolution,Al,material resources: metals/minerals,L1+L2,450542.0245572822
-Hydrogen Evolution,Al,material resources: metals/minerals,L2,449158.60462652775
-Hydrogen Evolution,Al,material resources: metals/minerals,REF,516149.6719582299
-Hydrogen Evolution,Al,ozone depletion,L1,1167.293413118765
-Hydrogen Evolution,Al,ozone depletion,L1+L2,1706.6093511439844
-Hydrogen Evolution,Al,ozone depletion,L2,1922.5152054888167
-Hydrogen Evolution,Al,ozone depletion,REF,1324.7133512657042
-Hydrogen Evolution,Al,particulate matter formation,L1,9834.546152727004
-Hydrogen Evolution,Al,particulate matter formation,L1+L2,8839.67570273562
-Hydrogen Evolution,Al,particulate matter formation,L2,10099.40638077832
-Hydrogen Evolution,Al,particulate matter formation,REF,11182.156329485933
-Hydrogen Evolution,Al,photochemical oxidant formation: human health,L1,293639512.55871093
-Hydrogen Evolution,Al,photochemical oxidant formation: human health,L1+L2,321547670.0941642
-Hydrogen Evolution,Al,photochemical oxidant formation: human health,L2,361711748.114783
-Hydrogen Evolution,Al,photochemical oxidant formation: human health,REF,329984766.81252056
-Hydrogen Evolution,Al,water use,L1,35433307622.52093
-Hydrogen Evolution,Al,water use,L1+L2,93358696250.2105
-Hydrogen Evolution,Al,water use,L2,104620934590.17746
-Hydrogen Evolution,Al,water use,REF,40201742103.1087
+Electric Engagement,Al,acidification,L1,745197957.6717467
+Electric Engagement,Al,acidification,L1+L2k1,745197957.6717467
+Electric Engagement,Al,acidification,L1+L2k2,744137020.9784173
+Electric Engagement,Al,acidification,L1+L2k3,743533796.0527941
+Electric Engagement,Al,acidification,L2k1,830339227.6604891
+Electric Engagement,Al,acidification,L2k2,829137353.4828676
+Electric Engagement,Al,acidification,L2k3,828518615.9472147
+Electric Engagement,Al,acidification,REF,830339227.6604891
+Electric Engagement,Al,climate change,L1,103596161422.29625
+Electric Engagement,Al,climate change,L1+L2k1,103596161422.29625
+Electric Engagement,Al,climate change,L1+L2k2,102994593963.94026
+Electric Engagement,Al,climate change,L1+L2k3,102447826681.63814
+Electric Engagement,Al,climate change,L2k1,116608036027.60428
+Electric Engagement,Al,climate change,L2k2,115950307495.9717
+Electric Engagement,Al,climate change,L2k3,115363017937.21167
+Electric Engagement,Al,climate change,REF,116608036027.60428
+Electric Engagement,Al,climate change: biogenic,L1,192957029.38603425
+Electric Engagement,Al,climate change: biogenic,L1+L2k1,192957029.38603425
+Electric Engagement,Al,climate change: biogenic,L1+L2k2,196085565.1236756
+Electric Engagement,Al,climate change: biogenic,L1+L2k3,201065377.15567833
+Electric Engagement,Al,climate change: biogenic,L2k1,204412787.01911134
+Electric Engagement,Al,climate change: biogenic,L2k2,207600005.70521572
+Electric Engagement,Al,climate change: biogenic,L2k3,213132632.1015934
+Electric Engagement,Al,climate change: biogenic,REF,204412787.01911134
+Electric Engagement,Al,climate change: fossil,L1,103101319576.70549
+Electric Engagement,Al,climate change: fossil,L1+L2k1,103101319576.70549
+Electric Engagement,Al,climate change: fossil,L1+L2k2,102467637604.1664
+Electric Engagement,Al,climate change: fossil,L1+L2k3,101870815203.9307
+Electric Engagement,Al,climate change: fossil,L2k1,116058974725.62839
+Electric Engagement,Al,climate change: fossil,L2k2,115368389438.00523
+Electric Engagement,Al,climate change: fossil,L2k3,114725518627.04555
+Electric Engagement,Al,climate change: fossil,REF,116058974725.62839
+Electric Engagement,Al,climate change: land use and land use change,L1,301884816.2047351
+Electric Engagement,Al,climate change: land use and land use change,L1+L2k1,301884816.2047351
+Electric Engagement,Al,climate change: land use and land use change,L1+L2k2,330870794.650187
+Electric Engagement,Al,climate change: land use and land use change,L1+L2k3,375946100.5517515
+Electric Engagement,Al,climate change: land use and land use change,L2k1,344648514.9567886
+Electric Engagement,Al,climate change: land use and land use change,L2k2,374318052.2612406
+Electric Engagement,Al,climate change: land use and land use change,L2k3,424366678.06452465
+Electric Engagement,Al,climate change: land use and land use change,REF,344648514.9567886
+Electric Engagement,Al,ecotoxicity: freshwater,L1,397616699208.11804
+Electric Engagement,Al,ecotoxicity: freshwater,L1+L2k1,397616699208.11804
+Electric Engagement,Al,ecotoxicity: freshwater,L1+L2k2,397142640124.655
+Electric Engagement,Al,ecotoxicity: freshwater,L1+L2k3,397621151531.9116
+Electric Engagement,Al,ecotoxicity: freshwater,L2k1,406384210272.7586
+Electric Engagement,Al,ecotoxicity: freshwater,L2k2,405766494356.47406
+Electric Engagement,Al,ecotoxicity: freshwater,L2k3,406358619437.2069
+Electric Engagement,Al,ecotoxicity: freshwater,REF,406384210272.7586
+Electric Engagement,Al,"ecotoxicity: freshwater, inorganics ",L1,365138015788.3167
+Electric Engagement,Al,"ecotoxicity: freshwater, inorganics ",L1+L2k1,365138015788.3167
+Electric Engagement,Al,"ecotoxicity: freshwater, inorganics ",L1+L2k2,362429420191.7804
+Electric Engagement,Al,"ecotoxicity: freshwater, inorganics ",L1+L2k3,359309335744.71204
+Electric Engagement,Al,"ecotoxicity: freshwater, inorganics ",L2k1,369212842543.5852
+Electric Engagement,Al,"ecotoxicity: freshwater, inorganics ",L2k2,366322388915.9058
+Electric Engagement,Al,"ecotoxicity: freshwater, inorganics ",L2k3,362913601949.94147
+Electric Engagement,Al,"ecotoxicity: freshwater, inorganics ",REF,369212842543.5852
+Electric Engagement,Al,"ecotoxicity: freshwater, organics ",L1,32478683419.801323
+Electric Engagement,Al,"ecotoxicity: freshwater, organics ",L1+L2k1,32478683419.801323
+Electric Engagement,Al,"ecotoxicity: freshwater, organics ",L1+L2k2,34713219932.87468
+Electric Engagement,Al,"ecotoxicity: freshwater, organics ",L1+L2k3,38311815787.19961
+Electric Engagement,Al,"ecotoxicity: freshwater, organics ",L2k1,37171367729.17343
+Electric Engagement,Al,"ecotoxicity: freshwater, organics ",L2k2,39444105440.5683
+Electric Engagement,Al,"ecotoxicity: freshwater, organics ",L2k3,43445017487.26549
+Electric Engagement,Al,"ecotoxicity: freshwater, organics ",REF,37171367729.17343
+Electric Engagement,Al,energy resources: non-renewable,L1,1013631980726.6608
+Electric Engagement,Al,energy resources: non-renewable,L1+L2k1,1013631980726.6608
+Electric Engagement,Al,energy resources: non-renewable,L1+L2k2,1012592408693.9321
+Electric Engagement,Al,energy resources: non-renewable,L1+L2k3,1014871367372.986
+Electric Engagement,Al,energy resources: non-renewable,L2k1,1141998430475.638
+Electric Engagement,Al,energy resources: non-renewable,L2k2,1140518464323.8347
+Electric Engagement,Al,energy resources: non-renewable,L2k3,1143251701727.2717
+Electric Engagement,Al,energy resources: non-renewable,REF,1141998430475.638
+Electric Engagement,Al,eutrophication: freshwater,L1,31930465.223443903
+Electric Engagement,Al,eutrophication: freshwater,L1+L2k1,31930465.223443903
+Electric Engagement,Al,eutrophication: freshwater,L1+L2k2,31856102.111242056
+Electric Engagement,Al,eutrophication: freshwater,L1+L2k3,31917246.0820849
+Electric Engagement,Al,eutrophication: freshwater,L2k1,34658325.365241505
+Electric Engagement,Al,eutrophication: freshwater,L2k2,34561979.59659441
+Electric Engagement,Al,eutrophication: freshwater,L2k3,34637881.60603237
+Electric Engagement,Al,eutrophication: freshwater,REF,34658325.365241505
+Electric Engagement,Al,eutrophication: marine,L1,80719175.6387608
+Electric Engagement,Al,eutrophication: marine,L1+L2k1,80719175.6387608
+Electric Engagement,Al,eutrophication: marine,L1+L2k2,80493310.46067491
+Electric Engagement,Al,eutrophication: marine,L1+L2k3,80386886.42448859
+Electric Engagement,Al,eutrophication: marine,L2k1,90300417.84566586
+Electric Engagement,Al,eutrophication: marine,L2k2,90042268.2639195
+Electric Engagement,Al,eutrophication: marine,L2k3,89936182.57454666
+Electric Engagement,Al,eutrophication: marine,REF,90300417.84566586
+Electric Engagement,Al,eutrophication: terrestrial,L1,821315635.132633
+Electric Engagement,Al,eutrophication: terrestrial,L1+L2k1,821315635.132633
+Electric Engagement,Al,eutrophication: terrestrial,L1+L2k2,818798674.6760216
+Electric Engagement,Al,eutrophication: terrestrial,L1+L2k3,817243872.4632906
+Electric Engagement,Al,eutrophication: terrestrial,L2k1,915249757.5159684
+Electric Engagement,Al,eutrophication: terrestrial,L2k2,912414358.6542339
+Electric Engagement,Al,eutrophication: terrestrial,L2k3,910805100.4713395
+Electric Engagement,Al,eutrophication: terrestrial,REF,915249757.5159684
+Electric Engagement,Al,human toxicity: carcinogenic,L1,182.12758502820853
+Electric Engagement,Al,human toxicity: carcinogenic,L1+L2k1,182.12758502820853
+Electric Engagement,Al,human toxicity: carcinogenic,L1+L2k2,188.9586249946902
+Electric Engagement,Al,human toxicity: carcinogenic,L1+L2k3,199.98442309304207
+Electric Engagement,Al,human toxicity: carcinogenic,L2k1,206.67039241795936
+Electric Engagement,Al,human toxicity: carcinogenic,L2k2,213.61437580636323
+Electric Engagement,Al,human toxicity: carcinogenic,L2k3,225.87299674520582
+Electric Engagement,Al,human toxicity: carcinogenic,REF,206.67039241795936
+Electric Engagement,Al,"human toxicity: carcinogenic, inorganics ",L1,24.861128351661304
+Electric Engagement,Al,"human toxicity: carcinogenic, inorganics ",L1+L2k1,24.861128351661304
+Electric Engagement,Al,"human toxicity: carcinogenic, inorganics ",L1+L2k2,24.844576952968094
+Electric Engagement,Al,"human toxicity: carcinogenic, inorganics ",L1+L2k3,24.840113549778287
+Electric Engagement,Al,"human toxicity: carcinogenic, inorganics ",L2k1,25.7332304404256
+Electric Engagement,Al,"human toxicity: carcinogenic, inorganics ",L2k2,25.71387654379201
+Electric Engagement,Al,"human toxicity: carcinogenic, inorganics ",L2k3,25.709901755241976
+Electric Engagement,Al,"human toxicity: carcinogenic, inorganics ",REF,25.7332304404256
+Electric Engagement,Al,"human toxicity: carcinogenic, organics ",L1,157.26645667654725
+Electric Engagement,Al,"human toxicity: carcinogenic, organics ",L1+L2k1,157.26645667654725
+Electric Engagement,Al,"human toxicity: carcinogenic, organics ",L1+L2k2,164.11404804172213
+Electric Engagement,Al,"human toxicity: carcinogenic, organics ",L1+L2k3,175.1443095432638
+Electric Engagement,Al,"human toxicity: carcinogenic, organics ",L2k1,180.9371619775338
+Electric Engagement,Al,"human toxicity: carcinogenic, organics ",L2k2,187.90049926257123
+Electric Engagement,Al,"human toxicity: carcinogenic, organics ",L2k3,200.16309498996387
+Electric Engagement,Al,"human toxicity: carcinogenic, organics ",REF,180.9371619775338
+Electric Engagement,Al,human toxicity: non-carcinogenic,L1,1669.284836684086
+Electric Engagement,Al,human toxicity: non-carcinogenic,L1+L2k1,1669.284836684086
+Electric Engagement,Al,human toxicity: non-carcinogenic,L1+L2k2,1668.488508003499
+Electric Engagement,Al,human toxicity: non-carcinogenic,L1+L2k3,1668.9517853222414
+Electric Engagement,Al,human toxicity: non-carcinogenic,L2k1,1651.5529591483628
+Electric Engagement,Al,human toxicity: non-carcinogenic,L2k2,1650.5433779398847
+Electric Engagement,Al,human toxicity: non-carcinogenic,L2k3,1651.1348001563535
+Electric Engagement,Al,human toxicity: non-carcinogenic,REF,1651.5529591483628
+Electric Engagement,Al,"human toxicity: non-carcinogenic, inorganics ",L1,1612.011474994904
+Electric Engagement,Al,"human toxicity: non-carcinogenic, inorganics ",L1+L2k1,1612.011474994904
+Electric Engagement,Al,"human toxicity: non-carcinogenic, inorganics ",L1+L2k2,1611.2907054584314
+Electric Engagement,Al,"human toxicity: non-carcinogenic, inorganics ",L1+L2k3,1611.850123551006
+Electric Engagement,Al,"human toxicity: non-carcinogenic, inorganics ",L2k1,1598.3151989842063
+Electric Engagement,Al,"human toxicity: non-carcinogenic, inorganics ",L2k2,1597.385093250394
+Electric Engagement,Al,"human toxicity: non-carcinogenic, inorganics ",L2k3,1598.0820180257476
+Electric Engagement,Al,"human toxicity: non-carcinogenic, inorganics ",REF,1598.3151989842063
+Electric Engagement,Al,"human toxicity: non-carcinogenic, organics ",L1,57.27336168918223
+Electric Engagement,Al,"human toxicity: non-carcinogenic, organics ",L1+L2k1,57.27336168918223
+Electric Engagement,Al,"human toxicity: non-carcinogenic, organics ",L1+L2k2,57.19780254506763
+Electric Engagement,Al,"human toxicity: non-carcinogenic, organics ",L1+L2k3,57.101661771235655
+Electric Engagement,Al,"human toxicity: non-carcinogenic, organics ",L2k1,53.2377601641566
+Electric Engagement,Al,"human toxicity: non-carcinogenic, organics ",L2k2,53.15828468949083
+Electric Engagement,Al,"human toxicity: non-carcinogenic, organics ",L2k3,53.05278213060602
+Electric Engagement,Al,"human toxicity: non-carcinogenic, organics ",REF,53.2377601641566
+Electric Engagement,Al,ionising radiation: human health,L1,7221553536.576844
+Electric Engagement,Al,ionising radiation: human health,L1+L2k1,7221553536.576844
+Electric Engagement,Al,ionising radiation: human health,L1+L2k2,7349242058.279211
+Electric Engagement,Al,ionising radiation: human health,L1+L2k3,7562275554.923219
+Electric Engagement,Al,ionising radiation: human health,L2k1,8189726306.695204
+Electric Engagement,Al,ionising radiation: human health,L2k2,8318612070.812259
+Electric Engagement,Al,ionising radiation: human health,L2k3,8555659472.05702
+Electric Engagement,Al,ionising radiation: human health,REF,8189726306.695204
+Electric Engagement,Al,land use,L1,457670428490.169
+Electric Engagement,Al,land use,L1+L2k1,457670428490.169
+Electric Engagement,Al,land use,L1+L2k2,452543776933.9187
+Electric Engagement,Al,land use,L1+L2k3,444845852674.9621
+Electric Engagement,Al,land use,L2k1,507223665841.9796
+Electric Engagement,Al,land use,L2k2,501908093189.848
+Electric Engagement,Al,land use,L2k3,493340342032.40076
+Electric Engagement,Al,land use,REF,507223665841.9796
+Electric Engagement,Al,material resources: metals/minerals,L1,480107.821006053
+Electric Engagement,Al,material resources: metals/minerals,L1+L2k1,480107.821006053
+Electric Engagement,Al,material resources: metals/minerals,L1+L2k2,478949.82052783045
+Electric Engagement,Al,material resources: metals/minerals,L1+L2k3,476362.26474712155
+Electric Engagement,Al,material resources: metals/minerals,L2k1,485060.2338270722
+Electric Engagement,Al,material resources: metals/minerals,L2k2,483947.1207610928
+Electric Engagement,Al,material resources: metals/minerals,L2k3,481022.5518805869
+Electric Engagement,Al,material resources: metals/minerals,REF,485060.2338270722
+Electric Engagement,Al,ozone depletion,L1,1146.7775182837443
+Electric Engagement,Al,ozone depletion,L1+L2k1,1146.7775182837443
+Electric Engagement,Al,ozone depletion,L1+L2k2,1163.2620991422364
+Electric Engagement,Al,ozone depletion,L1+L2k3,1186.9179582772788
+Electric Engagement,Al,ozone depletion,L2k1,1297.245059087819
+Electric Engagement,Al,ozone depletion,L2k2,1314.3789663613213
+Electric Engagement,Al,ozone depletion,L2k3,1340.5872782384001
+Electric Engagement,Al,ozone depletion,REF,1297.245059087819
+Electric Engagement,Al,particulate matter formation,L1,9405.30020862138
+Electric Engagement,Al,particulate matter formation,L1+L2k1,9405.30020862138
+Electric Engagement,Al,particulate matter formation,L1+L2k2,9365.370339285657
+Electric Engagement,Al,particulate matter formation,L1+L2k3,9321.578540936618
+Electric Engagement,Al,particulate matter formation,L2k1,10655.042391401254
+Electric Engagement,Al,particulate matter formation,L2k2,10612.243648078711
+Electric Engagement,Al,particulate matter formation,L2k3,10564.600361328212
+Electric Engagement,Al,particulate matter formation,REF,10655.042391401254
+Electric Engagement,Al,photochemical oxidant formation: human health,L1,284662052.2265888
+Electric Engagement,Al,photochemical oxidant formation: human health,L1+L2k1,284662052.2265888
+Electric Engagement,Al,photochemical oxidant formation: human health,L1+L2k2,285051742.011189
+Electric Engagement,Al,photochemical oxidant formation: human health,L1+L2k3,286269520.8870711
+Electric Engagement,Al,photochemical oxidant formation: human health,L2k1,318961286.08307695
+Electric Engagement,Al,photochemical oxidant formation: human health,L2k2,319294359.59737587
+Electric Engagement,Al,photochemical oxidant formation: human health,L2k3,320678107.338094
+Electric Engagement,Al,photochemical oxidant formation: human health,REF,318961286.08307695
+Electric Engagement,Al,water use,L1,37539117801.29105
+Electric Engagement,Al,water use,L1+L2k1,37539117801.29105
+Electric Engagement,Al,water use,L1+L2k2,39129061581.139435
+Electric Engagement,Al,water use,L1+L2k3,41667816348.918915
+Electric Engagement,Al,water use,L2k1,42516004878.76786
+Electric Engagement,Al,water use,L2k2,44135928957.376854
+Electric Engagement,Al,water use,L2k3,46957841978.41808
+Electric Engagement,Al,water use,REF,42516004878.76786
+Falling Behind,Al,acidification,L1,659728357.884637
+Falling Behind,Al,acidification,L1+L2k1,659728357.884637
+Falling Behind,Al,acidification,L1+L2k2,658846603.8421059
+Falling Behind,Al,acidification,L1+L2k3,658509333.1567044
+Falling Behind,Al,acidification,L2k1,745226727.4128481
+Falling Behind,Al,acidification,L2k2,744200552.7100132
+Falling Behind,Al,acidification,L2k3,743866165.7079207
+Falling Behind,Al,acidification,REF,745226727.4128481
+Falling Behind,Al,climate change,L1,89109472470.15384
+Falling Behind,Al,climate change,L1+L2k1,89109472470.15384
+Falling Behind,Al,climate change,L1+L2k2,88676858644.01303
+Falling Behind,Al,climate change,L1+L2k3,88307011902.7202
+Falling Behind,Al,climate change,L2k1,101929319253.93428
+Falling Behind,Al,climate change,L2k2,101451069128.60457
+Falling Behind,Al,climate change,L2k3,101053355036.75372
+Falling Behind,Al,climate change,REF,101929319253.93428
+Falling Behind,Al,climate change: biogenic,L1,172909591.56064886
+Falling Behind,Al,climate change: biogenic,L1+L2k1,172909591.56064886
+Falling Behind,Al,climate change: biogenic,L1+L2k2,174545439.0497917
+Falling Behind,Al,climate change: biogenic,L1+L2k3,178434777.9435988
+Falling Behind,Al,climate change: biogenic,L2k1,184346497.2029495
+Falling Behind,Al,climate change: biogenic,L2k2,185864369.91453385
+Falling Behind,Al,climate change: biogenic,L2k3,190228717.07431513
+Falling Behind,Al,climate change: biogenic,REF,184346497.2029495
+Falling Behind,Al,climate change: fossil,L1,88668657086.60968
+Falling Behind,Al,climate change: fossil,L1+L2k1,88668657086.60968
+Falling Behind,Al,climate change: fossil,L1+L2k2,88218912413.55986
+Falling Behind,Al,climate change: fossil,L1+L2k3,87810078065.59558
+Falling Behind,Al,climate change: fossil,L2k1,101433849610.30759
+Falling Behind,Al,climate change: fossil,L2k2,100939479279.20288
+Falling Behind,Al,climate change: fossil,L2k3,100498042663.61415
+Falling Behind,Al,climate change: fossil,REF,101433849610.30759
+Falling Behind,Al,climate change: land use and land use change,L1,267905791.9835156
+Falling Behind,Al,climate change: land use and land use change,L1+L2k1,267905791.9835156
+Falling Behind,Al,climate change: land use and land use change,L1+L2k2,283400791.4033765
+Falling Behind,Al,climate change: land use and land use change,L1+L2k3,318499059.181015
+Falling Behind,Al,climate change: land use and land use change,L2k1,311123146.4237534
+Falling Behind,Al,climate change: land use and land use change,L2k2,325725479.487158
+Falling Behind,Al,climate change: land use and land use change,L2k3,365083656.06526446
+Falling Behind,Al,climate change: land use and land use change,REF,311123146.4237534
+Falling Behind,Al,ecotoxicity: freshwater,L1,352407001468.89954
+Falling Behind,Al,ecotoxicity: freshwater,L1+L2k1,352407001468.89954
+Falling Behind,Al,ecotoxicity: freshwater,L1+L2k2,351805442634.3241
+Falling Behind,Al,ecotoxicity: freshwater,L1+L2k3,352351671328.6956
+Falling Behind,Al,ecotoxicity: freshwater,L2k1,360355493223.76953
+Falling Behind,Al,ecotoxicity: freshwater,L2k2,359566772255.71704
+Falling Behind,Al,ecotoxicity: freshwater,L2k3,360231600552.3358
+Falling Behind,Al,ecotoxicity: freshwater,REF,360355493223.76953
+Falling Behind,Al,"ecotoxicity: freshwater, inorganics ",L1,323304941763.9565
+Falling Behind,Al,"ecotoxicity: freshwater, inorganics ",L1+L2k1,323304941763.9565
+Falling Behind,Al,"ecotoxicity: freshwater, inorganics ",L1+L2k2,321545823533.7832
+Falling Behind,Al,"ecotoxicity: freshwater, inorganics ",L1+L2k3,319274184138.01575
+Falling Behind,Al,"ecotoxicity: freshwater, inorganics ",L2k1,326478556643.8501
+Falling Behind,Al,"ecotoxicity: freshwater, inorganics ",L2k2,324622644737.5537
+Falling Behind,Al,"ecotoxicity: freshwater, inorganics ",L2k3,322123044918.65796
+Falling Behind,Al,"ecotoxicity: freshwater, inorganics ",REF,326478556643.8501
+Falling Behind,Al,"ecotoxicity: freshwater, organics ",L1,29102059704.94313
+Falling Behind,Al,"ecotoxicity: freshwater, organics ",L1+L2k1,29102059704.94313
+Falling Behind,Al,"ecotoxicity: freshwater, organics ",L1+L2k2,30259619100.54093
+Falling Behind,Al,"ecotoxicity: freshwater, organics ",L1+L2k3,33077487190.67996
+Falling Behind,Al,"ecotoxicity: freshwater, organics ",L2k1,33876936579.919453
+Falling Behind,Al,"ecotoxicity: freshwater, organics ",L2k2,34944127518.16336
+Falling Behind,Al,"ecotoxicity: freshwater, organics ",L2k3,38108555633.677925
+Falling Behind,Al,"ecotoxicity: freshwater, organics ",REF,33876936579.919453
+Falling Behind,Al,energy resources: non-renewable,L1,867781773142.6277
+Falling Behind,Al,energy resources: non-renewable,L1+L2k1,867781773142.6277
+Falling Behind,Al,energy resources: non-renewable,L1+L2k2,866120013334.83
+Falling Behind,Al,energy resources: non-renewable,L1+L2k3,868463090881.9926
+Falling Behind,Al,energy resources: non-renewable,L2k1,993940225697.1647
+Falling Behind,Al,energy resources: non-renewable,L2k2,991672215625.4731
+Falling Behind,Al,energy resources: non-renewable,L2k3,994473903921.0057
+Falling Behind,Al,energy resources: non-renewable,REF,993940225697.1647
+Falling Behind,Al,eutrophication: freshwater,L1,27200730.751545586
+Falling Behind,Al,eutrophication: freshwater,L1+L2k1,27200730.751545586
+Falling Behind,Al,eutrophication: freshwater,L1+L2k2,27107490.949260697
+Falling Behind,Al,eutrophication: freshwater,L1+L2k3,27176972.336975936
+Falling Behind,Al,eutrophication: freshwater,L2k1,29804670.05700536
+Falling Behind,Al,eutrophication: freshwater,L2k2,29683232.934450485
+Falling Behind,Al,eutrophication: freshwater,L2k3,29768043.359163582
+Falling Behind,Al,eutrophication: freshwater,REF,29804670.05700536
+Falling Behind,Al,eutrophication: marine,L1,70344080.74957952
+Falling Behind,Al,eutrophication: marine,L1+L2k1,70344080.74957952
+Falling Behind,Al,eutrophication: marine,L1+L2k2,70150026.75869918
+Falling Behind,Al,eutrophication: marine,L1+L2k3,70098474.57887237
+Falling Behind,Al,eutrophication: marine,L2k1,79872936.49326505
+Falling Behind,Al,eutrophication: marine,L2k2,79644577.01647875
+Falling Behind,Al,eutrophication: marine,L2k3,79597135.94913867
+Falling Behind,Al,eutrophication: marine,REF,79872936.49326505
+Falling Behind,Al,eutrophication: terrestrial,L1,717352885.2324306
+Falling Behind,Al,eutrophication: terrestrial,L1+L2k1,717352885.2324306
+Falling Behind,Al,eutrophication: terrestrial,L1+L2k2,715301141.317086
+Falling Behind,Al,eutrophication: terrestrial,L1+L2k3,714392688.8870378
+Falling Behind,Al,eutrophication: terrestrial,L2k1,810822645.3149962
+Falling Behind,Al,eutrophication: terrestrial,L2k2,808451394.9412895
+Falling Behind,Al,eutrophication: terrestrial,L2k3,807533154.8535211
+Falling Behind,Al,eutrophication: terrestrial,REF,810822645.3149962
+Falling Behind,Al,human toxicity: carcinogenic,L1,163.90302425504115
+Falling Behind,Al,human toxicity: carcinogenic,L1+L2k1,163.90302425504115
+Falling Behind,Al,human toxicity: carcinogenic,L1+L2k2,167.43324349180375
+Falling Behind,Al,human toxicity: carcinogenic,L1+L2k3,176.06865486397294
+Falling Behind,Al,human toxicity: carcinogenic,L2k1,188.91390731473805
+Falling Behind,Al,human toxicity: carcinogenic,L2k2,192.1626511099863
+Falling Behind,Al,human toxicity: carcinogenic,L2k3,201.86026290045578
+Falling Behind,Al,human toxicity: carcinogenic,REF,188.91390731473805
+Falling Behind,Al,"human toxicity: carcinogenic, inorganics ",L1,22.451793355724707
+Falling Behind,Al,"human toxicity: carcinogenic, inorganics ",L1+L2k1,22.451793355724707
+Falling Behind,Al,"human toxicity: carcinogenic, inorganics ",L1+L2k2,22.436648762305044
+Falling Behind,Al,"human toxicity: carcinogenic, inorganics ",L1+L2k3,22.435966733281223
+Falling Behind,Al,"human toxicity: carcinogenic, inorganics ",L2k1,23.31965994422991
+Falling Behind,Al,"human toxicity: carcinogenic, inorganics ",L2k2,23.301391878287312
+Falling Behind,Al,"human toxicity: carcinogenic, inorganics ",L2k3,23.30147208226368
+Falling Behind,Al,"human toxicity: carcinogenic, inorganics ",REF,23.31965994422991
+Falling Behind,Al,"human toxicity: carcinogenic, organics ",L1,141.45123089931647
+Falling Behind,Al,"human toxicity: carcinogenic, organics ",L1+L2k1,141.45123089931647
+Falling Behind,Al,"human toxicity: carcinogenic, organics ",L1+L2k2,144.99659472949872
+Falling Behind,Al,"human toxicity: carcinogenic, organics ",L1+L2k3,153.63268813069172
+Falling Behind,Al,"human toxicity: carcinogenic, organics ",L2k1,165.59424737050819
+Falling Behind,Al,"human toxicity: carcinogenic, organics ",L2k2,168.86125923169902
+Falling Behind,Al,"human toxicity: carcinogenic, organics ",L2k3,178.5587908181921
+Falling Behind,Al,"human toxicity: carcinogenic, organics ",REF,165.59424737050819
+Falling Behind,Al,human toxicity: non-carcinogenic,L1,1513.0351956260783
+Falling Behind,Al,human toxicity: non-carcinogenic,L1+L2k1,1513.0351956260783
+Falling Behind,Al,human toxicity: non-carcinogenic,L1+L2k2,1512.1046741071054
+Falling Behind,Al,human toxicity: non-carcinogenic,L1+L2k3,1512.68721657197
+Falling Behind,Al,human toxicity: non-carcinogenic,L2k1,1493.1928028990126
+Falling Behind,Al,human toxicity: non-carcinogenic,L2k2,1491.9948029750758
+Falling Behind,Al,human toxicity: non-carcinogenic,L2k3,1492.7144394456861
+Falling Behind,Al,human toxicity: non-carcinogenic,REF,1493.1928028990126
+Falling Behind,Al,"human toxicity: non-carcinogenic, inorganics ",L1,1460.4193138337994
+Falling Behind,Al,"human toxicity: non-carcinogenic, inorganics ",L1+L2k1,1460.4193138337994
+Falling Behind,Al,"human toxicity: non-carcinogenic, inorganics ",L1+L2k2,1459.5350650349876
+Falling Behind,Al,"human toxicity: non-carcinogenic, inorganics ",L1+L2k3,1460.189120622198
+Falling Behind,Al,"human toxicity: non-carcinogenic, inorganics ",L2k1,1444.7287112241236
+Falling Behind,Al,"human toxicity: non-carcinogenic, inorganics ",L2k2,1443.5780144403889
+Falling Behind,Al,"human toxicity: non-carcinogenic, inorganics ",L2k3,1444.376776707802
+Falling Behind,Al,"human toxicity: non-carcinogenic, inorganics ",REF,1444.7287112241236
+Falling Behind,Al,"human toxicity: non-carcinogenic, organics ",L1,52.61588179227914
+Falling Behind,Al,"human toxicity: non-carcinogenic, organics ",L1+L2k1,52.61588179227914
+Falling Behind,Al,"human toxicity: non-carcinogenic, organics ",L1+L2k2,52.56960907211787
+Falling Behind,Al,"human toxicity: non-carcinogenic, organics ",L1+L2k3,52.498095949772114
+Falling Behind,Al,"human toxicity: non-carcinogenic, organics ",L2k1,48.46409167488885
+Falling Behind,Al,"human toxicity: non-carcinogenic, organics ",L2k2,48.41678853468686
+Falling Behind,Al,"human toxicity: non-carcinogenic, organics ",L2k3,48.33766273788423
+Falling Behind,Al,"human toxicity: non-carcinogenic, organics ",REF,48.46409167488885
+Falling Behind,Al,ionising radiation: human health,L1,6358268464.375861
+Falling Behind,Al,ionising radiation: human health,L1+L2k1,6358268464.375861
+Falling Behind,Al,ionising radiation: human health,L1+L2k2,6421993538.857389
+Falling Behind,Al,ionising radiation: human health,L1+L2k3,6589462300.158812
+Falling Behind,Al,ionising radiation: human health,L2k1,7334008250.196672
+Falling Behind,Al,ionising radiation: human health,L2k2,7391156750.214902
+Falling Behind,Al,ionising radiation: human health,L2k3,7579393692.489092
+Falling Behind,Al,ionising radiation: human health,REF,7334008250.196672
+Falling Behind,Al,land use,L1,420168476367.6107
+Falling Behind,Al,land use,L1+L2k1,420168476367.6107
+Falling Behind,Al,land use,L1+L2k2,417278203146.2166
+Falling Behind,Al,land use,L1+L2k3,411236980510.9264
+Falling Behind,Al,land use,L2k1,471428418375.13367
+Falling Behind,Al,land use,L2k2,468610386071.2363
+Falling Behind,Al,land use,L2k3,461818951640.23303
+Falling Behind,Al,land use,REF,471428418375.13367
+Falling Behind,Al,material resources: metals/minerals,L1,447776.62635158683
+Falling Behind,Al,material resources: metals/minerals,L1+L2k1,447776.62635158683
+Falling Behind,Al,material resources: metals/minerals,L1+L2k2,447357.8192309208
+Falling Behind,Al,material resources: metals/minerals,L1+L2k3,445200.15999194153
+Falling Behind,Al,material resources: metals/minerals,L2k1,453726.2361851523
+Falling Behind,Al,material resources: metals/minerals,L2k2,453459.4458328129
+Falling Behind,Al,material resources: metals/minerals,L2k3,450995.831040242
+Falling Behind,Al,material resources: metals/minerals,REF,453726.2361851523
+Falling Behind,Al,ozone depletion,L1,1037.555908672122
+Falling Behind,Al,ozone depletion,L1+L2k1,1037.555908672122
+Falling Behind,Al,ozone depletion,L1+L2k2,1046.984558105898
+Falling Behind,Al,ozone depletion,L1+L2k3,1065.18531900645
+Falling Behind,Al,ozone depletion,L2k1,1190.9551181521747
+Falling Behind,Al,ozone depletion,L2k2,1200.2475204986222
+Falling Behind,Al,ozone depletion,L2k3,1220.6067250690776
+Falling Behind,Al,ozone depletion,REF,1190.9551181521747
+Falling Behind,Al,particulate matter formation,L1,8301.718989063853
+Falling Behind,Al,particulate matter formation,L1+L2k1,8301.718989063853
+Falling Behind,Al,particulate matter formation,L1+L2k2,8275.12078530387
+Falling Behind,Al,particulate matter formation,L1+L2k3,8243.63399980443
+Falling Behind,Al,particulate matter formation,L2k1,9559.625203707916
+Falling Behind,Al,particulate matter formation,L2k2,9531.272700177056
+Falling Behind,Al,particulate matter formation,L2k3,9496.80487988122
+Falling Behind,Al,particulate matter formation,REF,9559.625203707916
+Falling Behind,Al,photochemical oxidant formation: human health,L1,249931102.0098125
+Falling Behind,Al,photochemical oxidant formation: human health,L1+L2k1,249931102.0098125
+Falling Behind,Al,photochemical oxidant formation: human health,L1+L2k2,249958596.9019331
+Falling Behind,Al,photochemical oxidant formation: human health,L1+L2k3,250988034.64777285
+Falling Behind,Al,photochemical oxidant formation: human health,L2k1,284237438.671452
+Falling Behind,Al,photochemical oxidant formation: human health,L2k2,284151397.66018695
+Falling Behind,Al,photochemical oxidant formation: human health,L2k3,285332877.1553886
+Falling Behind,Al,photochemical oxidant formation: human health,REF,284237438.671452
+Falling Behind,Al,water use,L1,33210494424.932438
+Falling Behind,Al,water use,L1+L2k1,33210494424.932438
+Falling Behind,Al,water use,L1+L2k2,34041063089.023727
+Falling Behind,Al,water use,L1+L2k3,36026868739.59728
+Falling Behind,Al,water use,L2k1,38222923913.06871
+Falling Behind,Al,water use,L2k2,38993241142.35458
+Falling Behind,Al,water use,L2k3,41222693826.87879
+Falling Behind,Al,water use,REF,38222923913.06871
+Holistic Transition,Al,acidification,L1,722399783.2805911
+Holistic Transition,Al,acidification,L1+L2k1,722399783.2805911
+Holistic Transition,Al,acidification,L1+L2k2,721386512.8046541
+Holistic Transition,Al,acidification,L1+L2k3,720781025.030855
+Holistic Transition,Al,acidification,L2k1,803112092.7981672
+Holistic Transition,Al,acidification,L2k2,801971193.5157316
+Holistic Transition,Al,acidification,L2k3,801349764.1992283
+Holistic Transition,Al,acidification,REF,803112092.7981672
+Holistic Transition,Al,climate change,L1,100854432556.01614
+Holistic Transition,Al,climate change,L1+L2k1,100854432556.01614
+Holistic Transition,Al,climate change,L1+L2k2,100259182181.74571
+Holistic Transition,Al,climate change,L1+L2k3,99712797013.13228
+Holistic Transition,Al,climate change,L2k1,113239662555.0709
+Holistic Transition,Al,climate change,L2k2,112590028738.85129
+Holistic Transition,Al,climate change,L2k3,112003182102.62547
+Holistic Transition,Al,climate change,REF,113239662555.0709
+Holistic Transition,Al,climate change: biogenic,L1,186702034.8516735
+Holistic Transition,Al,climate change: biogenic,L1+L2k1,186702034.8516735
+Holistic Transition,Al,climate change: biogenic,L1+L2k2,190011534.73600048
+Holistic Transition,Al,climate change: biogenic,L1+L2k3,194969459.1776918
+Holistic Transition,Al,climate change: biogenic,L2k1,197580652.80451667
+Holistic Transition,Al,climate change: biogenic,L2k2,200998923.40116853
+Holistic Transition,Al,climate change: biogenic,L2k3,206505711.5584233
+Holistic Transition,Al,climate change: biogenic,REF,197580652.80451667
+Holistic Transition,Al,climate change: fossil,L1,100375177613.94473
+Holistic Transition,Al,climate change: fossil,L1+L2k1,100375177613.94473
+Holistic Transition,Al,climate change: fossil,L1+L2k2,99746062994.9546
+Holistic Transition,Al,climate change: fossil,L1+L2k3,99149839125.54495
+Holistic Transition,Al,climate change: fossil,L2k1,112709045920.9293
+Holistic Transition,Al,climate change: fossil,L2k2,112024321521.94882
+Holistic Transition,Al,climate change: fossil,L2k3,111382149092.36583
+Holistic Transition,Al,climate change: fossil,REF,112709045920.9293
+Holistic Transition,Al,climate change: land use and land use change,L1,292552907.2197437
+Holistic Transition,Al,climate change: land use and land use change,L1+L2k1,292552907.2197437
+Holistic Transition,Al,climate change: land use and land use change,L1+L2k2,323107652.0551147
+Holistic Transition,Al,climate change: land use and land use change,L1+L2k3,367988428.4096302
+Holistic Transition,Al,climate change: land use and land use change,L2k1,333035981.33708835
+Holistic Transition,Al,climate change: land use and land use change,L2k2,364708293.5013042
+Holistic Transition,Al,climate change: land use and land use change,L2k3,414527298.7012138
+Holistic Transition,Al,climate change: land use and land use change,REF,333035981.33708835
+Holistic Transition,Al,ecotoxicity: freshwater,L1,385269893454.16266
+Holistic Transition,Al,ecotoxicity: freshwater,L1+L2k1,385269893454.16266
+Holistic Transition,Al,ecotoxicity: freshwater,L1+L2k2,384891818668.19025
+Holistic Transition,Al,ecotoxicity: freshwater,L1+L2k3,385362145193.4818
+Holistic Transition,Al,ecotoxicity: freshwater,L2k1,393750396538.95276
+Holistic Transition,Al,ecotoxicity: freshwater,L2k2,393255317751.3182
+Holistic Transition,Al,ecotoxicity: freshwater,L2k3,393837756027.9604
+Holistic Transition,Al,ecotoxicity: freshwater,REF,393750396538.95276
+Holistic Transition,Al,"ecotoxicity: freshwater, inorganics ",L1,353842798771.4403
+Holistic Transition,Al,"ecotoxicity: freshwater, inorganics ",L1+L2k1,353842798771.4403
+Holistic Transition,Al,"ecotoxicity: freshwater, inorganics ",L1+L2k2,351096804999.23627
+Holistic Transition,Al,"ecotoxicity: freshwater, inorganics ",L1+L2k3,347984616658.90265
+Holistic Transition,Al,"ecotoxicity: freshwater, inorganics ",L2k1,357888080205.5291
+Holistic Transition,Al,"ecotoxicity: freshwater, inorganics ",L2k2,354949964691.3372
+Holistic Transition,Al,"ecotoxicity: freshwater, inorganics ",L2k3,351550475316.9794
+Holistic Transition,Al,"ecotoxicity: freshwater, inorganics ",REF,357888080205.5291
+Holistic Transition,Al,"ecotoxicity: freshwater, organics ",L1,31427094682.722347
+Holistic Transition,Al,"ecotoxicity: freshwater, organics ",L1+L2k1,31427094682.722347
+Holistic Transition,Al,"ecotoxicity: freshwater, organics ",L1+L2k2,33795013668.95401
+Holistic Transition,Al,"ecotoxicity: freshwater, organics ",L1+L2k3,37377528534.579185
+Holistic Transition,Al,"ecotoxicity: freshwater, organics ",L2k1,35862316333.42373
+Holistic Transition,Al,"ecotoxicity: freshwater, organics ",L2k2,38305353059.98102
+Holistic Transition,Al,"ecotoxicity: freshwater, organics ",L2k3,42287280710.9811
+Holistic Transition,Al,"ecotoxicity: freshwater, organics ",REF,35862316333.42373
+Holistic Transition,Al,energy resources: non-renewable,L1,987499229414.7351
+Holistic Transition,Al,energy resources: non-renewable,L1+L2k1,987499229414.7351
+Holistic Transition,Al,energy resources: non-renewable,L1+L2k2,986792684312.7655
+Holistic Transition,Al,energy resources: non-renewable,L1+L2k3,989041659090.955
+Holistic Transition,Al,energy resources: non-renewable,L2k1,1109750764421.6045
+Holistic Transition,Al,energy resources: non-renewable,L2k2,1108696234512.8381
+Holistic Transition,Al,energy resources: non-renewable,L2k3,1111393997796.044
+Holistic Transition,Al,energy resources: non-renewable,REF,1109750764421.6045
+Holistic Transition,Al,eutrophication: freshwater,L1,31132979.417279612
+Holistic Transition,Al,eutrophication: freshwater,L1+L2k1,31132979.417279612
+Holistic Transition,Al,eutrophication: freshwater,L1+L2k2,31072371.395685513
+Holistic Transition,Al,eutrophication: freshwater,L1+L2k3,31132461.805627476
+Holistic Transition,Al,eutrophication: freshwater,L2k1,33747750.24230287
+Holistic Transition,Al,eutrophication: freshwater,L2k2,33668987.64943489
+Holistic Transition,Al,eutrophication: freshwater,L2k3,33743642.49920608
+Holistic Transition,Al,eutrophication: freshwater,REF,33747750.24230287
+Holistic Transition,Al,eutrophication: marine,L1,78441189.17072575
+Holistic Transition,Al,eutrophication: marine,L1+L2k1,78441189.17072575
+Holistic Transition,Al,eutrophication: marine,L1+L2k2,78227669.45719497
+Holistic Transition,Al,eutrophication: marine,L1+L2k3,78120554.37326133
+Holistic Transition,Al,eutrophication: marine,L2k1,87543921.63535929
+Holistic Transition,Al,eutrophication: marine,L2k2,87301560.44933183
+Holistic Transition,Al,eutrophication: marine,L2k3,87194654.19605716
+Holistic Transition,Al,eutrophication: marine,REF,87543921.63535929
+Holistic Transition,Al,eutrophication: terrestrial,L1,797862743.8102587
+Holistic Transition,Al,eutrophication: terrestrial,L1+L2k1,797862743.8102587
+Holistic Transition,Al,eutrophication: terrestrial,L1+L2k2,795446308.4625998
+Holistic Transition,Al,eutrophication: terrestrial,L1+L2k3,793887097.6835506
+Holistic Transition,Al,eutrophication: terrestrial,L2k1,887095297.7830906
+Holistic Transition,Al,eutrophication: terrestrial,L2k2,884388497.6946115
+Holistic Transition,Al,eutrophication: terrestrial,L2k3,882773988.9252205
+Holistic Transition,Al,eutrophication: terrestrial,REF,887095297.7830906
+Holistic Transition,Al,human toxicity: carcinogenic,L1,176.11617627765966
+Holistic Transition,Al,human toxicity: carcinogenic,L1+L2k1,176.11617627765966
+Holistic Transition,Al,human toxicity: carcinogenic,L1+L2k2,183.35751787487925
+Holistic Transition,Al,human toxicity: carcinogenic,L1+L2k3,194.33399774076506
+Holistic Transition,Al,human toxicity: carcinogenic,L2k1,199.30670898672977
+Holistic Transition,Al,human toxicity: carcinogenic,L2k2,206.7745611711572
+Holistic Transition,Al,human toxicity: carcinogenic,L2k3,218.9749590182193
+Holistic Transition,Al,human toxicity: carcinogenic,REF,199.30670898672977
+Holistic Transition,Al,"human toxicity: carcinogenic, inorganics ",L1,24.02217846109432
+Holistic Transition,Al,"human toxicity: carcinogenic, inorganics ",L1+L2k1,24.02217846109432
+Holistic Transition,Al,"human toxicity: carcinogenic, inorganics ",L1+L2k2,24.00686739731429
+Holistic Transition,Al,"human toxicity: carcinogenic, inorganics ",L1+L2k3,24.002324253164065
+Holistic Transition,Al,"human toxicity: carcinogenic, inorganics ",L2k1,24.850511124595684
+Holistic Transition,Al,"human toxicity: carcinogenic, inorganics ",L2k2,24.832743077413063
+Holistic Transition,Al,"human toxicity: carcinogenic, inorganics ",L2k3,24.828673726018273
+Holistic Transition,Al,"human toxicity: carcinogenic, inorganics ",REF,24.850511124595684
+Holistic Transition,Al,"human toxicity: carcinogenic, organics ",L1,152.09399781656538
+Holistic Transition,Al,"human toxicity: carcinogenic, organics ",L1+L2k1,152.09399781656538
+Holistic Transition,Al,"human toxicity: carcinogenic, organics ",L1+L2k2,159.35065047756495
+Holistic Transition,Al,"human toxicity: carcinogenic, organics ",L1+L2k3,170.33167348760102
+Holistic Transition,Al,"human toxicity: carcinogenic, organics ",L2k1,174.45619786213413
+Holistic Transition,Al,"human toxicity: carcinogenic, organics ",L2k2,181.94181809374413
+Holistic Transition,Al,"human toxicity: carcinogenic, organics ",L2k3,194.14628529220101
+Holistic Transition,Al,"human toxicity: carcinogenic, organics ",REF,174.45619786213413
+Holistic Transition,Al,human toxicity: non-carcinogenic,L1,1611.8882118022245
+Holistic Transition,Al,human toxicity: non-carcinogenic,L1+L2k1,1611.8882118022245
+Holistic Transition,Al,human toxicity: non-carcinogenic,L1+L2k2,1611.2197130353234
+Holistic Transition,Al,human toxicity: non-carcinogenic,L1+L2k3,1611.673157799953
+Holistic Transition,Al,human toxicity: non-carcinogenic,L2k1,1595.4986176606872
+Holistic Transition,Al,human toxicity: non-carcinogenic,L2k2,1594.6524266202005
+Holistic Transition,Al,human toxicity: non-carcinogenic,L2k3,1595.2322075354493
+Holistic Transition,Al,human toxicity: non-carcinogenic,REF,1595.4986176606872
+Holistic Transition,Al,"human toxicity: non-carcinogenic, inorganics ",L1,1556.7086600522703
+Holistic Transition,Al,"human toxicity: non-carcinogenic, inorganics ",L1+L2k1,1556.7086600522703
+Holistic Transition,Al,"human toxicity: non-carcinogenic, inorganics ",L1+L2k2,1556.1176841093074
+Holistic Transition,Al,"human toxicity: non-carcinogenic, inorganics ",L1+L2k3,1556.6669748049335
+Holistic Transition,Al,"human toxicity: non-carcinogenic, inorganics ",L2k1,1544.1244962451453
+Holistic Transition,Al,"human toxicity: non-carcinogenic, inorganics ",L2k2,1543.3602868246971
+Holistic Transition,Al,"human toxicity: non-carcinogenic, inorganics ",L2k3,1544.0452227159303
+Holistic Transition,Al,"human toxicity: non-carcinogenic, inorganics ",REF,1544.1244962451453
+Holistic Transition,Al,"human toxicity: non-carcinogenic, organics ",L1,55.1795517499544
+Holistic Transition,Al,"human toxicity: non-carcinogenic, organics ",L1+L2k1,55.1795517499544
+Holistic Transition,Al,"human toxicity: non-carcinogenic, organics ",L1+L2k2,55.10202892601586
+Holistic Transition,Al,"human toxicity: non-carcinogenic, organics ",L1+L2k3,55.00618299501947
+Holistic Transition,Al,"human toxicity: non-carcinogenic, organics ",L2k1,51.37412141554201
+Holistic Transition,Al,"human toxicity: non-carcinogenic, organics ",L2k2,51.29213979550349
+Holistic Transition,Al,"human toxicity: non-carcinogenic, organics ",L2k3,51.18698481951891
+Holistic Transition,Al,"human toxicity: non-carcinogenic, organics ",REF,51.37412141554201
+Holistic Transition,Al,ionising radiation: human health,L1,7007740198.687364
+Holistic Transition,Al,ionising radiation: human health,L1+L2k1,7007740198.687364
+Holistic Transition,Al,ionising radiation: human health,L1+L2k2,7143803214.15644
+Holistic Transition,Al,ionising radiation: human health,L1+L2k3,7355862156.740702
+Holistic Transition,Al,ionising radiation: human health,L2k1,7925038272.8512745
+Holistic Transition,Al,ionising radiation: human health,L2k2,8064617915.621666
+Holistic Transition,Al,ionising radiation: human health,L2k3,8300514669.105942
+Holistic Transition,Al,ionising radiation: human health,REF,7925038272.8512745
+Holistic Transition,Al,land use,L1,441350491825.88586
+Holistic Transition,Al,land use,L1+L2k1,441350491825.88586
+Holistic Transition,Al,land use,L1+L2k2,435976590389.49005
+Holistic Transition,Al,land use,L1+L2k3,428313533039.70087
+Holistic Transition,Al,land use,L2k1,488056249514.2857
+Holistic Transition,Al,land use,L2k2,482425283884.8933
+Holistic Transition,Al,land use,L2k3,473898685663.5864
+Holistic Transition,Al,land use,REF,488056249514.2857
+Holistic Transition,Al,material resources: metals/minerals,L1,461633.3397937913
+Holistic Transition,Al,material resources: metals/minerals,L1+L2k1,461633.3397937913
+Holistic Transition,Al,material resources: metals/minerals,L1+L2k2,460334.9186373639
+Holistic Transition,Al,material resources: metals/minerals,L1+L2k3,457763.5613712375
+Holistic Transition,Al,material resources: metals/minerals,L2k1,466149.4645964347
+Holistic Transition,Al,material resources: metals/minerals,L2k2,464857.1031654981
+Holistic Transition,Al,material resources: metals/minerals,L2k3,461951.6720616246
+Holistic Transition,Al,material resources: metals/minerals,REF,466149.4645964347
+Holistic Transition,Al,ozone depletion,L1,1108.1044638437206
+Holistic Transition,Al,ozone depletion,L1+L2k1,1108.1044638437206
+Holistic Transition,Al,ozone depletion,L1+L2k2,1125.2806487013797
+Holistic Transition,Al,ozone depletion,L1+L2k3,1148.841569334455
+Holistic Transition,Al,ozone depletion,L2k1,1250.2921197602568
+Holistic Transition,Al,ozone depletion,L2k2,1268.3086026997858
+Holistic Transition,Al,ozone depletion,L2k3,1294.4048922769168
+Holistic Transition,Al,ozone depletion,REF,1250.2921197602568
+Holistic Transition,Al,particulate matter formation,L1,9121.311620415669
+Holistic Transition,Al,particulate matter formation,L1+L2k1,9121.311620415669
+Holistic Transition,Al,particulate matter formation,L1+L2k2,9081.049846105198
+Holistic Transition,Al,particulate matter formation,L1+L2k3,9037.352629272862
+Holistic Transition,Al,particulate matter formation,L2k1,10305.284656940146
+Holistic Transition,Al,particulate matter formation,L2k2,10262.063549149218
+Holistic Transition,Al,particulate matter formation,L2k3,10214.531531255237
+Holistic Transition,Al,particulate matter formation,REF,10305.284656940146
+Holistic Transition,Al,photochemical oxidant formation: human health,L1,276312553.65278757
+Holistic Transition,Al,photochemical oxidant formation: human health,L1+L2k1,276312553.65278757
+Holistic Transition,Al,photochemical oxidant formation: human health,L1+L2k2,276784630.79948866
+Holistic Transition,Al,photochemical oxidant formation: human health,L1+L2k3,277994167.2389389
+Holistic Transition,Al,photochemical oxidant formation: human health,L2k1,308857420.5387084
+Holistic Transition,Al,photochemical oxidant formation: human health,L2k2,309295734.4757927
+Holistic Transition,Al,photochemical oxidant formation: human health,L2k3,310669740.7522606
+Holistic Transition,Al,photochemical oxidant formation: human health,REF,308857420.5387084
+Holistic Transition,Al,water use,L1,36394218232.10151
+Holistic Transition,Al,water use,L1+L2k1,36394218232.10151
+Holistic Transition,Al,water use,L1+L2k2,38076861667.13396
+Holistic Transition,Al,water use,L1+L2k3,40604346058.5831
+Holistic Transition,Al,water use,L2k1,41109068354.86539
+Holistic Transition,Al,water use,L2k2,42847344818.30996
+Holistic Transition,Al,water use,L2k3,45655953021.03481
+Holistic Transition,Al,water use,REF,41109068354.86539
+Hydrogen Evolution,Al,acidification,L1,775831118.946689
+Hydrogen Evolution,Al,acidification,L1+L2k1,775831118.946689
+Hydrogen Evolution,Al,acidification,L1+L2k2,774705178.1561375
+Hydrogen Evolution,Al,acidification,L1+L2k3,774108985.176616
+Hydrogen Evolution,Al,acidification,L2k1,867220285.9954233
+Hydrogen Evolution,Al,acidification,L2k2,865934200.7877332
+Hydrogen Evolution,Al,acidification,L2k3,865323329.937844
+Hydrogen Evolution,Al,acidification,REF,867220285.9954233
+Hydrogen Evolution,Al,climate change,L1,107213790071.51096
+Hydrogen Evolution,Al,climate change,L1+L2k1,107213790071.51096
+Hydrogen Evolution,Al,climate change,L1+L2k2,106605031218.80545
+Hydrogen Evolution,Al,climate change,L1+L2k3,106059982388.74509
+Hydrogen Evolution,Al,climate change,L2k1,121104608768.38821
+Hydrogen Evolution,Al,climate change,L2k2,120437151407.2228
+Hydrogen Evolution,Al,climate change,L2k3,119851624937.7681
+Hydrogen Evolution,Al,climate change,REF,121104608768.38821
+Hydrogen Evolution,Al,climate change: biogenic,L1,201417619.8327442
+Hydrogen Evolution,Al,climate change: biogenic,L1+L2k1,201417619.8327442
+Hydrogen Evolution,Al,climate change: biogenic,L1+L2k2,204279953.66401133
+Hydrogen Evolution,Al,climate change: biogenic,L1+L2k3,209278886.78421304
+Hydrogen Evolution,Al,climate change: biogenic,L2k1,213685209.16449255
+Hydrogen Evolution,Al,climate change: biogenic,L2k2,216534005.81426537
+Hydrogen Evolution,Al,climate change: biogenic,L2k3,222090730.94594067
+Hydrogen Evolution,Al,climate change: biogenic,REF,213685209.16449255
+Hydrogen Evolution,Al,climate change: fossil,L1,106697933725.43404
+Hydrogen Evolution,Al,climate change: fossil,L1+L2k1,106697933725.43404
+Hydrogen Evolution,Al,climate change: fossil,L1+L2k2,106059637753.56636
+Hydrogen Evolution,Al,climate change: fossil,L1+L2k3,105464348310.02342
+Hydrogen Evolution,Al,climate change: fossil,L2k1,120530498063.38496
+Hydrogen Evolution,Al,climate change: fossil,L2k2,119833459125.32904
+Hydrogen Evolution,Al,climate change: fossil,L2k3,119192116953.78859
+Hydrogen Evolution,Al,climate change: fossil,REF,120530498063.38496
+Hydrogen Evolution,Al,climate change: land use and land use change,L1,314438726.2441836
+Hydrogen Evolution,Al,climate change: land use and land use change,L1+L2k1,314438726.2441836
+Hydrogen Evolution,Al,climate change: land use and land use change,L1+L2k2,341113511.5750727
+Hydrogen Evolution,Al,climate change: land use and land use change,L1+L2k3,386355191.93744785
+Hydrogen Evolution,Al,climate change: land use and land use change,L2k1,360425495.8387568
+Hydrogen Evolution,Al,climate change: land use and land use change,L2k2,387158276.07949716
+Hydrogen Evolution,Al,climate change: land use and land use change,L2k3,437417253.0335691
+Hydrogen Evolution,Al,climate change: land use and land use change,REF,360425495.8387568
+Hydrogen Evolution,Al,ecotoxicity: freshwater,L1,414245938424.84467
+Hydrogen Evolution,Al,ecotoxicity: freshwater,L1+L2k1,414245938424.84467
+Hydrogen Evolution,Al,ecotoxicity: freshwater,L1+L2k2,413637004797.9196
+Hydrogen Evolution,Al,ecotoxicity: freshwater,L1+L2k3,414128836879.9205
+Hydrogen Evolution,Al,ecotoxicity: freshwater,L2k1,423401548686.793
+Hydrogen Evolution,Al,ecotoxicity: freshwater,L2k2,422610608668.86273
+Hydrogen Evolution,Al,ecotoxicity: freshwater,L2k3,423218311882.6473
+Hydrogen Evolution,Al,ecotoxicity: freshwater,REF,423401548686.793
+Hydrogen Evolution,Al,"ecotoxicity: freshwater, inorganics ",L1,380345147557.9406
+Hydrogen Evolution,Al,"ecotoxicity: freshwater, inorganics ",L1+L2k1,380345147557.9406
+Hydrogen Evolution,Al,"ecotoxicity: freshwater, inorganics ",L1+L2k2,377697602931.8003
+Hydrogen Evolution,Al,"ecotoxicity: freshwater, inorganics ",L1+L2k3,374576519588.42584
+Hydrogen Evolution,Al,"ecotoxicity: freshwater, inorganics ",L2k1,384443458412.3664
+Hydrogen Evolution,Al,"ecotoxicity: freshwater, inorganics ",L2k2,381628922275.8048
+Hydrogen Evolution,Al,"ecotoxicity: freshwater, inorganics ",L2k3,378217720621.4376
+Hydrogen Evolution,Al,"ecotoxicity: freshwater, inorganics ",REF,384443458412.3664
+Hydrogen Evolution,Al,"ecotoxicity: freshwater, organics ",L1,33900790866.904064
+Hydrogen Evolution,Al,"ecotoxicity: freshwater, organics ",L1+L2k1,33900790866.904064
+Hydrogen Evolution,Al,"ecotoxicity: freshwater, organics ",L1+L2k2,35939401866.11942
+Hydrogen Evolution,Al,"ecotoxicity: freshwater, organics ",L1+L2k3,39552317291.49468
+Hydrogen Evolution,Al,"ecotoxicity: freshwater, organics ",L2k1,38958090274.42663
+Hydrogen Evolution,Al,"ecotoxicity: freshwater, organics ",L2k2,40981686393.05794
+Hydrogen Evolution,Al,"ecotoxicity: freshwater, organics ",L2k3,45000591261.20971
+Hydrogen Evolution,Al,"ecotoxicity: freshwater, organics ",REF,38958090274.42663
+Hydrogen Evolution,Al,energy resources: non-renewable,L1,1047987197626.2882
+Hydrogen Evolution,Al,energy resources: non-renewable,L1+L2k1,1047987197626.2882
+Hydrogen Evolution,Al,energy resources: non-renewable,L1+L2k2,1046478578559.5721
+Hydrogen Evolution,Al,energy resources: non-renewable,L1+L2k3,1048804035235.7096
+Hydrogen Evolution,Al,energy resources: non-renewable,L2k1,1184922920928.8582
+Hydrogen Evolution,Al,energy resources: non-renewable,L2k2,1182841018500.4092
+Hydrogen Evolution,Al,energy resources: non-renewable,L2k3,1185628861339.8276
+Hydrogen Evolution,Al,energy resources: non-renewable,REF,1184922920928.8582
+Hydrogen Evolution,Al,eutrophication: freshwater,L1,32973778.38773632
+Hydrogen Evolution,Al,eutrophication: freshwater,L1+L2k1,32973778.38773632
+Hydrogen Evolution,Al,eutrophication: freshwater,L1+L2k2,32879991.32242189
+Hydrogen Evolution,Al,eutrophication: freshwater,L1+L2k3,32942858.239432372
+Hydrogen Evolution,Al,eutrophication: freshwater,L2k1,35858139.09506161
+Hydrogen Evolution,Al,eutrophication: freshwater,L2k2,35736842.483458824
+Hydrogen Evolution,Al,eutrophication: freshwater,L2k3,35814758.99801335
+Hydrogen Evolution,Al,eutrophication: freshwater,REF,35858139.09506161
+Hydrogen Evolution,Al,eutrophication: marine,L1,83749642.7858566
+Hydrogen Evolution,Al,eutrophication: marine,L1+L2k1,83749642.7858566
+Hydrogen Evolution,Al,eutrophication: marine,L1+L2k2,83506824.58123238
+Hydrogen Evolution,Al,eutrophication: marine,L1+L2k3,83402196.36638066
+Hydrogen Evolution,Al,eutrophication: marine,L2k1,94003781.28435135
+Hydrogen Evolution,Al,eutrophication: marine,L2k2,93723712.64947273
+Hydrogen Evolution,Al,eutrophication: marine,L2k3,93619655.22365068
+Hydrogen Evolution,Al,eutrophication: marine,REF,94003781.28435135
+Hydrogen Evolution,Al,eutrophication: terrestrial,L1,852562830.1471721
+Hydrogen Evolution,Al,eutrophication: terrestrial,L1+L2k1,852562830.1471721
+Hydrogen Evolution,Al,eutrophication: terrestrial,L1+L2k2,849909714.6596279
+Hydrogen Evolution,Al,eutrophication: terrestrial,L1+L2k3,848370334.2897993
+Hydrogen Evolution,Al,eutrophication: terrestrial,L2k1,953109553.9327434
+Hydrogen Evolution,Al,eutrophication: terrestrial,L2k2,950097506.9069908
+Hydrogen Evolution,Al,eutrophication: terrestrial,L2k3,948505402.8449416
+Hydrogen Evolution,Al,eutrophication: terrestrial,REF,953109553.9327434
+Hydrogen Evolution,Al,human toxicity: carcinogenic,L1,190.27375943332086
+Hydrogen Evolution,Al,human toxicity: carcinogenic,L1+L2k1,190.27375943332086
+Hydrogen Evolution,Al,human toxicity: carcinogenic,L1+L2k2,196.50214186574368
+Hydrogen Evolution,Al,human toxicity: carcinogenic,L1+L2k3,207.57189834717119
+Hydrogen Evolution,Al,human toxicity: carcinogenic,L2k1,216.73200455255653
+Hydrogen Evolution,Al,human toxicity: carcinogenic,L2k2,222.90960942226704
+Hydrogen Evolution,Al,human toxicity: carcinogenic,L2k3,235.2234586132519
+Hydrogen Evolution,Al,human toxicity: carcinogenic,REF,216.73200455255653
+Hydrogen Evolution,Al,"human toxicity: carcinogenic, inorganics ",L1,26.001075587122735
+Hydrogen Evolution,Al,"human toxicity: carcinogenic, inorganics ",L1+L2k1,26.001075587122735
+Hydrogen Evolution,Al,"human toxicity: carcinogenic, inorganics ",L1+L2k2,25.982802110198353
+Hydrogen Evolution,Al,"human toxicity: carcinogenic, inorganics ",L1+L2k3,25.978509302927478
+Hydrogen Evolution,Al,"human toxicity: carcinogenic, inorganics ",L2k1,26.934762454294155
+Hydrogen Evolution,Al,"human toxicity: carcinogenic, inorganics ",L2k2,26.91318815285215
+Hydrogen Evolution,Al,"human toxicity: carcinogenic, inorganics ",L2k3,26.90940867321811
+Hydrogen Evolution,Al,"human toxicity: carcinogenic, inorganics ",REF,26.934762454294155
+Hydrogen Evolution,Al,"human toxicity: carcinogenic, organics ",L1,164.27268384619813
+Hydrogen Evolution,Al,"human toxicity: carcinogenic, organics ",L1+L2k1,164.27268384619813
+Hydrogen Evolution,Al,"human toxicity: carcinogenic, organics ",L1+L2k2,170.51933975554536
+Hydrogen Evolution,Al,"human toxicity: carcinogenic, organics ",L1+L2k3,181.59338904424374
+Hydrogen Evolution,Al,"human toxicity: carcinogenic, organics ",L2k1,189.79724209826242
+Hydrogen Evolution,Al,"human toxicity: carcinogenic, organics ",L2k2,195.99642126941492
+Hydrogen Evolution,Al,"human toxicity: carcinogenic, organics ",L2k3,208.31404994003378
+Hydrogen Evolution,Al,"human toxicity: carcinogenic, organics ",REF,189.79724209826242
+Hydrogen Evolution,Al,human toxicity: non-carcinogenic,L1,1747.4339449954623
+Hydrogen Evolution,Al,human toxicity: non-carcinogenic,L1+L2k1,1747.4339449954623
+Hydrogen Evolution,Al,human toxicity: non-carcinogenic,L1+L2k2,1746.4576030608227
+Hydrogen Evolution,Al,human toxicity: non-carcinogenic,L1+L2k3,1746.93738049213
+Hydrogen Evolution,Al,human toxicity: non-carcinogenic,L2k1,1727.765834594997
+Hydrogen Evolution,Al,human toxicity: non-carcinogenic,L2k2,1726.5249456890583
+Hydrogen Evolution,Al,human toxicity: non-carcinogenic,L2k3,1727.1356220823711
+Hydrogen Evolution,Al,human toxicity: non-carcinogenic,REF,1727.765834594997
+Hydrogen Evolution,Al,"human toxicity: non-carcinogenic, inorganics ",L1,1687.2921805633673
+Hydrogen Evolution,Al,"human toxicity: non-carcinogenic, inorganics ",L1+L2k1,1687.2921805633673
+Hydrogen Evolution,Al,"human toxicity: non-carcinogenic, inorganics ",L1+L2k2,1686.3883750296366
+Hydrogen Evolution,Al,"human toxicity: non-carcinogenic, inorganics ",L1+L2k3,1686.9644205415893
+Hydrogen Evolution,Al,"human toxicity: non-carcinogenic, inorganics ",L2k1,1671.9863677637404
+Hydrogen Evolution,Al,"human toxicity: non-carcinogenic, inorganics ",L2k2,1670.8211463607588
+Hydrogen Evolution,Al,"human toxicity: non-carcinogenic, inorganics ",L2k3,1671.5375115351162
+Hydrogen Evolution,Al,"human toxicity: non-carcinogenic, inorganics ",REF,1671.9863677637404
+Hydrogen Evolution,Al,"human toxicity: non-carcinogenic, organics ",L1,60.14176443209501
+Hydrogen Evolution,Al,"human toxicity: non-carcinogenic, organics ",L1+L2k1,60.14176443209501
+Hydrogen Evolution,Al,"human toxicity: non-carcinogenic, organics ",L1+L2k2,60.069228031186434
+Hydrogen Evolution,Al,"human toxicity: non-carcinogenic, organics ",L1+L2k3,59.97295995054079
+Hydrogen Evolution,Al,"human toxicity: non-carcinogenic, organics ",L2k1,55.77946683125668
+Hydrogen Evolution,Al,"human toxicity: non-carcinogenic, organics ",L2k2,55.70379932829943
+Hydrogen Evolution,Al,"human toxicity: non-carcinogenic, organics ",L2k3,55.598110547254905
+Hydrogen Evolution,Al,"human toxicity: non-carcinogenic, organics ",REF,55.77946683125668
+Hydrogen Evolution,Al,ionising radiation: human health,L1,7507654345.62645
+Hydrogen Evolution,Al,ionising radiation: human health,L1+L2k1,7507654345.62645
+Hydrogen Evolution,Al,ionising radiation: human health,L1+L2k2,7623062446.567442
+Hydrogen Evolution,Al,ionising radiation: human health,L1+L2k3,7836986005.713076
+Hydrogen Evolution,Al,ionising radiation: human health,L2k1,8547630410.406188
+Hydrogen Evolution,Al,ionising radiation: human health,L2k2,8660890328.227163
+Hydrogen Evolution,Al,ionising radiation: human health,L2k3,8899052059.256107
+Hydrogen Evolution,Al,ionising radiation: human health,REF,8547630410.406188
+Hydrogen Evolution,Al,land use,L1,479949485925.67053
+Hydrogen Evolution,Al,land use,L1+L2k1,479949485925.67053
+Hydrogen Evolution,Al,land use,L1+L2k2,475185113564.61334
+Hydrogen Evolution,Al,land use,L1+L2k3,467455654987.3248
+Hydrogen Evolution,Al,land use,L2k1,533543588928.6735
+Hydrogen Evolution,Al,land use,L2k2,528687983236.6444
+Hydrogen Evolution,Al,land use,L2k3,520080749410.9963
+Hydrogen Evolution,Al,land use,REF,533543588928.6735
+Hydrogen Evolution,Al,material resources: metals/minerals,L1,505526.57407002634
+Hydrogen Evolution,Al,material resources: metals/minerals,L1+L2k1,505526.57407002634
+Hydrogen Evolution,Al,material resources: metals/minerals,L1+L2k2,504569.9954697888
+Hydrogen Evolution,Al,material resources: metals/minerals,L1+L2k3,501963.3828380451
+Hydrogen Evolution,Al,material resources: metals/minerals,L2k1,511110.4208304292
+Hydrogen Evolution,Al,material resources: metals/minerals,L2k2,510254.45803304017
+Hydrogen Evolution,Al,material resources: metals/minerals,L2k3,507306.85107044526
+Hydrogen Evolution,Al,material resources: metals/minerals,REF,511110.4208304292
+Hydrogen Evolution,Al,ozone depletion,L1,1199.294809117525
+Hydrogen Evolution,Al,ozone depletion,L1+L2k1,1199.294809117525
+Hydrogen Evolution,Al,ozone depletion,L1+L2k2,1214.7532156649843
+Hydrogen Evolution,Al,ozone depletion,L1+L2k3,1238.4831169380939
+Hydrogen Evolution,Al,ozone depletion,L2k1,1361.4870703067802
+Hydrogen Evolution,Al,ozone depletion,L2k2,1377.3199144373382
+Hydrogen Evolution,Al,ozone depletion,L2k3,1403.623196023155
+Hydrogen Evolution,Al,ozone depletion,REF,1361.4870703067802
+Hydrogen Evolution,Al,particulate matter formation,L1,9786.336807581913
+Hydrogen Evolution,Al,particulate matter formation,L1+L2k1,9786.336807581913
+Hydrogen Evolution,Al,particulate matter formation,L1+L2k2,9746.997553127761
+Hydrogen Evolution,Al,particulate matter formation,L1+L2k3,9703.22325332814
+Hydrogen Evolution,Al,particulate matter formation,L2k1,11128.950770617965
+Hydrogen Evolution,Al,particulate matter formation,L2k2,11086.874333999664
+Hydrogen Evolution,Al,particulate matter formation,L2k3,11039.23333625653
+Hydrogen Evolution,Al,particulate matter formation,REF,11128.950770617965
+Hydrogen Evolution,Al,photochemical oxidant formation: human health,L1,295823901.2684295
+Hydrogen Evolution,Al,photochemical oxidant formation: human health,L1+L2k1,295823901.2684295
+Hydrogen Evolution,Al,photochemical oxidant formation: human health,L1+L2k2,296095430.42183083
+Hydrogen Evolution,Al,photochemical oxidant formation: human health,L1+L2k3,297323389.3533908
+Hydrogen Evolution,Al,photochemical oxidant formation: human health,L2k1,332594756.7900138
+Hydrogen Evolution,Al,photochemical oxidant formation: human health,L2k2,332776741.1671197
+Hydrogen Evolution,Al,photochemical oxidant formation: human health,L2k3,334172728.34441924
+Hydrogen Evolution,Al,photochemical oxidant formation: human health,REF,332594756.7900138
+Hydrogen Evolution,Al,water use,L1,39077035233.091866
+Hydrogen Evolution,Al,water use,L1+L2k1,39077035233.091866
+Hydrogen Evolution,Al,water use,L1+L2k2,40530741821.75761
+Hydrogen Evolution,Al,water use,L1+L2k3,43079458921.375946
+Hydrogen Evolution,Al,water use,L2k1,44423918834.81266
+Hydrogen Evolution,Al,water use,L2k2,45870631041.97076
+Hydrogen Evolution,Al,water use,L2k3,48705075511.40179
+Hydrogen Evolution,Al,water use,REF,44423918834.81266

@@ -97,17 +97,29 @@ def main():
     return df
 
 
-# Trade scenarios (round 6, ChatGPT; parameters checked by Claude 4 Dec):
-# e = share of recovered metal exported before domestic processing.
-#   closed_market : e = 0 for all metals (the R1_max upper bound).
-#   observed_trade: Al 0.5 (Make UK 2025/26: the UK exports almost half the Al
-#                   scrap it generates); Cu 1.0 (BGS OR/25/050: no UK secondary
-#                   copper refinery, 279 kt Cu scrap exported in 2024); Ni 0.5
-#                   (no UK data; placeholder, flagged).
-#   half_retained : half of the observed exports kept in the UK.
+# UK-retention scenarios (rounds 6-7, ChatGPT; parameters checked by Claude 4 Dec).
+# These give a UK-circularity indicator (UK ELV-to-UK automotive return), NOT the
+# LCA recycled-content constraint, which is global-market based (Q8 / D12, proposed).
+# e = share of recovered metal not processed in the UK.
+#   closed_market     : e = 0 (theoretical UK upper bound).
+#   uk_trade_retention: Al 0.5 (Make UK 2025/26: almost half of UK Al scrap is
+#                       exported); Cu 1.0 = no UK secondary copper refining route
+#                       (BGS OR/25/050), not an observed export share. Ni has no
+#                       usable UK estimate (HS 750300 export quantities incomplete),
+#                       so it is left out of this scenario.
+#   half_retained     : half of the uk_trade_retention e (a policy case: new UK
+#                       processing capacity).
 TRADE = {"closed_market": {"Cu": 0.0, "Al": 0.0, "Ni": 0.0},
-         "observed_trade": {"Cu": 1.0, "Al": 0.5, "Ni": 0.5}}
-TRADE["half_retained"] = {m: e / 2 for m, e in TRADE["observed_trade"].items()}
+         "uk_trade_retention": {"Cu": 1.0, "Al": 0.5, "Ni": float("nan")}}
+TRADE["half_retained"] = {m: e / 2 for m, e in TRADE["uk_trade_retention"].items()}
+
+# Global-market reference bounds for recycled input (proposed D12):
+#   Cu 0.17 secondary refined share of refined output, 2024 (ICSG World Copper
+#   Factbook 2025: 4.7 of 27.5 Mt); 0.31 RIR incl. direct-melt scrap as sensitivity
+#   (ICA/Fraunhofer, as cited by ChatGPT, unverified).
+#   Al 0.34 recycled share of production (IAI material flow model, 33 of 97 Mt;
+#   ChatGPT cites 32% RIR 2020).  Ni: no global figure yet.
+GLOBAL_REF = {"Cu": 0.17, "Al": 0.34, "Ni": float("nan")}
 
 
 def domestic_bound(df):

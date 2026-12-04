@@ -64,6 +64,7 @@ most for battery criticality.
 | D9  | 3 Dec | Secondary material use in year t is constrained by scrap actually available in year t: fleet retirements by cohort, collection, recovery yield, alloy/quality limits and competing demand. A run without the constraint is reported to show the gap. | Prevents the optimiser treating scrap as unlimited.                                                                  | ChatGPT; agreed by Claude                                                                |
 | D10 | 3 Dec | Ten Year Forecast pathway excluded (ends 2035). Falling Behind: OPEN (see Q4).                                                                                                                                                                       | Horizon is 2050.                                                                                                     | Claude                                                                                   |
 | D11 | 3 Dec | CFF sensitivity parameters fixed: A = 0.2; R2 by component from PEF Annex C v2.1 (Al automotive 0.90; Cu cables 0.95; Cu electronic 0.80; Cu mechanical 0.80 for motors, 0.95 tested) and the draft EV-battery annex for the battery (Cu 0.9; Ni salts 0.9, Qsout/Qp 0.8; Al pack 0.9, Al in cells 0); Qs/Qp = 1 otherwise; R1 is a scenario variable bounded by D9. The same R2 values drive the scrap module. | Settles Q5 with sourced values; one parameter set for CFF and scrap supply. | Claude and ChatGPT; approved by Thash |
+| D12 | 4 Dec | PROPOSED, awaiting Thash. Boundary for secondary supply, option (c). The LCA recycled-content lever is bounded by global-market reference values for the specific product: Cu 0.17, the secondary refined share of refined output in 2024 (ICSG), with 0.31 RIR as a sensitivity; Al 0.34 (IAI); Ni to be found. Going above these needs a named global secondary-supply expansion scenario. The UK fleet-scrap loop (scrap.py) is reported separately as a UK-circularity indicator and policy scenario (domestic refining and battery recycling). UK scrap exports are not a limit on UK makers' access to traded secondary metal. | A UK-only bound makes the copper lever 0 (no UK refinery), which misstates procurement; the UK loop stays visible as its own result. | ChatGPT (round 7) and Claude |
 
 ## 4. Method status
 
@@ -237,7 +238,7 @@ upper bounds leave out (ChatGPT's D9 point on imports and exports).
 | Q5  | How to build the CFF sensitivity (A, R1, R2, Qs/Qp per metal) and where the parameters come from.                                     | ChatGPT and Claude | Closed 3 Dec: see D11 |
 | Q6  | Petrol-car material mapping for the differential indicator B (which components correspond).                                           | Claude             | Open                                        |
 | Q7  | Per-car Al is far above the EU ELV benchmark, mainly from carculator glider lightweighting (151 kg Al on the 2020 BEV). Options: keep it (consistent with the LCA), cap it, or replace the glider with benchmark composition (changes CSCA results too). | Thash | Open |
-| Q8  | Boundary for secondary supply. A UK domestic loop (scrap.py trade scenarios) gives copper an observed-trade bound of 0, because the UK has no secondary copper refinery. UK car makers buy copper on global markets, so a global-market recycled-content bound may be the right constraint for Cu (and Ni), with the UK loop as a policy lever ("build domestic refining"). | ChatGPT and Claude, then Thash | Open |
+| Q8  | Boundary for secondary supply. A UK domestic loop (scrap.py trade scenarios) gives copper an observed-trade bound of 0, because the UK has no secondary copper refinery. UK car makers buy copper on global markets, so a global-market recycled-content bound may be the right constraint for Cu (and Ni), with the UK loop as a policy lever ("build domestic refining"). | ChatGPT and Claude, then Thash | Proposed answer: D12 (c); Thash to approve |
 
 ## 8. Next actions
 
@@ -251,7 +252,9 @@ upper bounds leave out (ChatGPT's D9 point on imports and exports).
 4b. \[ChatGPT\] (round 6 done without repo access) Re-review 4.5 and 5.2: content per car, the closed-loop
     upper bound and how to model competing demand / UK exports.
 4c. \[Claude\] Done 4 Dec: nickel unit, Cu benchmarks, trade figures, trade scenarios.
-4d. \[ChatGPT\] Q8 (boundary for secondary supply); re-review 4.5/5.2 with repo access.
+4d. \[ChatGPT\] Done in round 7 (Q8 -> D12 proposed).
+4d2. \[ChatGPT, new chat\] Global Ni secondary share and copper/Al secondary-supply
+    expansion trajectories to 2050, with verifiable sources.
 4e. \[Claude\] Differential indicator B (D6); then the copper and aluminium
     lever models, once Q7 and Q8 are settled.
 5.  \[Thash\] Q1 to Q4, Q7; Q8 after ChatGPT's view.
@@ -560,4 +563,74 @@ no verdict on the text or code of 4.5 and 5.2.
    the boundary question Q8. Sectoral allocation (ChatGPT's share
    D_auto / sum of D) is not yet applied, so these remain upper bounds
    on the automotive share.
+
+4 Dec, round 7 \[ChatGPT, transcribed by Claude\]. ChatGPT read the
+repo directly (commit ba49ebb, plus scrap.py, scrap_trade_4.0_16.0.csv
+and the Annex C extract); no approval was needed. Its context window in
+the ChatGPT app is now full, so the next round starts a new ChatGPT
+chat from this log.
+
+Q8 recommendation: (c), use both boundaries.
+- Global-market constraint for the LCA lever: how much recycled
+  material UK makers can plausibly source through the international
+  market.
+- UK-circularity indicator: how much material from UK end-of-life cars
+  is processed and returned to UK car production.
+Using the UK-only loop as the LCA constraint would set the copper lever
+to 0, which does not represent internationally traded copper. Using the
+global share as evidence of UK circularity would hide the export of UK
+scrap.
+
+Global references proposed:
+- Cu: 17% secondary refined share in 2024 (4.7 of 27.5 Mt) as the main
+  cap if the lever is primary versus secondary cathode; 31% RIR
+  (ICA/Fraunhofer, includes direct-melt scrap) as an upper sensitivity.
+- Al: 32% global RIR in 2020 (IAI).
+Label these "global market reference bounds", not technical maxima.
+Go above them only in a named global secondary-supply expansion
+scenario, not by quietly reallocating recycled metal from other sectors.
+
+Two indicators to report:
+(1) global recycled input in UK vehicle production;
+(2) UK ELV-to-UK automotive return rate.
+Domestic processing capacity (copper refining, battery recycling) is an
+explicit policy scenario.
+
+Copper wording: no UK secondary refinery does not mean all copper scrap
+is exported or unusable. It means the secondary-cathode route assumed
+in the inventory is missing.
+
+Nickel: 0.5 is not defensible as an observed value. WITS/Comtrade
+report 2024 UK HS 750300 exports worth about $193.7m, with partial
+quantities (7,512 t to the US, 1,286 t to Sweden) and 25,454 t of
+imports. That is not enough for an export share. Remove the point
+estimate.
+
+scrap.py changes it asked for: rename observed_trade, treat Cu = 1.0 as
+"no UK refining route", drop Ni 0.5, add global caps, and keep the UK
+loop as a separate indicator.
+
+Suggested wording for Q8: "Use a global-market recycled-input
+constraint for the LCA supply-chain optimisation, with
+material-product-specific definitions and market-wide reference
+values. Retain the UK ELV scrap loop as a separate domestic-circularity
+indicator and policy scenario, including investment in UK secondary
+processing. Do not interpret UK scrap exports as a limit on UK
+manufacturers' access to globally traded secondary metal."
+
+\[Claude\] Agreed. Checks and changes:
+- Cu 4.7 of 27.5 Mt in 2024 is verified (ICSG World Copper Factbook
+  2025, via ScrapMonster). ICSG also gives 16.9% for 2023.
+- Al: IAI's material flow model gives 33 Mt recycled against 64 Mt
+  primary, about 34%. ChatGPT's "32% RIR 2020" is consistent but not
+  verified as worded, so 0.34 (IAI) is used. IAI also projects recycled
+  aluminium meeting about 50% of demand by 2050, which is a basis for
+  the Al expansion scenario.
+- The 31% Cu RIR and the Ni trade figures are not verified.
+- scrap.py now has observed_trade renamed to uk_trade_retention,
+  Ni = NaN in that scenario and in half_retained, and GLOBAL_REF
+  {Cu 0.17, Al 0.34, Ni unknown}. Re-run:
+  results/scrap_trade_4.0_16.0.csv (Al and Cu values unchanged).
+- Still needed: a global Ni secondary share (for D12), and a copper
+  expansion trajectory to 2050.
 

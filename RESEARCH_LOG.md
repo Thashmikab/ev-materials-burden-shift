@@ -252,9 +252,9 @@ upper bounds leave out (ChatGPT's D9 point on imports and exports).
     upper bound and how to model competing demand / UK exports.
 4c. \[Claude\] Done 4 Dec: nickel unit, Cu benchmarks, trade figures, trade scenarios.
 4d. \[ChatGPT\] Q8 (boundary for secondary supply); re-review 4.5/5.2 with repo access.
-4e. \[Claude\] check per-car Cu/Al
-    against published BEV figures; then the copper and aluminium lever models.
-5.  \[Thash\] Q1 to Q4.
+4e. \[Claude\] Differential indicator B (D6); then the copper and aluminium
+    lever models, once Q7 and Q8 are settled.
+5.  \[Thash\] Q1 to Q4, Q7; Q8 after ChatGPT's view.
 
 ## 9. Files and runs (Claude workspace)
 

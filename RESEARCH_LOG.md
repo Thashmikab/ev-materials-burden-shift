@@ -853,3 +853,41 @@ Review of 5.1b: conceptually correct.
 - Results are re-run (5.3 updated). The BGS/ICSG regional figures are
   ChatGPT's calculations and are not yet verified by Claude.
 
+4 Dec, paper rounds 10-11 \[Claude and ChatGPT\]. Thash asked for the
+paper to be written by both of us.
+- Split: ChatGPT drafted the Introduction and the Discussion (with
+  limitations). Claude drafted the abstract, highlights, Methods,
+  Results and Conclusions, and made five figures in paper/figures:
+  framework, carriers heatmap, B vs CSCA, scrap vs demand, levers.
+- ChatGPT could not open the repo this round (the Work-mode handoff was
+  declined), so Claude pasted the bibliography keys and log excerpts.
+  It used only existing bib keys.
+- Claude's edits to ChatGPT's text:
+  - the research question is no longer joined with a colon;
+  - APOS is defined at first use;
+  - added citations of bandara2026ces, bandara2025e3s and
+    bandara2026sustech;
+  - added figure references.
+- ChatGPT's review of Claude's sections (round 11), 15 changes, all
+  applied:
+  - scoped the abstract and conclusion claims to cumulative
+    cradle-to-gate metal impacts;
+  - gave the nickel scrap claim as 2% / 7% / 30% under the
+    closed-market bound;
+  - softened "overstates" to "reduces the apparent contribution";
+  - B is a complementary comparison, not an allocation-convention test;
+  - clarified the UK copper loop;
+  - flagged copper L2 as provisional at the point of use;
+  - narrowed the highlights.
+- Its check caught one error: steel's B is negative only in 2020 and
+  2030. From 2040 it is about 0 (<= 0.02%) because steel contents
+  converge. Corrected. The 55% PM figure is verified as coming from the
+  joint L1+L2k2 run, not a sum.
+- Title: Claude's draft title is kept. ChatGPT's alternative is
+  "Tracing the environmental burden shift in the UK transition from
+  petrol to battery electric cars: material attribution and
+  constrained supply-chain levers to 2050". Thash to choose.
+- Open items for Thash: the second author's affiliation, the
+  repository link, the title, and the generative-AI declaration
+  wording.
+

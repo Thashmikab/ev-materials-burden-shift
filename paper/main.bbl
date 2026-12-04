@@ -3,6 +3,112 @@
   \def\url#1{\texttt{#1}}\fi
 \expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
 
+\bibitem[{Hawkins et~al.(2012)Hawkins, Singh, Majeau‐Bettez, and
+  Strømman}]{hawkins2013}
+T.~R. Hawkins, B.~Singh, G.~Majeau‐Bettez, A.~H. Strømman, Comparative
+  environmental life cycle assessment of conventional and electric vehicles,
+  Journal of Industrial Ecology 17~(1) (2012) 53–64.
+\newline\urlprefix\url{http://dx.doi.org/10.1111/j.1530-9290.2012.00532.x}
+
+\bibitem[{Raugei et~al.(2021)Raugei, Kamran, and Hutchinson}]{raugei2021}
+M.~Raugei, M.~Kamran, A.~Hutchinson, Environmental implications of the ongoing
+  electrification of the uk light duty vehicle fleet, Resources, Conservation
+  and Recycling 174 (2021) 105818.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.resconrec.2021.105818}
+
+\bibitem[{Davies et~al.(2024)Davies, Llamas-Orozco, Meng, Posen, MacLean,
+  Abdul-Manan, and McKechnie}]{davies2024}
+B.~Davies, J.~A. Llamas-Orozco, F.~Meng, I.~D. Posen, H.~L. MacLean, A.~F.~N.
+  Abdul-Manan, J.~McKechnie, Future material demand and greenhouse gas
+  emissions implications for electrification of the uk light-duty vehicle
+  fleet, RSC Sustainability 2~(8) (2024) 2275–2288.
+\newline\urlprefix\url{http://dx.doi.org/10.1039/d4su00112e}
+
+\bibitem[{Busch et~al.(2026)Busch, Chen, and Kendall}]{busch2026}
+P.~Busch, Y.~Chen, A.~Kendall, Life cycle performance and carbon handprint of
+  lithium-ion batteries in electric vehicles, Journal of Industrial Ecology
+  30~(4) (2026) 1657–1670.
+\newline\urlprefix\url{http://dx.doi.org/10.1007/s44498-026-00112-1}
+
+\bibitem[{Bandara et~al.(2026)Bandara, Rathnayake, and
+  Rakocevic}]{bandara_csca_review}
+T.~Bandara, M.~Rathnayake, V.~Rakocevic, A diagnostic framework for evaluating
+  how materials carry the environmental burden shift in transition to renewable
+  energy, under review, The International Journal of Life Cycle Assessment
+  (2026).
+
+\bibitem[{Bandara et~al.(2025)Bandara, Rathnayake, and
+  Rakocevic}]{bandara2025e3s}
+T.~Bandara, M.~Rathnayake, V.~Rakocevic, Comparative life cycle assessment of
+  copper, zinc, and lead in offshore wind renewable energy systems: Computing
+  the environmental trade-off for uk’s energy transition, E3S Web of
+  Conferences 647 (2025) 01004.
+\newline\urlprefix\url{http://dx.doi.org/10.1051/e3sconf/202564701004}
+
+\bibitem[{Bandara et~al.(2026)Bandara, Rathnayake, and
+  Rakocevic}]{bandara2026sustech}
+T.~Bandara, M.~Rathnayake, V.~Rakocevic, Net environmental impact
+  classification of copper, zinc, and lead in uk offshore wind systems, in:
+  2026 IEEE Conference on Technologies for Sustainability (SusTech), IEEE,
+  2026, p. 1–8.
+\newline\urlprefix\url{http://dx.doi.org/10.1109/SusTech67720.2026.11536283}
+
+\bibitem[{Adrianto et~al.(2022)Adrianto, Pfister, and Hellweg}]{adrianto2022}
+L.~R. Adrianto, S.~Pfister, S.~Hellweg, Regionalized life cycle inventories of
+  global sulfidic copper tailings, Environmental Science \& Technology 56~(7)
+  (2022) 4553–4564.
+\newline\urlprefix\url{http://dx.doi.org/10.1021/acs.est.1c01786}
+
+\bibitem[{Muller et~al.(2022)Muller, Lassin, Lai, Thiéry, and
+  Guignot}]{muller2022}
+S.~Muller, A.~Lassin, F.~Lai, D.~Thiéry, S.~Guignot, Modelling releases from
+  tailings in life cycle assessments of the mining sector: From generic models
+  to reactive transport modelling, Minerals Engineering 180 (2022) 107481.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.mineng.2022.107481}
+
+\bibitem[{Roy et~al.(2025)Roy, Moustafa, Vaidya, Harvey, and
+  Fradette}]{roy2025}
+S.~Roy, H.~Moustafa, K.~Vaidya, J.-P. Harvey, L.~Fradette, Improving process
+  granularity of life cycle inventories for battery grade nickel, npj Materials
+  Sustainability 3~(1).
+\newline\urlprefix\url{http://dx.doi.org/10.1038/s44296-025-00059-7}
+
+\bibitem[{Klimt et~al.(2026)Klimt, Istrate, Barbarossa, Beylot, Lai, and
+  Steubing}]{klimt2026}
+J.~Klimt, R.~Istrate, V.~Barbarossa, A.~Beylot, F.~Lai, B.~Steubing,
+  Scenario-based inventory modelling for prospective life cycle assessment of
+  mineral raw materials supply (simpl-minerals), The International Journal of
+  Life Cycle Assessment 31~(6).
+\newline\urlprefix\url{http://dx.doi.org/10.1007/s11367-026-02641-0}
+
+\bibitem[{Harpprecht et~al.(2021)Harpprecht, van Oers, Northey, Yang, and
+  Steubing}]{harpprecht2021}
+C.~Harpprecht, L.~van Oers, S.~A. Northey, Y.~Yang, B.~Steubing, Environmental
+  impacts of key metals’ supply and low‐carbon technologies are likely to
+  decrease in the future, Journal of Industrial Ecology 25~(6) (2021)
+  1543–1559.
+\newline\urlprefix\url{http://dx.doi.org/10.1111/jiec.13181}
+
+\bibitem[{Born and Ciftci(2024)}]{born2023}
+K.~Born, M.~M. Ciftci, The limitations of end-of-life copper recycling and its
+  implications for the circular economy of metals, Resources, Conservation and
+  Recycling 200 (2024) 107318.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.resconrec.2023.107318}
+
+\bibitem[{Tsai et~al.(2026)Tsai, Zhu, Heidari, and Cooper}]{tsai2026}
+A.~Tsai, Y.~Zhu, M.~Heidari, D.~R. Cooper, Cross life cycle opportunities for
+  increasing the post-consumer recycled content of aluminum automotive body
+  sheet in the united states, Journal of Industrial Ecology 30~(5) (2026)
+  2243–2261.
+\newline\urlprefix\url{http://dx.doi.org/10.1007/s44498-026-00119-8}
+
+\bibitem[{Bandara et~al.(2026)Bandara, Rathnayake, and
+  Rakocevic}]{bandara2026ces}
+T.~Bandara, M.~Rathnayake, V.~Rakocevic, Multi-objective optimisation of
+  renewable energy roadmaps for critical material sustainability, Cleaner
+  Environmental Systems 23 (2026) 100539.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.cesys.2026.100539}
+
 \bibitem[{Sacchi et~al.(2022)Sacchi, Bauer, Cox, and Mutel}]{sacchi2022}
 R.~Sacchi, C.~Bauer, B.~Cox, C.~Mutel, When, where and how can the
   electrification of passenger cars reduce greenhouse gas emissions?, Renewable
@@ -45,13 +151,6 @@ M.~A.~J. Huijbregts, Z.~J.~N. Steinmann, P.~M.~F. Elshout, G.~Stam, F.~Verones,
   model, Technical memorandum, Argonne National Laboratory, Systems Assessment
   Center (2020).
 
-\bibitem[{Bandara et~al.(2026)Bandara, Rathnayake, and
-  Rakocevic}]{bandara_csca_review}
-T.~Bandara, M.~Rathnayake, V.~Rakocevic, A diagnostic framework for evaluating
-  how materials carry the environmental burden shift in transition to renewable
-  energy, under review, The International Journal of Life Cycle Assessment
-  (2026).
-
 \bibitem[{{National Energy System Operator}(2025)}]{neso_fes2025}
 {National Energy System Operator}, Future energy scenarios 2025: data workbook,
   NESO, Warwick, UK (2025).
@@ -91,12 +190,5 @@ T.~Ciuta, E.~Garbossa, F.~Mathieux, P.~W{\"a}ger, Material composition trends
 \bibitem[{{OECD}(2026)}]{oecd_traceability2026}
 {OECD}, Enhancing resilience through traceability, Tech. rep., OECD Publishing,
   Paris (2026).
-
-\bibitem[{Bandara et~al.(2026)Bandara, Rathnayake, and
-  Rakocevic}]{bandara2026ces}
-T.~Bandara, M.~Rathnayake, V.~Rakocevic, Multi-objective optimisation of
-  renewable energy roadmaps for critical material sustainability, Cleaner
-  Environmental Systems 23 (2026) 100539.
-\newline\urlprefix\url{http://dx.doi.org/10.1016/j.cesys.2026.100539}
 
 \end{thebibliography}

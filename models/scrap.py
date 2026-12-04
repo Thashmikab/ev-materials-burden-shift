@@ -117,13 +117,33 @@ TRADE = {"closed_market": {"Cu": 0.0, "Al": 0.0, "Ni": 0.0},
          "uk_trade_retention": {"Cu": 1.0, "Al": 0.5, "Ni": float("nan")}}
 TRADE["half_retained"] = {m: e / 2 for m, e in TRADE["uk_trade_retention"].items()}
 
-# Global-market reference bounds for recycled input (proposed D12):
-#   Cu 0.17 secondary refined share of refined output, 2024 (ICSG World Copper
-#   Factbook 2025: 4.7 of 27.5 Mt); 0.31 RIR incl. direct-melt scrap as sensitivity
-#   (ICA/Fraunhofer, as cited by ChatGPT, unverified).
-#   Al 0.34 recycled share of production (IAI material flow model, 33 of 97 Mt;
-#   ChatGPT cites 32% RIR 2020).  Ni: no global figure yet.
+# Global-market reference bounds for recycled input (D12), and the named
+# expansion scenario GSSE-2050 (Global Secondary-Supply Expansion; round 8).
+#   Cu: 0.17 secondary refined share of refined output, 2024 (ICSG World Copper
+#       Factbook 2025, 4.7 of 27.5 Mt). 2050: 0.41, IEA Global Critical Minerals
+#       Outlook 2026, STEPS, secondary refined production share of demand
+#       excluding direct-use scrap (read from a chart by ChatGPT; to confirm).
+#   Al: 0.34 recycled share of production (IAI material flow model, 33 of 97 Mt).
+#       2050: 0.50, IAI ("recycled aluminium could meet half of demand by 2050";
+#       includes pre-consumer scrap).
+#   Ni: all-nickel secondary share 0.26 in 2023 (OECD 2026, Enhancing Resilience
+#       Through Traceability, citing IEA; includes direct-use scrap, dominated by
+#       stainless steel) is context only, NOT a battery-grade nickel sulfate bound.
+#       2050: ~0.30 under IEA NZE excluding steel-sector recycling (IEA 2024,
+#       Recycling of Critical Minerals; to confirm). The battery-grade sulfate
+#       bound stays unresolved (NaN) until a product-specific source is found.
 GLOBAL_REF = {"Cu": 0.17, "Al": 0.34, "Ni": float("nan")}
+GSSE_2050 = {"Cu": 0.41, "Al": 0.50, "Ni": float("nan")}
+NI_CONTEXT = {"all_nickel_2023": 0.26, "iea_nze_2050_excl_steel": 0.30}
+
+
+def global_bound(year, metal, scenario="reference"):
+    """Global recycled-input bound: flat reference, or linear to GSSE-2050."""
+    r0 = GLOBAL_REF[metal]
+    if scenario == "reference":
+        return r0
+    y0 = 2024
+    return r0 + (GSSE_2050[metal] - r0) * min(max(year - y0, 0) / (2050 - y0), 1.0)
 
 
 def domestic_bound(df):

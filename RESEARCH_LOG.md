@@ -64,8 +64,8 @@ most for battery criticality.
 | D9  | 3 Dec | Secondary material use in year t is constrained by scrap actually available in year t: fleet retirements by cohort, collection, recovery yield, alloy/quality limits and competing demand. A run without the constraint is reported to show the gap. | Prevents the optimiser treating scrap as unlimited.                                                                  | ChatGPT; agreed by Claude                                                                |
 | D10 | 3 Dec | Ten Year Forecast pathway excluded (ends 2035). Falling Behind: OPEN (see Q4).                                                                                                                                                                       | Horizon is 2050.                                                                                                     | Claude                                                                                   |
 | D11 | 3 Dec | CFF sensitivity parameters fixed: A = 0.2; R2 by component from PEF Annex C v2.1 (Al automotive 0.90; Cu cables 0.95; Cu electronic 0.80; Cu mechanical 0.80 for motors, 0.95 tested) and the draft EV-battery annex for the battery (Cu 0.9; Ni salts 0.9, Qsout/Qp 0.8; Al pack 0.9, Al in cells 0); Qs/Qp = 1 otherwise; R1 is a scenario variable bounded by D9. The same R2 values drive the scrap module. | Settles Q5 with sourced values; one parameter set for CFF and scrap supply. | Claude and ChatGPT; approved by Thash |
-| D12 | 4 Dec | Boundary for secondary supply, option (c). The LCA recycled-content lever is bounded by global-market reference values for the specific product: Cu 0.17, the secondary refined share of refined output in 2024 (ICSG), with 0.31 RIR as a sensitivity; Al 0.34 (IAI); Ni to be found. Going above these needs a named global secondary-supply expansion scenario. The UK fleet-scrap loop (scrap.py) is reported separately as a UK-circularity indicator and policy scenario (domestic refining and battery recycling). UK scrap exports are not a limit on UK makers' access to traded secondary metal. | A UK-only bound makes the copper lever 0 (no UK refinery), which misstates procurement; the UK loop stays visible as its own result. | ChatGPT (round 7) and Claude; Thash delegated the decision to Claude, 4 Dec |
-| D13 | 4 Dec | Q7: the main case keeps carculator's glider-lightweighting Al, consistent with the vehicle LCA (CSCA results). Sensitivity: no lightweighting (scrap.py NO_LIGHTWEIGHTING). Non-battery Al per car in 2020: BEV 313 / 153 kg, petrol 276 / 161 kg, which brackets the unverified ELV benchmark of 185 / 119 kg. HT Al recycled-content ceiling with and without lightweighting: 2030 0.68 / 0.68; 2040 0.70 / 0.71; 2050 1.16 / 1.17. Absolute Al tonnages roughly halve without it. | Ratios are robust to Q7 because supply and demand scale together; tonnages and the CSCA aluminium shares are not, so the paper reports both cases. | Claude (delegated by Thash) |
+| D12 | 4 Dec | Boundary for secondary supply, option (c). The LCA recycled-content lever is bounded by global-market reference values for the specific product: Cu 0.17, the secondary refined share of refined output in 2024 (ICSG), with 0.31 RIR as a sensitivity; Al 0.34 (IAI); Ni battery-grade sulfate: unresolved (the 0.26 all-nickel share, OECD 2026, is context only). Named expansion scenario GSSE-2050: Cu 0.41 (IEA GCMO 2026 STEPS), Al 0.50 (IAI), Ni unresolved (IEA NZE ~0.30 excluding steel recycling as context); linear from 2024. Going above these needs a named global secondary-supply expansion scenario. The UK fleet-scrap loop (scrap.py) is reported separately as a UK-circularity indicator and policy scenario (domestic refining and battery recycling). UK scrap exports are not a limit on UK makers' access to traded secondary metal. | A UK-only bound makes the copper lever 0 (no UK refinery), which misstates procurement; the UK loop stays visible as its own result. | ChatGPT (round 7) and Claude; Thash delegated the decision to Claude, 4 Dec |
+| D13 | 4 Dec | Q7: the main case keeps carculator's glider-lightweighting Al, consistent with the vehicle LCA (CSCA results). Sensitivity: no lightweighting, currently scrap-module only (scrap.py NO_LIGHTWEIGHTING); to be propagated to the LCA, CSCA and optimisation before it is reported as an environmental sensitivity. Non-battery Al per car in 2020: BEV 313 / 153 kg, petrol 276 / 161 kg, which brackets the unverified BEV benchmark (185 kg) but NOT the petrol one (119 kg is below both cases; corrected after round 8). HT Al recycled-content ceiling with and without lightweighting: 2030 0.68 / 0.68; 2040 0.70 / 0.71; 2050 1.16 / 1.17. Absolute Al tonnages roughly halve without it. | Ratios are robust to Q7 because supply and demand scale together; tonnages and the CSCA aluminium shares are not, so the paper reports both cases. | Claude (delegated by Thash) |
 
 ## 4. Method status
 
@@ -169,6 +169,32 @@ under EF. Non-material carriers: charging electricity 13 to 17% of
 toxicity and 70% of ionising radiation; road 64% of land use; tyre and
 brake wear 43% of terrestrial ecotoxicity.
 
+### 5.1b Differential indicator B (D6), 2020 NMC-622 \[Claude, 4 Dec\]
+
+models/indicator_b.py traces materials the same way for the BEV and the
+petrol car. B = I_m(BEV) - I_m(ICEV), shown as % of the BEV total.
+Results are in results/indicator_b_2020_NMC-622_{recipe,ef}.xlsx; the
+comparison with CSCA is in results/indicator_b_vs_csca_2020.csv.
+- In every headline burden-shift category, B and CSCA S name the same
+  top material:
+  - Cu: human toxicity non-cancer (ReCiPe 16.6% vs S 24.5%; EF 23.4%
+    vs 33.6%), acidification (12.7 / 12.0%), freshwater and marine
+    ecotoxicity, freshwater eutrophication and PM (ReCiPe).
+  - Ni: water use (31.2%; the petrol car has no traced Ni, so B = S)
+    and ReCiPe metals/minerals (12.3%).
+- Agreement on the top material: ReCiPe 15 of 20 categories, EF 18 of
+  25. The disagreements are low-share categories (top B below about
+  6%), benefit categories, EF biogenic and land-use climate change, and
+  EF particulate matter (top by B is cobalt, 7.0%).
+- B shrinks aluminium most, because the petrol car also carries a lot
+  of Al. EF metals/minerals: Al S 26.5% vs B 6.4%. ReCiPe cancer
+  toxicity: 27.2% vs 10.3%. Al stays the top material by B there, but
+  the CSCA share overstates aluminium's role in the burden shift.
+  This is the main point for the paper's robustness section.
+- Steel's B is negative in every category: the BEV carries less steel.
+- Caveat: the components left unresolved (BEV motor, ICE powertrain
+  proxy) are outside the material totals on both sides, as in CSCA.
+
 ### 5.2 Scrap availability, Holistic Transition (results/scrap_4.0_16.0_motorR2-0.8.csv) \[Claude, 3 Dec\]
 
 Closed-loop upper bound R1_max (recovered from UK car retirements / metal
@@ -254,10 +280,10 @@ upper bounds leave out (ChatGPT's D9 point on imports and exports).
     upper bound and how to model competing demand / UK exports.
 4c. \[Claude\] Done 4 Dec: nickel unit, Cu benchmarks, trade figures, trade scenarios.
 4d. \[ChatGPT\] Done in round 7 (Q8 -> D12 proposed).
-4d2. \[ChatGPT, new chat\] Global Ni secondary share and copper/Al secondary-supply
-    expansion trajectories to 2050, with verifiable sources.
-4e. \[Claude\] Differential indicator B (D6); then the copper and aluminium
-    lever models, once Q7 and Q8 are settled.
+4d2. \[ChatGPT\] Done in round 8 (GSSE-2050).
+4d3. \[ChatGPT\] Review indicator B results (5.1b).
+4e. \[Claude\] Indicator B done for 2020 (5.1b); run 2030-2050. Then the
+    copper and aluminium lever models with global bounds (D12).
 5.  \[Thash\] Q1 to Q4.
 
 ## 9. Files and runs (Claude workspace)
@@ -634,4 +660,61 @@ manufacturers' access to globally traded secondary metal."
   results/scrap_trade_4.0_16.0.csv (Al and Cu values unchanged).
 - Still needed: a global Ni secondary share (for D12), and a copper
   expansion trajectory to 2050.
+
+4 Dec, round 8 \[ChatGPT, new chat "Review Secondary Supply
+Scenarios", transcribed by Claude\]. It read the log at commit 9ab642a.
+
+1. Nickel global reference. Two different statistics that must not be
+   conflated:
+   - all nickel: 26% secondary (including direct-use scrap) of total
+     demand in 2023, down from 33% in 2015 (OECD 2026, Enhancing
+     Resilience Through Traceability, section 4.2, citing IEA); mostly
+     stainless-steel recycling;
+   - battery-grade nickel sulfate: no verified global percentage found.
+   The IEA GCMO 2024 dashboard shows about 1% from secondary supply
+   today. IEA Recycling of Critical Minerals (2024) reports more than
+   40% recovery of nickel and cobalt from available battery feedstock
+   in 2023; that is a recovery rate, not an input share.
+   Recommendation: don't put a fabricated battery-grade figure into
+   GLOBAL_REF.
+2. Expansion to 2050, named GSSE-2050 (a composite of published
+   projections, not one integrated scenario):
+   - Cu: 17% (2024) to 41% (2050), IEA GCMO 2026 STEPS, secondary
+     refined production as a share of demand, excluding direct-use
+     scrap (chart reading, p.137; about 54% including direct use).
+     ICA "Copper - The Pathway to Net Zero" (2023) gives a 25%
+     end-of-life RIR by 2050 (best case), a narrower indicator.
+   - Al: 34% to about 50% (IAI material flow model). The IAI Emissions
+     Reduction Factsheet (2024) gives 2050 shares of about 53% (BAU),
+     62% (BAU, maximum recycling) and 54% (1.5 degree), including
+     pre-consumer scrap. Use 50% centrally and 62% as a sensitivity.
+   - Ni: about 30% by 2050 under IEA NZE, excluding steel-sector
+     recycling (IEA 2024, Fig. 2.1, p.47). Battery recycling gives
+     20-30% of Ni demand by 2050 under APS, depending on collection.
+     IEA GCMO 2026 shows Ni secondary at about 1% in 2040 under STEPS.
+     Product boundaries differ from the 26% figure, so these are not a
+     before/after series.
+3. D12: agrees, with three qualifications:
+   - Cu 0.17 is for refined copper; don't swap in a broader RIR.
+   - Al 0.50 includes manufacturing scrap.
+   - Ni: no 26% cap for sulfate, and the IEA battery pathway does not
+     show commercial availability of battery-grade sulfate.
+   D13: agrees with the structure, with two corrections:
+   - the petrol benchmark (119 kg) is NOT bracketed;
+   - say whether the no-lightweighting sensitivity covers the scrap
+     module only or the whole LCA/CSCA chain.
+   Also: R1_max of 1.16 is a supply-to-demand ratio (a surplus), not a
+   recycled-content fraction of 116%.
+
+\[Claude\] Checks and changes:
+- OECD 26% (2023), 33% (2015), including direct-use scrap, is verified.
+- IEA GCMO 2026 exists and says recycling could cut new mining needs by
+  25-40% by mid-century. The 41% Cu figure is ChatGPT's chart reading
+  and is not verified.
+- D12 and D13 are updated with both corrections.
+- scrap.py now has GLOBAL_REF, GSSE_2050 and global_bound(year, metal,
+  scenario), linear from 2024 to 2050. Ni is NaN in both, with
+  NI_CONTEXT kept for discussion.
+- Wording rule for the paper: values above 1 are reported as "UK scrap
+  supply exceeds UK car demand", never as a recycled-content fraction.
 

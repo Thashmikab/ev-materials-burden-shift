@@ -1,0 +1,46 @@
+LCIA,category,direction,top by CSCA S,S %,top by B,B %,same
+recipe,climate change,benefit,Aluminium,9.7,Aluminium,3.6,True
+recipe,acidification: terrestrial,burden shift,Copper,18.6,Copper,12.7,True
+recipe,ecotoxicity: freshwater,burden shift,Copper,22.3,Copper,14.8,True
+recipe,ecotoxicity: marine,burden shift,Copper,21.7,Copper,14.4,True
+recipe,ecotoxicity: terrestrial,burden shift,Copper,15.3,Copper,10.5,True
+recipe,energy resources depletion: non-renewable,benefit,Aluminium,7.3,Aluminium,2.6,True
+recipe,eutrophication: freshwater,burden shift,Copper,13.7,Copper,9.1,True
+recipe,eutrophication: marine,benefit,Nickel,6.2,Nickel,6.2,True
+recipe,human toxicity: carcinogenic,burden shift,Aluminium,27.2,Aluminium,10.3,True
+recipe,human toxicity: non-carcinogenic,burden shift,Copper,24.5,Copper,16.6,True
+recipe,ionising radiation,burden shift,Aluminium,2.5,Nickel,2.4,False
+recipe,land use,burden shift,Aluminium,3.8,Copper,2.3,False
+recipe,material resources: metals/minerals,burden shift,Nickel,12.3,Nickel,12.3,True
+recipe,ozone depletion,benefit,Aluminium,5.7,Nickel,3.4,False
+recipe,particulate matter formation,burden shift,Copper,15.6,Copper,10.7,True
+recipe,photochemical oxidant formation: human health,benefit,Aluminium,9.3,Copper,3.5,False
+recipe,photochemical oxidant formation: terrestrial ecosystems,benefit,Aluminium,8.9,Copper,3.4,False
+recipe,water use,burden shift,Nickel,31.2,Nickel,31.2,True
+recipe,energy resources: non-renewable,benefit,Aluminium,6.2,Aluminium,2.2,True
+recipe,energy resources: renewable,burden shift,Nickel,8.9,Nickel,8.9,True
+ef,acidification,burden shift,Copper,17.5,Copper,12.0,True
+ef,climate change,benefit,Aluminium,9.7,Aluminium,3.6,True
+ef,climate change: biogenic,burden shift,Aluminium,6.1,Nickel,3.8,False
+ef,climate change: fossil,benefit,Aluminium,9.7,Aluminium,3.6,True
+ef,climate change: land use and land use change,burden shift,Aluminium,13.1,Nickel,5.8,False
+ef,ecotoxicity: freshwater,burden shift,Copper,10.6,Copper,7.1,True
+ef,"ecotoxicity: freshwater, inorganics ",burden shift,Copper,11.0,Copper,7.4,True
+ef,"ecotoxicity: freshwater, organics ",benefit,Aluminium,3.3,Aluminium,1.2,True
+ef,energy resources: non-renewable,benefit,Aluminium,6.2,Aluminium,2.2,True
+ef,eutrophication: freshwater,burden shift,Copper,13.7,Copper,9.1,True
+ef,eutrophication: marine,benefit,Aluminium,9.4,Copper,3.5,False
+ef,eutrophication: terrestrial,benefit,Aluminium,9.5,Copper,4.7,False
+ef,human toxicity: carcinogenic,burden shift,Copper,13.6,Copper,9.5,True
+ef,"human toxicity: carcinogenic, inorganics ",burden shift,Copper,30.1,Copper,20.9,True
+ef,"human toxicity: carcinogenic, organics ",benefit,Aluminium,11.8,Aluminium,4.5,True
+ef,human toxicity: non-carcinogenic,burden shift,Copper,33.6,Copper,23.4,True
+ef,"human toxicity: non-carcinogenic, inorganics ",burden shift,Copper,33.4,Copper,23.2,True
+ef,"human toxicity: non-carcinogenic, organics ",benefit,Copper,39.0,Copper,27.1,True
+ef,ionising radiation: human health,burden shift,Nickel,3.3,Nickel,3.3,True
+ef,land use,burden shift,Copper,2.9,Copper,2.0,True
+ef,material resources: metals/minerals,burden shift,Aluminium,26.5,Aluminium,6.4,True
+ef,ozone depletion,benefit,Aluminium,1.1,Nickel,0.6,False
+ef,particulate matter formation,burden shift,Aluminium,8.9,Cobalt,7.0,False
+ef,photochemical oxidant formation: human health,benefit,Aluminium,7.4,Copper,3.6,False
+ef,water use,burden shift,Nickel,31.2,Nickel,31.2,True

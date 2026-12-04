@@ -194,6 +194,16 @@ comparison with CSCA is in results/indicator_b_vs_csca_2020.csv.
 - Steel's B is negative in every category: the BEV carries less steel.
 - Caveat: the components left unresolved (BEV motor, ICE powertrain
   proxy) are outside the material totals on both sides, as in CSCA.
+- Prospective runs (2030-2050, NMC-955) are in
+  results/indicator_b_vs_csca_summary.csv. The two headline carriers
+  hold every year:
+  - Cu, human toxicity non-cancer: B 14-15% (ReCiPe) and 20% (EF),
+    against S 24-25% and 32%.
+  - Ni, water use: B 37-41%, against S 38-41%.
+  Agreement on the top material falls from 15/20 and 18/25 (2020) to
+  12-13/20 and 12/25 (2030-50). Low-share and benefit categories
+  account for most of the drop; a category-by-category check is still
+  to do.
 
 ### 5.2 Scrap availability, Holistic Transition (results/scrap_4.0_16.0_motorR2-0.8.csv) \[Claude, 3 Dec\]
 

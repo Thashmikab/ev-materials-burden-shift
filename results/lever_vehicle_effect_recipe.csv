@@ -1,0 +1,343 @@
+year,material,category,direction,case,dI_pct_of_I_BEV,dI_pct_of_|A|
+2030,Cu,acidification: terrestrial,burden shift,L1,-1.1762161550661128,-11.896910134064571
+2030,Cu,acidification: terrestrial,burden shift,L2,-17.846079272290254,-180.5052586919246
+2030,Cu,acidification: terrestrial,burden shift,L1+L2,-17.831454178417626,-180.357332286769
+2030,Cu,climate change,benefit,L1,-0.05298480661169473,-0.032106599489871115
+2030,Cu,climate change,benefit,L2,-0.7038987021722285,-0.4265334754868317
+2030,Cu,climate change,benefit,L1+L2,-0.7099134378326716,-0.43017815631585765
+2030,Cu,ecotoxicity: freshwater,burden shift,L1,-1.205745098378805,-2.4888318090627823
+2030,Cu,ecotoxicity: freshwater,burden shift,L2,-13.948451538666932,-28.791616008459663
+2030,Cu,ecotoxicity: freshwater,burden shift,L1+L2,-14.22343805429873,-29.359227842907895
+2030,Cu,ecotoxicity: marine,burden shift,L1,-1.1671991230141288,-2.4703684703005457
+2030,Cu,ecotoxicity: marine,burden shift,L2,-13.70785424101881,-29.01257398569736
+2030,Cu,ecotoxicity: marine,burden shift,L1+L2,-13.960349466578487,-29.546978297545444
+2030,Cu,ecotoxicity: terrestrial,burden shift,L1,-0.7304674063953542,-3.138017059341675
+2030,Cu,ecotoxicity: terrestrial,burden shift,L2,-11.333801966550878,-48.68891288899962
+2030,Cu,ecotoxicity: terrestrial,burden shift,L1+L2,-11.307982309376573,-48.57799414851926
+2030,Cu,energy resources: non-renewable,benefit,L1,-0.03389463236845976,-0.03718185140792929
+2030,Cu,energy resources: non-renewable,benefit,L2,-0.44839645048449805,-0.49188349389715336
+2030,Cu,energy resources: non-renewable,benefit,L1+L2,-0.4523702817084871,-0.4962427210598601
+2030,Cu,eutrophication: freshwater,burden shift,L1,-0.9941546572525236,-2.008767866780065
+2030,Cu,eutrophication: freshwater,burden shift,L2,-11.686522277140671,-23.613539657508834
+2030,Cu,eutrophication: freshwater,burden shift,L1+L2,-11.900853390413467,-24.046612570312412
+2030,Cu,eutrophication: marine,benefit,L1,-0.13025887708186668,-0.5183588538556556
+2030,Cu,eutrophication: marine,benefit,L2,-1.2709241481322033,-5.057580715587139
+2030,Cu,eutrophication: marine,benefit,L1+L2,-1.3163762238558512,-5.2384550360579265
+2030,Cu,human toxicity: carcinogenic,burden shift,L1,-0.23680388430634708,-1.3545843666079052
+2030,Cu,human toxicity: carcinogenic,burden shift,L2,-2.4966436802762964,-14.281499259182763
+2030,Cu,human toxicity: carcinogenic,burden shift,L1+L2,-2.5668503959265783,-14.683101284121376
+2030,Cu,human toxicity: non-carcinogenic,burden shift,L1,-1.3676937175417876,-2.634218854599259
+2030,Cu,human toxicity: non-carcinogenic,burden shift,L2,-16.331661989612225,-31.45526764376918
+2030,Cu,human toxicity: non-carcinogenic,burden shift,L1+L2,-16.609569179580262,-31.990525172741588
+2030,Cu,ionising radiation,burden shift,L1,0.004369201598623414,0.005665491529151999
+2030,Cu,ionising radiation,burden shift,L2,0.11346793070232761,0.14713251053166865
+2030,Cu,ionising radiation,burden shift,L1+L2,0.11026559290283465,0.1429800773543516
+2030,Cu,land use,burden shift,L1,-0.153034528462844,-4.01859067893516
+2030,Cu,land use,burden shift,L2,-2.442095236526278,-64.1278883474927
+2030,Cu,land use,burden shift,L1+L2,-2.4321725295582675,-63.86732428961649
+2030,Cu,material resources: metals/minerals,burden shift,L1,-0.2685094214997962,-0.4624204277081714
+2030,Cu,material resources: metals/minerals,burden shift,L2,-1.4145326673749965,-2.4360739276898067
+2030,Cu,material resources: metals/minerals,burden shift,L1+L2,-1.5886525132946265,-2.735938912586426
+2030,Cu,ozone depletion,benefit,L1,-0.21654944397357126,-0.015603374672213791
+2030,Cu,ozone depletion,benefit,L2,-2.468137288032177,-0.17784054366968408
+2030,Cu,ozone depletion,benefit,L1+L2,-2.519991750783954,-0.18157689411185413
+2030,Cu,particulate matter formation,burden shift,L1,-0.9735421687165481,-7.347535346188251
+2030,Cu,particulate matter formation,burden shift,L2,-13.754999421414263,-103.8119844042071
+2030,Cu,particulate matter formation,burden shift,L1+L2,-13.810691767756552,-104.23230670396079
+2030,Cu,photochemical oxidant formation: human health,benefit,L1,-0.30962429160685434,-0.7780740933886285
+2030,Cu,photochemical oxidant formation: human health,benefit,L2,-3.6448412772493555,-9.159347794139489
+2030,Cu,photochemical oxidant formation: human health,benefit,L1+L2,-3.7112509516532883,-9.326232785416867
+2030,Cu,photochemical oxidant formation: terrestrial ecosystems,benefit,L1,-0.2923331404179332,-0.5741087424663572
+2030,Cu,photochemical oxidant formation: terrestrial ecosystems,benefit,L2,-3.4371253851957744,-6.750119845368338
+2030,Cu,photochemical oxidant formation: terrestrial ecosystems,benefit,L1+L2,-3.500104468399532,-6.873803537912064
+2030,Cu,water use,burden shift,L1,-0.109798743420853,-0.20494268995038184
+2030,Cu,water use,burden shift,L2,-1.5698756005998051,-2.930220496615369
+2030,Cu,water use,burden shift,L1+L2,-1.5749189749352217,-2.9396341080149573
+2030,Al,acidification: terrestrial,burden shift,L1,-0.4929629250208391,-4.986103611260882
+2030,Al,acidification: terrestrial,burden shift,L2,-0.5258097224908777,-5.318334550284929
+2030,Al,acidification: terrestrial,burden shift,L1+L2,-0.9893567189807576,-10.006908955935454
+2030,Al,climate change,benefit,L1,-0.587211955269372,-0.3558261371352547
+2030,Al,climate change,benefit,L2,-2.1098099714423726,-1.2784575066824053
+2030,Al,climate change,benefit,L1+L2,-2.5789905996380456,-1.5627615455417216
+2030,Al,ecotoxicity: freshwater,burden shift,L1,0.8341160544674371,1.7217358557789462
+2030,Al,ecotoxicity: freshwater,burden shift,L2,-0.16960275212333195,-0.35008454519673704
+2030,Al,ecotoxicity: freshwater,burden shift,L1+L2,0.6740015681971603,1.3912364599638483
+2030,Al,ecotoxicity: marine,burden shift,L1,0.9011856529925649,1.9073528921877818
+2030,Al,ecotoxicity: marine,burden shift,L2,-0.1393206776906433,-0.29487120290074414
+2030,Al,ecotoxicity: marine,burden shift,L1+L2,0.7696591390888089,1.6289779803584041
+2030,Al,ecotoxicity: terrestrial,burden shift,L1,0.022217900048345625,0.0954459415492686
+2030,Al,ecotoxicity: terrestrial,burden shift,L2,5.431668140990129,23.33391899197833
+2030,Al,ecotoxicity: terrestrial,burden shift,L1+L2,5.150016494689377,22.123970864046296
+2030,Al,energy resources depletion: non-renewable,benefit,L1,-0.39684887462422874,-0.2685389890772061
+2030,Al,energy resources depletion: non-renewable,benefit,L2,-0.987246016555181,-0.668047874665791
+2030,Al,energy resources depletion: non-renewable,benefit,L1+L2,-1.3288643447986996,-0.899213556069386
+2030,Al,energy resources: non-renewable,benefit,L1,-0.33033805946166267,-0.3623753905269278
+2030,Al,energy resources: non-renewable,benefit,L2,-0.17935625252151988,-0.1967508441408488
+2030,Al,energy resources: non-renewable,benefit,L1+L2,-0.49966039575820137,-0.5481191944361196
+2030,Al,energy resources: renewable,burden shift,L1,-0.2249130982701893,-0.3898605961457576
+2030,Al,energy resources: renewable,burden shift,L2,-0.33608932474137404,-0.5825716043646892
+2030,Al,energy resources: renewable,burden shift,L1+L2,-0.542200223026032,-0.9398407820844503
+2030,Al,eutrophication: freshwater,burden shift,L1,-0.4505535914786019,-0.910379054427822
+2030,Al,eutrophication: freshwater,burden shift,L2,-0.5473422750978686,-1.105948220758186
+2030,Al,eutrophication: freshwater,burden shift,L1+L2,-0.9672753197178469,-1.9544560460526799
+2030,Al,eutrophication: marine,benefit,L1,-0.2324283217006775,-0.9249371800175682
+2030,Al,eutrophication: marine,benefit,L2,-0.11436397588940055,-0.4551058691159106
+2030,Al,eutrophication: marine,benefit,L1+L2,-0.3403943129249364,-1.3545825809311884
+2030,Al,human toxicity: carcinogenic,burden shift,L1,-1.5584557467938474,-8.914802207915518
+2030,Al,human toxicity: carcinogenic,burden shift,L2,-3.6483283312196195,-20.8694571721193
+2030,Al,human toxicity: carcinogenic,burden shift,L1+L2,-5.002681793749431,-28.616737300475688
+2030,Al,human toxicity: non-carcinogenic,burden shift,L1,-0.11907684277948431,-0.22934554745169797
+2030,Al,human toxicity: non-carcinogenic,burden shift,L2,-2.075714888939189,-3.99788872836506
+2030,Al,human toxicity: non-carcinogenic,burden shift,L1+L2,-2.0786678218479504,-4.003576165138994
+2030,Al,ionising radiation,burden shift,L1,-0.13966286254320595,-0.18109916578922605
+2030,Al,ionising radiation,burden shift,L2,2.4021322460233363,3.1148161934289984
+2030,Al,ionising radiation,burden shift,L1+L2,2.128084362723581,2.7594615762591297
+2030,Al,land use,burden shift,L1,-0.15517490743317988,-4.074795687477849
+2030,Al,land use,burden shift,L2,-2.3348452106226967,-61.311569973196356
+2030,Al,land use,burden shift,L1+L2,-2.35939940697209,-61.95634776007583
+2030,Al,material resources: metals/minerals,burden shift,L1,-0.4304010535557632,-0.7412262786147884
+2030,Al,material resources: metals/minerals,burden shift,L2,0.9847624093803817,1.6959339899250097
+2030,Al,material resources: metals/minerals,burden shift,L1+L2,0.4992697525026389,0.8598302853004299
+2030,Al,ozone depletion,benefit,L1,-0.2572861746080792,-0.01853864183036383
+2030,Al,ozone depletion,benefit,L2,0.26837882065943847,0.019337917548969397
+2030,Al,ozone depletion,benefit,L1+L2,-0.0039215537058109205,-0.0002825658225954351
+2030,Al,particulate matter formation,burden shift,L1,-0.4687387281211421,-3.537673542726814
+2030,Al,particulate matter formation,burden shift,L2,-0.779800743128312,-5.88532649866895
+2030,Al,particulate matter formation,burden shift,L1+L2,-1.2049142548506664,-9.093751006505185
+2030,Al,photochemical oxidant formation: human health,benefit,L1,-0.46648827396764536,-1.1722673274765976
+2030,Al,photochemical oxidant formation: human health,benefit,L2,-0.9598494398052578,-2.412065212293976
+2030,Al,photochemical oxidant formation: human health,benefit,L1+L2,-1.3726398430145665,-3.4493918285932867
+2030,Al,photochemical oxidant formation: terrestrial ecosystems,benefit,L1,-0.4428508022214901,-0.8697081583022618
+2030,Al,photochemical oxidant formation: terrestrial ecosystems,benefit,L2,-0.8782379844432234,-1.7247586233776073
+2030,Al,photochemical oxidant formation: terrestrial ecosystems,benefit,L1+L2,-1.2719565917308282,-2.497976788763642
+2030,Al,water use,burden shift,L1,-0.27513140734429736,-0.5135411294722129
+2030,Al,water use,burden shift,L2,11.55468803668482,21.56717621711819
+2030,Al,water use,burden shift,L1+L2,10.633140515400113,19.847079774800207
+2040,Cu,acidification: terrestrial,burden shift,L1,-3.417749321278715,-29.454876287157166
+2040,Cu,acidification: terrestrial,burden shift,L2,-19.445859841848478,-167.58847478162812
+2040,Cu,acidification: terrestrial,burden shift,L1+L2,-19.40336348227927,-167.22223229392654
+2040,Cu,climate change,benefit,L1,-0.14388596751139238,-0.07343372738154114
+2040,Cu,climate change,benefit,L2,-0.7168173689934959,-0.36583533590830686
+2040,Cu,climate change,benefit,L1+L2,-0.7331510335885296,-0.374171394620344
+2040,Cu,ecotoxicity: freshwater,burden shift,L1,-3.1451286159181233,-6.492779642547577
+2040,Cu,ecotoxicity: freshwater,burden shift,L2,-13.643951613713964,-28.166470151035742
+2040,Cu,ecotoxicity: freshwater,burden shift,L1+L2,-14.361240832196426,-29.647236569302635
+2040,Cu,ecotoxicity: marine,burden shift,L1,-3.047771769951795,-6.453215931895179
+2040,Cu,ecotoxicity: marine,burden shift,L2,-13.422649044611223,-28.420518070581366
+2040,Cu,ecotoxicity: marine,burden shift,L1+L2,-14.081960558246655,-29.816514846265584
+2040,Cu,ecotoxicity: terrestrial,burden shift,L1,-1.96885885159155,-6.260733287545096
+2040,Cu,ecotoxicity: terrestrial,burden shift,L2,-11.455673515680433,-36.42765780436358
+2040,Cu,ecotoxicity: terrestrial,burden shift,L1+L2,-11.386080731488251,-36.20636115823137
+2040,Cu,energy resources: non-renewable,benefit,L1,-0.0810394903417696,-0.08571997609865008
+2040,Cu,energy resources: non-renewable,benefit,L2,-0.40203068980771633,-0.42525022030498527
+2040,Cu,energy resources: non-renewable,benefit,L1+L2,-0.41153181829306185,-0.43530009232712263
+2040,Cu,eutrophication: freshwater,burden shift,L1,-3.0802280518046308,-5.911716918457759
+2040,Cu,eutrophication: freshwater,burden shift,L2,-13.578302486747127,-26.060109571371243
+2040,Cu,eutrophication: freshwater,burden shift,L1+L2,-14.242372913477201,-27.334624415961276
+2040,Cu,eutrophication: marine,benefit,L1,-0.3485770820482153,-1.4477896967238044
+2040,Cu,eutrophication: marine,benefit,L2,-1.2753882143732094,-5.297232695972524
+2040,Cu,eutrophication: marine,benefit,L1+L2,-1.3970194788499175,-5.802419355044127
+2040,Cu,human toxicity: carcinogenic,burden shift,L1,-0.6448864796161083,-3.890686741988445
+2040,Cu,human toxicity: carcinogenic,burden shift,L2,-2.5496600676738264,-15.382441616361858
+2040,Cu,human toxicity: carcinogenic,burden shift,L1+L2,-2.7408535602710518,-16.53593763514226
+2040,Cu,human toxicity: non-carcinogenic,burden shift,L1,-3.7387902103820174,-7.096801005900865
+2040,Cu,human toxicity: non-carcinogenic,burden shift,L2,-16.741867308140012,-31.778648725232127
+2040,Cu,human toxicity: non-carcinogenic,burden shift,L1+L2,-17.501567135609257,-33.22067627863571
+2040,Cu,ionising radiation,burden shift,L1,0.009137993298810595,0.010545080951918067
+2040,Cu,ionising radiation,burden shift,L2,0.08899244807516375,0.10269569459895683
+2040,Cu,ionising radiation,burden shift,L1+L2,0.08229489917709631,0.09496684286968894
+2040,Cu,land use,burden shift,L1,-0.4074682258111837,-7.3810636340973605
+2040,Cu,land use,burden shift,L2,-2.438362007134153,-44.16959163329335
+2040,Cu,land use,burden shift,L1+L2,-2.411941905447879,-43.691005968417294
+2040,Cu,material resources: metals/minerals,burden shift,L1,-0.7188205692891573,-1.2342799572526149
+2040,Cu,material resources: metals/minerals,burden shift,L2,-1.4200551672840087,-2.4383632105922537
+2040,Cu,material resources: metals/minerals,burden shift,L1+L2,-1.88618751403514,-3.2387546262010196
+2040,Cu,ozone depletion,benefit,L1,-0.620209489214255,-0.04018837633735426
+2040,Cu,ozone depletion,benefit,L2,-2.650830230672246,-0.17176867618013747
+2040,Cu,ozone depletion,benefit,L1+L2,-2.7993442571533484,-0.1813920980906276
+2040,Cu,particulate matter formation,burden shift,L1,-2.8296402394248017,-18.862226339429277
+2040,Cu,particulate matter formation,burden shift,L2,-14.992301222328056,-99.93785607951988
+2040,Cu,particulate matter formation,burden shift,L1+L2,-15.15417331097715,-101.01688652713466
+2040,Cu,photochemical oxidant formation: human health,benefit,L1,-0.9053520597966069,-2.1062688523736015
+2040,Cu,photochemical oxidant formation: human health,benefit,L2,-3.9966153909437905,-9.297981290011087
+2040,Cu,photochemical oxidant formation: human health,benefit,L1+L2,-4.190799559117407,-9.749743740455008
+2040,Cu,photochemical oxidant formation: terrestrial ecosystems,benefit,L1,-0.848048089535557,-1.5676432617101215
+2040,Cu,photochemical oxidant formation: terrestrial ecosystems,benefit,L2,-3.739117140775895,-6.911874294407431
+2040,Cu,photochemical oxidant formation: terrestrial ecosystems,benefit,L1+L2,-3.921817231211386,-7.249601092237825
+2040,Cu,water use,burden shift,L1,-0.29304382230638415,-0.5216780760745986
+2040,Cu,water use,burden shift,L2,-1.5712008587679511,-2.7970596161274717
+2040,Cu,water use,burden shift,L1+L2,-1.5846612103760525,-2.8210218012878205
+2040,Al,acidification: terrestrial,burden shift,L1,-1.2934840662430882,-11.147515387800494
+2040,Al,acidification: terrestrial,burden shift,L2,0.0,0.0
+2040,Al,acidification: terrestrial,burden shift,L1+L2,-1.2934840662430882,-11.147515387800494
+2040,Al,climate change,benefit,L1,-1.4377015359292928,-0.733746205216958
+2040,Al,climate change,benefit,L2,0.0,0.0
+2040,Al,climate change,benefit,L1+L2,-1.4377015359292928,-0.733746205216958
+2040,Al,ecotoxicity: freshwater,burden shift,L1,2.263497275130168,4.672746594382725
+2040,Al,ecotoxicity: freshwater,burden shift,L2,0.0,0.0
+2040,Al,ecotoxicity: freshwater,burden shift,L1+L2,2.263497275130168,4.672746594382725
+2040,Al,ecotoxicity: marine,burden shift,L1,2.460062618172951,5.208826801786587
+2040,Al,ecotoxicity: marine,burden shift,L2,0.0,0.0
+2040,Al,ecotoxicity: marine,burden shift,L1+L2,2.460062618172951,5.208826801786587
+2040,Al,ecotoxicity: terrestrial,burden shift,L1,0.07264615616019936,0.23100600010849015
+2040,Al,ecotoxicity: terrestrial,burden shift,L2,0.0,0.0
+2040,Al,ecotoxicity: terrestrial,burden shift,L1+L2,0.07264615616019936,0.23100600010849015
+2040,Al,energy resources depletion: non-renewable,benefit,L1,-0.8786349357555725,-0.5393929204678574
+2040,Al,energy resources depletion: non-renewable,benefit,L2,0.0,0.0
+2040,Al,energy resources depletion: non-renewable,benefit,L1+L2,-0.8786349357555725,-0.5393929204678574
+2040,Al,energy resources: non-renewable,benefit,L1,-0.728652921279976,-0.7707367202448674
+2040,Al,energy resources: non-renewable,benefit,L2,0.0,0.0
+2040,Al,energy resources: non-renewable,benefit,L1+L2,-0.728652921279976,-0.7707367202448674
+2040,Al,energy resources: renewable,burden shift,L1,-0.5825341965120965,-1.0436708852958518
+2040,Al,energy resources: renewable,burden shift,L2,0.0,0.0
+2040,Al,energy resources: renewable,burden shift,L1+L2,-0.5825341965120965,-1.0436708852958518
+2040,Al,eutrophication: freshwater,burden shift,L1,-1.0649873821527451,-2.0439733094852524
+2040,Al,eutrophication: freshwater,burden shift,L2,0.0,0.0
+2040,Al,eutrophication: freshwater,burden shift,L1+L2,-1.0649873821527451,-2.0439733094852524
+2040,Al,eutrophication: marine,benefit,L1,-0.5393541958483563,-2.2401686394459888
+2040,Al,eutrophication: marine,benefit,L2,0.0,0.0
+2040,Al,eutrophication: marine,benefit,L1+L2,-0.5393541958483563,-2.2401686394459888
+2040,Al,human toxicity: carcinogenic,burden shift,L1,-4.279795733403194,-25.820582450856815
+2040,Al,human toxicity: carcinogenic,burden shift,L2,0.0,0.0
+2040,Al,human toxicity: carcinogenic,burden shift,L1+L2,-4.279795733403194,-25.820582450856815
+2040,Al,human toxicity: non-carcinogenic,burden shift,L1,-0.15688923721687445,-0.2977999924692135
+2040,Al,human toxicity: non-carcinogenic,burden shift,L2,0.0,0.0
+2040,Al,human toxicity: non-carcinogenic,burden shift,L1+L2,-0.15688923721687445,-0.2977999924692135
+2040,Al,ionising radiation,burden shift,L1,-0.3437903215857261,-0.3967278868632238
+2040,Al,ionising radiation,burden shift,L2,0.0,0.0
+2040,Al,ionising radiation,burden shift,L1+L2,-0.3437903215857261,-0.3967278868632238
+2040,Al,land use,burden shift,L1,-0.4307544767143721,-7.802881309264103
+2040,Al,land use,burden shift,L2,0.0,0.0
+2040,Al,land use,burden shift,L1+L2,-0.4307544767143721,-7.802881309264103
+2040,Al,material resources: metals/minerals,burden shift,L1,-1.1863869098076016,-2.0371336699094047
+2040,Al,material resources: metals/minerals,burden shift,L2,0.0,0.0
+2040,Al,material resources: metals/minerals,burden shift,L1+L2,-1.1863869098076016,-2.0371336699094047
+2040,Al,ozone depletion,benefit,L1,-0.5913887754326861,-0.03832084978075116
+2040,Al,ozone depletion,benefit,L2,0.0,0.0
+2040,Al,ozone depletion,benefit,L1+L2,-0.5913887754326861,-0.03832084978075116
+2040,Al,particulate matter formation,burden shift,L1,-1.2147397826954285,-8.09738863812875
+2040,Al,particulate matter formation,burden shift,L2,0.0,0.0
+2040,Al,particulate matter formation,burden shift,L1+L2,-1.2147397826954285,-8.09738863812875
+2040,Al,photochemical oxidant formation: human health,benefit,L1,-1.2184998398287756,-2.834795847076496
+2040,Al,photochemical oxidant formation: human health,benefit,L2,0.0,0.0
+2040,Al,photochemical oxidant formation: human health,benefit,L1+L2,-1.2184998398287756,-2.834795847076496
+2040,Al,photochemical oxidant formation: terrestrial ecosystems,benefit,L1,-1.150658763867374,-2.127028502230658
+2040,Al,photochemical oxidant formation: terrestrial ecosystems,benefit,L2,0.0,0.0
+2040,Al,photochemical oxidant formation: terrestrial ecosystems,benefit,L1+L2,-1.150658763867374,-2.127028502230658
+2040,Al,water use,burden shift,L1,-0.6787935970553596,-1.208391751706556
+2040,Al,water use,burden shift,L2,0.0,0.0
+2040,Al,water use,burden shift,L1+L2,-0.6787935970553596,-1.208391751706556
+2050,Cu,acidification: terrestrial,burden shift,L1,-5.798451261286869,-52.56464727450723
+2050,Cu,acidification: terrestrial,burden shift,L2,-20.302316376590014,-184.04640327252872
+2050,Cu,acidification: terrestrial,burden shift,L1+L2,-20.230218324164106,-183.39281345618426
+2050,Cu,climate change,benefit,L1,-0.23266150845799463,-0.1049009105361776
+2050,Cu,climate change,benefit,L2,-0.7132819807814419,-0.3215999489942725
+2050,Cu,climate change,benefit,L1+L2,-0.7396932779291403,-0.33350810319475693
+2050,Cu,ecotoxicity: freshwater,burden shift,L1,-4.997157026802489,-10.329121564874477
+2050,Cu,ecotoxicity: freshwater,burden shift,L2,-13.340478025359143,-27.57476271375883
+2050,Cu,ecotoxicity: freshwater,burden shift,L1+L2,-14.480147430371039,-29.93045891561871
+2050,Cu,ecotoxicity: marine,burden shift,L1,-4.845426860851648,-10.27261343166849
+2050,Cu,ecotoxicity: marine,burden shift,L2,-13.132108738135633,-27.84090658749363
+2050,Cu,ecotoxicity: marine,burden shift,L1+L2,-14.1802993373577,-30.063137391453118
+2050,Cu,ecotoxicity: terrestrial,burden shift,L1,-3.198192315573448,-10.129478306255104
+2050,Cu,ecotoxicity: terrestrial,burden shift,L2,-11.451364945334042,-36.269348852454094
+2050,Cu,ecotoxicity: terrestrial,burden shift,L1+L2,-11.338319204425357,-35.91130459896343
+2050,Cu,energy resources: non-renewable,benefit,L1,-0.12192523570995631,-0.11971684295722346
+2050,Cu,energy resources: non-renewable,benefit,L2,-0.3722226052866804,-0.3654806564265289
+2050,Cu,energy resources: non-renewable,benefit,L1+L2,-0.38651720814265683,-0.37951634571825
+2050,Cu,eutrophication: freshwater,burden shift,L1,-5.325891657822813,-9.821635553415666
+2050,Cu,eutrophication: freshwater,burden shift,L2,-14.447794968486226,-26.643609342393653
+2050,Cu,eutrophication: freshwater,burden shift,L1+L2,-15.596010972770854,-28.761068700418384
+2050,Cu,eutrophication: marine,benefit,L1,-0.5624193411899396,-2.1824109228501967
+2050,Cu,eutrophication: marine,benefit,L2,-1.2663403679268708,-4.91390471238505
+2050,Cu,eutrophication: marine,benefit,L1+L2,-1.4625890003186792,-5.675427525629932
+2050,Cu,human toxicity: carcinogenic,burden shift,L1,-1.055650706155403,-6.52695322739623
+2050,Cu,human toxicity: carcinogenic,burden shift,L2,-2.568419080516287,-15.880206501196623
+2050,Cu,human toxicity: carcinogenic,burden shift,L1+L2,-2.8813943898958962,-17.815292788487803
+2050,Cu,human toxicity: non-carcinogenic,burden shift,L1,-6.143592749719615,-11.542929134459792
+2050,Cu,human toxicity: non-carcinogenic,burden shift,L2,-16.929411152293564,-31.807934083517555
+2050,Cu,human toxicity: non-carcinogenic,burden shift,L1+L2,-18.17775248448251,-34.15338830226143
+2050,Cu,ionising radiation,burden shift,L1,0.01219061678744214,0.01322203086806964
+2050,Cu,ionising radiation,burden shift,L2,0.07305915295610178,0.0792404840890159
+2050,Cu,ionising radiation,burden shift,L1+L2,0.06412423153936991,0.06954960389520143
+2050,Cu,land use,burden shift,L1,-0.6630282147729468,-12.17572394685404
+2050,Cu,land use,burden shift,L2,-2.4416481409231503,-44.837961759154176
+2050,Cu,land use,burden shift,L1+L2,-2.3986576161520548,-44.04849194432509
+2050,Cu,material resources: metals/minerals,burden shift,L1,-1.1713376183006665,-2.0078955411414388
+2050,Cu,material resources: metals/minerals,burden shift,L2,-1.424011334949724,-2.441026366188543
+2050,Cu,material resources: metals/minerals,burden shift,L1+L2,-2.18358663952999,-3.743082958070646
+2050,Cu,ozone depletion,benefit,L1,-1.0593568115233896,-0.06367869853784967
+2050,Cu,ozone depletion,benefit,L2,-2.786329070955042,-0.16748824098411474
+2050,Cu,ozone depletion,benefit,L1+L2,-3.0400003679854084,-0.18273660477956988
+2050,Cu,particulate matter formation,burden shift,L1,-4.796699254597664,-32.835952500817854
+2050,Cu,particulate matter formation,burden shift,L2,-15.639620155651468,-107.06150152515238
+2050,Cu,particulate matter formation,burden shift,L1+L2,-15.914019606205335,-108.93991141628761
+2050,Cu,photochemical oxidant formation: human health,benefit,L1,-1.5483991368574153,-3.2622061475156854
+2050,Cu,photochemical oxidant formation: human health,benefit,L2,-4.20634042413116,-8.862023533540626
+2050,Cu,photochemical oxidant formation: human health,benefit,L1+L2,-4.538448354010892,-9.561716852080712
+2050,Cu,photochemical oxidant formation: terrestrial ecosystems,benefit,L1,-1.4428862939615623,-2.4508689658036826
+2050,Cu,photochemical oxidant formation: terrestrial ecosystems,benefit,L2,-3.914960041691457,-6.649903120362366
+2050,Cu,photochemical oxidant formation: terrestrial ecosystems,benefit,L1+L2,-4.225809697091634,-7.177908533290184
+2050,Cu,water use,burden shift,L1,-0.47557998380777966,-0.8292214039312603
+2050,Cu,water use,burden shift,L2,-1.5691676273809667,-2.736001150768038
+2050,Cu,water use,burden shift,L1+L2,-1.5910123936328044,-2.774089691826613
+2050,Al,acidification: terrestrial,burden shift,L1,-2.0338643491241175,-18.437571913328068
+2050,Al,acidification: terrestrial,burden shift,L2,0.0,0.0
+2050,Al,acidification: terrestrial,burden shift,L1+L2,-2.0338643491241175,-18.437571913328068
+2050,Al,climate change,benefit,L1,-2.109461746779956,-0.9511004181355783
+2050,Al,climate change,benefit,L2,0.0,0.0
+2050,Al,climate change,benefit,L1+L2,-2.109461746779956,-0.9511004181355783
+2050,Al,ecotoxicity: freshwater,burden shift,L1,3.6556898877918154,7.556309527988833
+2050,Al,ecotoxicity: freshwater,burden shift,L2,0.0,0.0
+2050,Al,ecotoxicity: freshwater,burden shift,L1+L2,3.6556898877918154,7.556309527988833
+2050,Al,ecotoxicity: marine,burden shift,L1,3.9874665133234664,8.453682872409592
+2050,Al,ecotoxicity: marine,burden shift,L2,0.0,0.0
+2050,Al,ecotoxicity: marine,burden shift,L1+L2,3.9874665133234664,8.453682872409592
+2050,Al,ecotoxicity: terrestrial,burden shift,L1,0.13121123305442314,0.4155789294751804
+2050,Al,ecotoxicity: terrestrial,burden shift,L2,0.0,0.0
+2050,Al,ecotoxicity: terrestrial,burden shift,L1+L2,0.13121123305442314,0.4155789294751804
+2050,Al,energy resources depletion: non-renewable,benefit,L1,-1.2053448701531082,-0.6883022249615207
+2050,Al,energy resources depletion: non-renewable,benefit,L2,0.0,0.0
+2050,Al,energy resources depletion: non-renewable,benefit,L1+L2,-1.2053448701531082,-0.6883022249615207
+2050,Al,energy resources: non-renewable,benefit,L1,-1.014348209277075,-0.995975644966895
+2050,Al,energy resources: non-renewable,benefit,L2,0.0,0.0
+2050,Al,energy resources: non-renewable,benefit,L1+L2,-1.014348209277075,-0.995975644966895
+2050,Al,energy resources: renewable,burden shift,L1,-0.9981455412869745,-1.912331049090579
+2050,Al,energy resources: renewable,burden shift,L2,0.0,0.0
+2050,Al,energy resources: renewable,burden shift,L1+L2,-0.9981455412869745,-1.912331049090579
+2050,Al,eutrophication: freshwater,burden shift,L1,-1.3531860823895252,-2.495450788538437
+2050,Al,eutrophication: freshwater,burden shift,L2,0.0,0.0
+2050,Al,eutrophication: freshwater,burden shift,L1+L2,-1.3531860823895252,-2.495450788538437
+2050,Al,eutrophication: marine,benefit,L1,-0.7723608561603235,-2.9970675711469843
+2050,Al,eutrophication: marine,benefit,L2,0.0,0.0
+2050,Al,eutrophication: marine,benefit,L1+L2,-0.7723608561603235,-2.9970675711469843
+2050,Al,human toxicity: carcinogenic,burden shift,L1,-6.998274181980101,-43.26943371698415
+2050,Al,human toxicity: carcinogenic,burden shift,L2,0.0,0.0
+2050,Al,human toxicity: carcinogenic,burden shift,L1+L2,-6.998274181980101,-43.26943371698415
+2050,Al,human toxicity: non-carcinogenic,burden shift,L1,-0.07536635470820492,-0.1416025649745538
+2050,Al,human toxicity: non-carcinogenic,burden shift,L2,0.0,0.0
+2050,Al,human toxicity: non-carcinogenic,burden shift,L1+L2,-0.07536635470820492,-0.1416025649745538
+2050,Al,ionising radiation,burden shift,L1,-0.5188449785820438,-0.5627430049004216
+2050,Al,ionising radiation,burden shift,L2,0.0,0.0
+2050,Al,ionising radiation,burden shift,L1+L2,-0.5188449785820438,-0.5627430049004216
+2050,Al,land use,burden shift,L1,-0.6629511578212176,-12.174308887658164
+2050,Al,land use,burden shift,L2,0.0,0.0
+2050,Al,land use,burden shift,L1+L2,-0.6629511578212176,-12.174308887658164
+2050,Al,material resources: metals/minerals,burden shift,L1,-1.9320230285804378,-3.3118550654056387
+2050,Al,material resources: metals/minerals,burden shift,L2,0.0,0.0
+2050,Al,material resources: metals/minerals,burden shift,L1+L2,-1.9320230285804378,-3.3118550654056387
+2050,Al,ozone depletion,benefit,L1,-0.8105182149107468,-0.04872083183428698
+2050,Al,ozone depletion,benefit,L2,0.0,0.0
+2050,Al,ozone depletion,benefit,L1+L2,-0.8105182149107468,-0.04872083183428698
+2050,Al,particulate matter formation,burden shift,L1,-1.9016092550371124,-13.017524730920755
+2050,Al,particulate matter formation,burden shift,L2,0.0,0.0
+2050,Al,particulate matter formation,burden shift,L1+L2,-1.9016092550371124,-13.017524730920755
+2050,Al,photochemical oxidant formation: human health,benefit,L1,-1.9047396760411235,-4.01295333528113
+2050,Al,photochemical oxidant formation: human health,benefit,L2,0.0,0.0
+2050,Al,photochemical oxidant formation: human health,benefit,L1+L2,-1.9047396760411235,-4.01295333528113
+2050,Al,photochemical oxidant formation: terrestrial ecosystems,benefit,L1,-1.7932727562277802,-3.046031114061564
+2050,Al,photochemical oxidant formation: terrestrial ecosystems,benefit,L2,0.0,0.0
+2050,Al,photochemical oxidant formation: terrestrial ecosystems,benefit,L1+L2,-1.7932727562277802,-3.046031114061564
+2050,Al,water use,burden shift,L1,-1.039963277485439,-1.8132802858708619
+2050,Al,water use,burden shift,L2,0.0,0.0
+2050,Al,water use,burden shift,L1+L2,-1.039963277485439,-1.8132802858708619

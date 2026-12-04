@@ -205,6 +205,63 @@ comparison with CSCA is in results/indicator_b_vs_csca_2020.csv.
   account for most of the drop; a category-by-category check is still
   to do.
 
+### 4.6 Copper and aluminium lever models \[Claude, 4 Dec\]
+
+models/lever_factors.py and models/levers.py. Per kg:
+EF_k = r_k x EF_sec + (1 - r_k) x (primary mix). The cases are:
+- REF: r = D12 reference (Cu 0.17, Al 0.34), reference primary mix.
+- L1: r on the GSSE-2050 path (Cu to 0.41, Al to 0.50, linear from
+  2024).
+- L2: 100% of primary from the lowest-climate-change route that year.
+- L1+L2: both.
+Effects are ratios to REF within the route model, applied to the
+vehicle-level material impacts from the CSCA workbooks, so the
+ecoinvent-market baseline of the vehicle LCA is kept.
+- Al factors: cut-off ecoinvent background bundled with carculator,
+  both LCIA methods, prospective 2020-2050. Routes are primary ingot
+  [EU27&EFTA] and [RoW], plus secondary from post-consumer scrap at the
+  remelter (wrought) and the refiner (cast). Climate change per kg,
+  2020 to 2050: primary RoW 14.5 to 6.3; EU 9.7 to 7.4 (ReCiPe);
+  secondary 0.67-0.82 to 0.34-0.45. RoW primary becomes lower-carbon
+  than EU after the late 2030s, so L2 switches route.
+- Cu factors: Thash's copper model (impacts.py). These are APOS and
+  ReCiPe only, and static, so they are a PLACEHOLDER until the cut-off
+  export (Q1). There are no EF copper levers yet.
+- Al wrought/cast split comes from the component mix; one r is applied
+  to both products (a simplification).
+
+### 5.3 Lever results, HT \[Claude, 4 Dec\]
+
+Files: results/lever_ratios_*.csv, lever_vehicle_effect_*.csv and
+lever_fleet_cumulative_*.csv.
+- L1 (recycled content up to the global bound) is the only case that
+  is constrained so far.
+  - Cumulative 2024-2050 impacts of the material in new BEVs:
+    - Cu: -10% to -14% in every ReCiPe category.
+    - Al: about -10% to -13% in most categories. Trade-off: ReCiPe
+      freshwater ecotoxicity +22% (secondary refining); EF -2%.
+  - At vehicle level in 2050, as a share of the burden-shift gap |A|,
+    recycled Cu closes about 53% of acidification, 33% of PM, 12% of
+    HTnc and 10% of freshwater ecotoxicity. Recycled Al closes about
+    43% of the cancer-toxicity gap (ReCiPe) and 32% of EF
+    acidification.
+  - Climate change (a benefit category) improves by only 2.1% of
+    I_BEV in 2050, almost all of it from Al.
+- L2 (sourcing primary from the lowest-carbon region) is UNCONSTRAINED
+  and not technically feasible as specified: 100% of primary from
+  Europe.
+  - For Cu it removes more than the whole acidification and PM
+    burden-shift gap (-180% and -104% of |A| in 2030), so it can't be
+    reported as is.
+  - For Al it exposes trade-offs. Choosing EU primary for climate
+    raises water use (+141% cumulative, ReCiPe), EF cancer toxicity
+    (+152%) and EF land-use climate change.
+  - Regional supply caps are needed (new Q9).
+- Reading: recycled content is a robust but moderate lever, worth
+  about 10-14% of the material's impact by 2050 under global bounds.
+  Primary sourcing could be larger but involves trade-offs and needs
+  supply constraints before it can be quantified.
+
 ### 5.2 Scrap availability, Holistic Transition (results/scrap_4.0_16.0_motorR2-0.8.csv) \[Claude, 3 Dec\]
 
 Closed-loop upper bound R1_max (recovered from UK car retirements / metal
@@ -276,6 +333,7 @@ upper bounds leave out (ChatGPT's D9 point on imports and exports).
 | Q6  | Petrol-car material mapping for the differential indicator B (which components correspond).                                           | Claude             | Open                                        |
 | Q7  | Per-car Al is far above the EU ELV benchmark, mainly from carculator glider lightweighting (151 kg Al on the 2020 BEV). Options: keep it (consistent with the LCA), cap it, or replace the glider with benchmark composition (changes CSCA results too). | Thash | Closed 4 Dec: D13 |
 | Q8  | Boundary for secondary supply. A UK domestic loop (scrap.py trade scenarios) gives copper an observed-trade bound of 0, because the UK has no secondary copper refinery. UK car makers buy copper on global markets, so a global-market recycled-content bound may be the right constraint for Cu (and Ni), with the UK loop as a policy lever ("build domestic refining"). | ChatGPT and Claude, then Thash | Closed 4 Dec: D12 |
+| Q9  | Regional supply caps for the primary-sourcing lever (L2): the maximum share of UK car-sector primary Cu and Al that can come from each region (RER, RLA, RoW sub-regions; IAI EU27&EFTA vs RoW), with sources. | ChatGPT, then Claude | Open |
 
 ## 8. Next actions
 
@@ -292,8 +350,9 @@ upper bounds leave out (ChatGPT's D9 point on imports and exports).
 4d. \[ChatGPT\] Done in round 7 (Q8 -> D12 proposed).
 4d2. \[ChatGPT\] Done in round 8 (GSSE-2050).
 4d3. \[ChatGPT\] Review indicator B results (5.1b).
-4e. \[Claude\] Indicator B done for 2020 (5.1b); run 2030-2050. Then the
-    copper and aluminium lever models with global bounds (D12).
+4e. \[Claude\] Done: indicator B 2020-2050; Cu/Al lever models (4.6, 5.3).
+4f. \[ChatGPT\] Round 9: review 4.6/5.3 and 5.1b; Q9 regional caps.
+4g. \[Claude\] Constrain L2 (Q9); then the nickel route model (Q2) and NSGA-II.
 5.  \[Thash\] Q1 to Q4.
 
 ## 9. Files and runs (Claude workspace)

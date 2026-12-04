@@ -1,0 +1,1345 @@
+year,method,route,ref_product,category,per_kg
+2020,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",climate change,9.743710302227683
+2020,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",climate change w bio,9.745299791451124
+2020,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",acidification: terrestrial,0.049256944499251366
+2020,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",ecotoxicity: freshwater,0.4956361628964542
+2020,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",ecotoxicity: marine,0.75814434997126
+2020,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",ecotoxicity: terrestrial,58.497663975334085
+2020,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",energy resources depletion: non-renewable,2.1868828245459087
+2020,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",eutrophication: freshwater,0.0035478235254238657
+2020,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",eutrophication: marine,0.00036810714301024916
+2020,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",human toxicity: carcinogenic,10.411227608098427
+2020,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",human toxicity: non-carcinogenic,11.409276916993203
+2020,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",ionising radiation,1.1220060652312758
+2020,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",land use,0.07173868453745665
+2020,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",material resources: metals/minerals,0.28169263278552464
+2020,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",ozone depletion,2.1731763658522917e-06
+2020,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",particulate matter formation,0.016643481469078972
+2020,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",photochemical oxidant formation: human health,0.018058724296816212
+2020,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",photochemical oxidant formation: terrestrial ecosystems,0.018673582301146956
+2020,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",water use,0.23854476034555758
+2020,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",energy resources: non-renewable,122.39179536935447
+2020,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",energy resources: renewable,44.234191659625296
+2020,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",total,166.62598702897978
+2020,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",Human noise impacts,0.0
+2020,recipe,Al primary RoW,"aluminium, primary, ingot",climate change,14.54809731104601
+2020,recipe,Al primary RoW,"aluminium, primary, ingot",climate change w bio,14.541635412767896
+2020,recipe,Al primary RoW,"aluminium, primary, ingot",acidification: terrestrial,0.05801751569540642
+2020,recipe,Al primary RoW,"aluminium, primary, ingot",ecotoxicity: freshwater,0.6672283580846312
+2020,recipe,Al primary RoW,"aluminium, primary, ingot",ecotoxicity: marine,0.9339035889956204
+2020,recipe,Al primary RoW,"aluminium, primary, ingot",ecotoxicity: terrestrial,11.86140664304142
+2020,recipe,Al primary RoW,"aluminium, primary, ingot",energy resources depletion: non-renewable,3.139598241705894
+2020,recipe,Al primary RoW,"aluminium, primary, ingot",eutrophication: freshwater,0.005018359096077907
+2020,recipe,Al primary RoW,"aluminium, primary, ingot",eutrophication: marine,0.0004597181942583014
+2020,recipe,Al primary RoW,"aluminium, primary, ingot",human toxicity: carcinogenic,12.29615276620291
+2020,recipe,Al primary RoW,"aluminium, primary, ingot",human toxicity: non-carcinogenic,18.923306408263617
+2020,recipe,Al primary RoW,"aluminium, primary, ingot",ionising radiation,0.6270839130740774
+2020,recipe,Al primary RoW,"aluminium, primary, ingot",land use,0.2422882085912229
+2020,recipe,Al primary RoW,"aluminium, primary, ingot",material resources: metals/minerals,0.24907956423722757
+2020,recipe,Al primary RoW,"aluminium, primary, ingot",ozone depletion,2.577871147948535e-06
+2020,recipe,Al primary RoW,"aluminium, primary, ingot",particulate matter formation,0.020826381848778813
+2020,recipe,Al primary RoW,"aluminium, primary, ingot",photochemical oxidant formation: human health,0.02522856651340496
+2020,recipe,Al primary RoW,"aluminium, primary, ingot",photochemical oxidant formation: terrestrial ecosystems,0.025869112525863578
+2020,recipe,Al primary RoW,"aluminium, primary, ingot",water use,0.08219716636751527
+2020,recipe,Al primary RoW,"aluminium, primary, ingot",energy resources: non-renewable,155.8264575368162
+2020,recipe,Al primary RoW,"aluminium, primary, ingot",energy resources: renewable,36.28816236811384
+2020,recipe,Al primary RoW,"aluminium, primary, ingot",total,192.11461990493007
+2020,recipe,Al primary RoW,"aluminium, primary, ingot",Human noise impacts,0.0
+2020,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",climate change,0.6671245154628714
+2020,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",climate change w bio,0.6828219721738371
+2020,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",acidification: terrestrial,0.00822898233279521
+2020,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",ecotoxicity: freshwater,12.418277460762244
+2020,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",ecotoxicity: marine,14.83978107562794
+2020,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",ecotoxicity: terrestrial,15.912737258878419
+2020,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",energy resources depletion: non-renewable,0.1352341052877488
+2020,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",eutrophication: freshwater,0.000786250600726875
+2020,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",eutrophication: marine,3.3167613452324274e-05
+2020,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",human toxicity: carcinogenic,0.13888895609301194
+2020,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",human toxicity: non-carcinogenic,10.83803467174608
+2020,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",ionising radiation,0.048945609462473394
+2020,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",land use,0.042407769812153606
+2020,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",material resources: metals/minerals,0.02689409222245838
+2020,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",ozone depletion,3.254054052054779e-07
+2020,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",particulate matter formation,0.0026600759135843094
+2020,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",photochemical oxidant formation: human health,0.002045952376262819
+2020,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",photochemical oxidant formation: terrestrial ecosystems,0.002094856103093815
+2020,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",water use,0.004300876156143213
+2020,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",energy resources: non-renewable,7.156153731642656
+2020,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",energy resources: renewable,3.3553568511794056
+2020,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",total,10.511510582822062
+2020,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",Human noise impacts,0.0
+2020,recipe,Al secondary cast (refiner),"aluminium, cast alloy",climate change,0.8205070370164324
+2020,recipe,Al secondary cast (refiner),"aluminium, cast alloy",climate change w bio,0.8365916992369176
+2020,recipe,Al secondary cast (refiner),"aluminium, cast alloy",acidification: terrestrial,0.0034258576069272325
+2020,recipe,Al secondary cast (refiner),"aluminium, cast alloy",ecotoxicity: freshwater,12.377465388652398
+2020,recipe,Al secondary cast (refiner),"aluminium, cast alloy",ecotoxicity: marine,14.792823699596351
+2020,recipe,Al secondary cast (refiner),"aluminium, cast alloy",ecotoxicity: terrestrial,9.632194903360283
+2020,recipe,Al secondary cast (refiner),"aluminium, cast alloy",energy resources depletion: non-renewable,0.15600925825326029
+2020,recipe,Al secondary cast (refiner),"aluminium, cast alloy",eutrophication: freshwater,0.0004185347444535979
+2020,recipe,Al secondary cast (refiner),"aluminium, cast alloy",eutrophication: marine,3.709556684092787e-05
+2020,recipe,Al secondary cast (refiner),"aluminium, cast alloy",human toxicity: carcinogenic,0.1673003770913691
+2020,recipe,Al secondary cast (refiner),"aluminium, cast alloy",human toxicity: non-carcinogenic,9.86452815218023
+2020,recipe,Al secondary cast (refiner),"aluminium, cast alloy",ionising radiation,0.04554324264330855
+2020,recipe,Al secondary cast (refiner),"aluminium, cast alloy",land use,0.036228638566136895
+2020,recipe,Al secondary cast (refiner),"aluminium, cast alloy",material resources: metals/minerals,0.026600178941842894
+2020,recipe,Al secondary cast (refiner),"aluminium, cast alloy",ozone depletion,6.180390841333653e-07
+2020,recipe,Al secondary cast (refiner),"aluminium, cast alloy",particulate matter formation,0.001248845936518834
+2020,recipe,Al secondary cast (refiner),"aluminium, cast alloy",photochemical oxidant formation: human health,0.002243446656523577
+2020,recipe,Al secondary cast (refiner),"aluminium, cast alloy",photochemical oxidant formation: terrestrial ecosystems,0.002290967515526692
+2020,recipe,Al secondary cast (refiner),"aluminium, cast alloy",water use,0.006884376813545145
+2020,recipe,Al secondary cast (refiner),"aluminium, cast alloy",energy resources: non-renewable,8.059468878510765
+2020,recipe,Al secondary cast (refiner),"aluminium, cast alloy",energy resources: renewable,3.4425911633898716
+2020,recipe,Al secondary cast (refiner),"aluminium, cast alloy",total,11.502060041900638
+2020,recipe,Al secondary cast (refiner),"aluminium, cast alloy",Human noise impacts,0.0
+2020,recipe,Al market wrought (baseline),"aluminium, wrought alloy",climate change,10.16967060014247
+2020,recipe,Al market wrought (baseline),"aluminium, wrought alloy",climate change w bio,10.169636897754163
+2020,recipe,Al market wrought (baseline),"aluminium, wrought alloy",acidification: terrestrial,0.04265235400965707
+2020,recipe,Al market wrought (baseline),"aluminium, wrought alloy",ecotoxicity: freshwater,1.2924050427891332
+2020,recipe,Al market wrought (baseline),"aluminium, wrought alloy",ecotoxicity: marine,1.646876537006142
+2020,recipe,Al market wrought (baseline),"aluminium, wrought alloy",ecotoxicity: terrestrial,12.820876979937243
+2020,recipe,Al market wrought (baseline),"aluminium, wrought alloy",energy resources depletion: non-renewable,2.1701455825833285
+2020,recipe,Al market wrought (baseline),"aluminium, wrought alloy",eutrophication: freshwater,0.003597016806675201
+2020,recipe,Al market wrought (baseline),"aluminium, wrought alloy",eutrophication: marine,0.0003158404972693904
+2020,recipe,Al market wrought (baseline),"aluminium, wrought alloy",human toxicity: carcinogenic,8.595524075706635
+2020,recipe,Al market wrought (baseline),"aluminium, wrought alloy",human toxicity: non-carcinogenic,15.777513069657488
+2020,recipe,Al market wrought (baseline),"aluminium, wrought alloy",ionising radiation,0.4357389036195115
+2020,recipe,Al market wrought (baseline),"aluminium, wrought alloy",land use,0.18090264873933565
+2020,recipe,Al market wrought (baseline),"aluminium, wrought alloy",material resources: metals/minerals,0.18085146956989587
+2020,recipe,Al market wrought (baseline),"aluminium, wrought alloy",ozone depletion,2.028976188281789e-06
+2020,recipe,Al market wrought (baseline),"aluminium, wrought alloy",particulate matter formation,0.015334260322081204
+2020,recipe,Al market wrought (baseline),"aluminium, wrought alloy",photochemical oxidant formation: human health,0.01803622222247944
+2020,recipe,Al market wrought (baseline),"aluminium, wrought alloy",photochemical oxidant formation: terrestrial ecosystems,0.018483222589933443
+2020,recipe,Al market wrought (baseline),"aluminium, wrought alloy",water use,0.05990014064427219
+2020,recipe,Al market wrought (baseline),"aluminium, wrought alloy",energy resources: non-renewable,107.67882129028135
+2020,recipe,Al market wrought (baseline),"aluminium, wrought alloy",energy resources: renewable,27.14561691389151
+2020,recipe,Al market wrought (baseline),"aluminium, wrought alloy",total,134.82443820417285
+2020,recipe,Al market wrought (baseline),"aluminium, wrought alloy",Human noise impacts,0.0
+2020,recipe,Al market cast (baseline),"aluminium, cast alloy",climate change,4.976725579476979
+2020,recipe,Al market cast (baseline),"aluminium, cast alloy",climate change w bio,4.986017007512517
+2020,recipe,Al market cast (baseline),"aluminium, cast alloy",acidification: terrestrial,0.020224807212249233
+2020,recipe,Al market cast (baseline),"aluminium, cast alloy",ecotoxicity: freshwater,1.5775685003769226
+2020,recipe,Al market cast (baseline),"aluminium, cast alloy",ecotoxicity: marine,1.9477385576613822
+2020,recipe,Al market cast (baseline),"aluminium, cast alloy",ecotoxicity: terrestrial,9.861050974404996
+2020,recipe,Al market cast (baseline),"aluminium, cast alloy",energy resources depletion: non-renewable,1.0659522923944986
+2020,recipe,Al market cast (baseline),"aluminium, cast alloy",eutrophication: freshwater,0.001766955181308159
+2020,recipe,Al market cast (baseline),"aluminium, cast alloy",eutrophication: marine,0.0001614640262099001
+2020,recipe,Al market cast (baseline),"aluminium, cast alloy",human toxicity: carcinogenic,3.9433262332563217
+2020,recipe,Al market cast (baseline),"aluminium, cast alloy",human toxicity: non-carcinogenic,11.195588584745677
+2020,recipe,Al market cast (baseline),"aluminium, cast alloy",ionising radiation,0.21502442767221536
+2020,recipe,Al market cast (baseline),"aluminium, cast alloy",land use,0.09900217409358648
+2020,recipe,Al market cast (baseline),"aluminium, cast alloy",material resources: metals/minerals,0.09470524679697534
+2020,recipe,Al market cast (baseline),"aluminium, cast alloy",ozone depletion,1.3213862056470887e-06
+2020,recipe,Al market cast (baseline),"aluminium, cast alloy",particulate matter formation,0.007317316290071739
+2020,recipe,Al market cast (baseline),"aluminium, cast alloy",photochemical oxidant formation: human health,0.009421645142592788
+2020,recipe,Al market cast (baseline),"aluminium, cast alloy",photochemical oxidant formation: terrestrial ecosystems,0.009652942667189765
+2020,recipe,Al market cast (baseline),"aluminium, cast alloy",water use,0.030787142927270715
+2020,recipe,Al market cast (baseline),"aluminium, cast alloy",energy resources: non-renewable,52.94389959622262
+2020,recipe,Al market cast (baseline),"aluminium, cast alloy",energy resources: renewable,13.48698221741411
+2020,recipe,Al market cast (baseline),"aluminium, cast alloy",total,66.43088181363674
+2020,recipe,Al market cast (baseline),"aluminium, cast alloy",Human noise impacts,0.0
+2020,recipe,Cu market cathode (baseline),"copper, cathode",climate change,5.778194038803109
+2020,recipe,Cu market cathode (baseline),"copper, cathode",climate change w bio,5.771966141829057
+2020,recipe,Cu market cathode (baseline),"copper, cathode",acidification: terrestrial,0.41899351232816856
+2020,recipe,Cu market cathode (baseline),"copper, cathode",ecotoxicity: freshwater,36.06231242600633
+2020,recipe,Cu market cathode (baseline),"copper, cathode",ecotoxicity: marine,45.18821555602691
+2020,recipe,Cu market cathode (baseline),"copper, cathode",ecotoxicity: terrestrial,952.5211265290227
+2020,recipe,Cu market cathode (baseline),"copper, cathode",energy resources depletion: non-renewable,1.4270276719265635
+2020,recipe,Cu market cathode (baseline),"copper, cathode",eutrophication: freshwater,0.043062031453808644
+2020,recipe,Cu market cathode (baseline),"copper, cathode",eutrophication: marine,0.0008617517448204716
+2020,recipe,Cu market cathode (baseline),"copper, cathode",human toxicity: carcinogenic,5.805471535792431
+2020,recipe,Cu market cathode (baseline),"copper, cathode",human toxicity: non-carcinogenic,562.4956108898859
+2020,recipe,Cu market cathode (baseline),"copper, cathode",ionising radiation,0.5161507061454287
+2020,recipe,Cu market cathode (baseline),"copper, cathode",land use,0.9948244486218678
+2020,recipe,Cu market cathode (baseline),"copper, cathode",material resources: metals/minerals,1.1705331722459602
+2020,recipe,Cu market cathode (baseline),"copper, cathode",ozone depletion,7.538399319703247e-06
+2020,recipe,Cu market cathode (baseline),"copper, cathode",particulate matter formation,0.12770177564303087
+2020,recipe,Cu market cathode (baseline),"copper, cathode",photochemical oxidant formation: human health,0.06127644525874325
+2020,recipe,Cu market cathode (baseline),"copper, cathode",photochemical oxidant formation: terrestrial ecosystems,0.06261058180124325
+2020,recipe,Cu market cathode (baseline),"copper, cathode",water use,0.14295497514345767
+2020,recipe,Cu market cathode (baseline),"copper, cathode",energy resources: non-renewable,75.48201083619773
+2020,recipe,Cu market cathode (baseline),"copper, cathode",energy resources: renewable,30.817427247099744
+2020,recipe,Cu market cathode (baseline),"copper, cathode",total,106.29943808329747
+2020,recipe,Cu market cathode (baseline),"copper, cathode",Human noise impacts,0.0
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",acidification,0.06921118035301345
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",climate change,9.348770178335716
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",climate change: biogenic,0.027929607312680644
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",climate change: fossil,9.169115446648373
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",climate change: land use and land use change,0.151725124374662
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",ecotoxicity: freshwater,26.954897940674257
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot","ecotoxicity: freshwater, inorganics ",14.980350022696484
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot","ecotoxicity: freshwater, organics ",11.974547917977775
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",energy resources: non-renewable,115.07830491216598
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",eutrophication: freshwater,0.0035476412652536175
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",eutrophication: marine,0.0077350343726973105
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",eutrophication: terrestrial,0.07585760564871102
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",human toxicity: carcinogenic,4.311728100110143e-08
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot","human toxicity: carcinogenic, inorganics ",1.5888254628965204e-09
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot","human toxicity: carcinogenic, organics ",4.15284555382049e-08
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",human toxicity: non-carcinogenic,9.18638923340246e-08
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot","human toxicity: non-carcinogenic, inorganics ",9.008369637470372e-08
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot","human toxicity: non-carcinogenic, organics ",1.7801959593208464e-09
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",ionising radiation: human health,1.2507305502978356
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",land use,9.491313508487682
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",material resources: metals/minerals,1.497758506602571e-05
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",ozone depletion,1.6211422455986433e-07
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",particulate matter formation,7.499188676279876e-07
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",photochemical oxidant formation: human health,0.03076300521169517
+2020,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",water use,10.245497638836918
+2020,ef,Al primary RoW,"aluminium, primary, ingot",acidification,0.08264045785710669
+2020,ef,Al primary RoW,"aluminium, primary, ingot",climate change,14.54809731104601
+2020,ef,Al primary RoW,"aluminium, primary, ingot",climate change: biogenic,0.014031240582953101
+2020,ef,Al primary RoW,"aluminium, primary, ingot",climate change: fossil,14.510367879065194
+2020,ef,Al primary RoW,"aluminium, primary, ingot",climate change: land use and land use change,0.023698191397863243
+2020,ef,Al primary RoW,"aluminium, primary, ingot",ecotoxicity: freshwater,36.4372329262257
+2020,ef,Al primary RoW,"aluminium, primary, ingot","ecotoxicity: freshwater, inorganics ",33.866049169395716
+2020,ef,Al primary RoW,"aluminium, primary, ingot","ecotoxicity: freshwater, organics ",2.5711837568299862
+2020,ef,Al primary RoW,"aluminium, primary, ingot",energy resources: non-renewable,146.61105909888198
+2020,ef,Al primary RoW,"aluminium, primary, ingot",eutrophication: freshwater,0.005017841921145362
+2020,ef,Al primary RoW,"aluminium, primary, ingot",eutrophication: marine,0.010811936403528667
+2020,ef,Al primary RoW,"aluminium, primary, ingot",eutrophication: terrestrial,0.10740708943736708
+2020,ef,Al primary RoW,"aluminium, primary, ingot",human toxicity: carcinogenic,1.411896788206024e-08
+2020,ef,Al primary RoW,"aluminium, primary, ingot","human toxicity: carcinogenic, inorganics ",1.7799310666447493e-09
+2020,ef,Al primary RoW,"aluminium, primary, ingot","human toxicity: carcinogenic, organics ",1.233903681541549e-08
+2020,ef,Al primary RoW,"aluminium, primary, ingot",human toxicity: non-carcinogenic,1.0411444714546443e-07
+2020,ef,Al primary RoW,"aluminium, primary, ingot","human toxicity: non-carcinogenic, inorganics ",1.01802931666661e-07
+2020,ef,Al primary RoW,"aluminium, primary, ingot","human toxicity: non-carcinogenic, organics ",2.3115154788033964e-09
+2020,ef,Al primary RoW,"aluminium, primary, ingot",ionising radiation: human health,0.71557916423552
+2020,ef,Al primary RoW,"aluminium, primary, ingot",land use,26.35889158545348
+2020,ef,Al primary RoW,"aluminium, primary, ingot",material resources: metals/minerals,1.2621948931480075e-05
+2020,ef,Al primary RoW,"aluminium, primary, ingot",ozone depletion,9.425366425462261e-08
+2020,ef,Al primary RoW,"aluminium, primary, ingot",particulate matter formation,1.0836577142222746e-06
+2020,ef,Al primary RoW,"aluminium, primary, ingot",photochemical oxidant formation: human health,0.03466945186706493
+2020,ef,Al primary RoW,"aluminium, primary, ingot",water use,3.530368358196242
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",acidification,0.011367833153952829
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",climate change,0.6671245154628714
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",climate change: biogenic,0.005799877518240113
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",climate change: fossil,0.6604368829975257
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",climate change: land use and land use change,0.0008877549471057038
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",ecotoxicity: freshwater,11.833392179255853
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy","ecotoxicity: freshwater, inorganics ",11.74646711544914
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy","ecotoxicity: freshwater, organics ",0.08692506380671831
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",energy resources: non-renewable,6.727511691273593
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",eutrophication: freshwater,0.0007860934687936059
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",eutrophication: marine,0.0008585911851803612
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",eutrophication: terrestrial,0.010171779545695057
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",human toxicity: carcinogenic,1.0777440398887784e-09
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy","human toxicity: carcinogenic, inorganics ",9.391548888842091e-10
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy","human toxicity: carcinogenic, organics ",1.3858915100456929e-10
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",human toxicity: non-carcinogenic,9.725486936073747e-08
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy","human toxicity: non-carcinogenic, inorganics ",9.156798504345463e-08
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy","human toxicity: non-carcinogenic, organics ",5.686884317282827e-09
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",ionising radiation: human health,0.05524243754617138
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",land use,7.245605297542314
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",material resources: metals/minerals,1.7792604939276838e-05
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",ozone depletion,7.022905601409987e-09
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",particulate matter formation,5.65664072539378e-08
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",photochemical oxidant formation: human health,0.0030426503109348166
+2020,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",water use,0.1847226341876591
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy",acidification,0.005104945607190812
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy",climate change,0.8205070370164324
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy",climate change: biogenic,0.005801814911707327
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy",climate change: fossil,0.8135358026115109
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy",climate change: land use and land use change,0.0011694194932140994
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy",ecotoxicity: freshwater,27.379034549995673
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy","ecotoxicity: freshwater, inorganics ",27.267254456345565
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy","ecotoxicity: freshwater, organics ",0.11178009365011508
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy",energy resources: non-renewable,7.554822860600153
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy",eutrophication: freshwater,0.000418360659369132
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy",eutrophication: marine,0.0009473714745271301
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy",eutrophication: terrestrial,0.01033296861709806
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy",human toxicity: carcinogenic,1.1147745395813552e-09
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy","human toxicity: carcinogenic, inorganics ",9.600317431780092e-10
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy","human toxicity: carcinogenic, organics ",1.5474279640334607e-10
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy",human toxicity: non-carcinogenic,6.856342547987332e-08
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy","human toxicity: non-carcinogenic, inorganics ",6.772006676100949e-08
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy","human toxicity: non-carcinogenic, organics ",8.4335871886379e-10
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy",ionising radiation: human health,0.051863793963844995
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy",land use,6.247638094824675
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy",material resources: metals/minerals,3.283046131694653e-05
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy",ozone depletion,8.205936576496467e-09
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy",particulate matter formation,5.091795096129254e-08
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy",photochemical oxidant formation: human health,0.0028400103784278607
+2020,ef,Al secondary cast (refiner),"aluminium, cast alloy",water use,0.29568398939412666
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy",acidification,0.060638363520523
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy",climate change,10.16967060014247
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy",climate change: biogenic,0.0113522655270764
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy",climate change: fossil,10.138336209817496
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy",climate change: land use and land use change,0.019982124797899375
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy",ecotoxicity: freshwater,28.670766585134828
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy","ecotoxicity: freshwater, inorganics ",26.826479599901944
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy","ecotoxicity: freshwater, organics ",1.844286985232887
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy",energy resources: non-renewable,101.3891096396172
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy",eutrophication: freshwater,0.003596648886573471
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy",eutrophication: marine,0.007701372648793789
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy",eutrophication: terrestrial,0.07727228012645958
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy",human toxicity: carcinogenic,8.816243244171904e-09
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy","human toxicity: carcinogenic, inorganics ",1.5006757445692637e-09
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy","human toxicity: carcinogenic, organics ",7.315567499602641e-09
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy",human toxicity: non-carcinogenic,1.0025020826523291e-07
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy","human toxicity: non-carcinogenic, inorganics ",9.697135491800048e-08
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy","human toxicity: non-carcinogenic, organics ",3.2788533472324513e-09
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy",ionising radiation: human health,0.4971093067829607
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy",land use,20.325942331016492
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy",material resources: metals/minerals,1.4130353705842974e-05
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy",ozone depletion,6.336444363153349e-08
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy",particulate matter formation,7.994758298092476e-07
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy",photochemical oxidant formation: human health,0.024786528236709317
+2020,ef,Al market wrought (baseline),"aluminium, wrought alloy",water use,2.572711086371671
+2020,ef,Al market cast (baseline),"aluminium, cast alloy",acidification,0.02899023601656958
+2020,ef,Al market cast (baseline),"aluminium, cast alloy",climate change,4.976725579476979
+2020,ef,Al market cast (baseline),"aluminium, cast alloy",climate change: biogenic,0.0072009077203840826
+2020,ef,Al market cast (baseline),"aluminium, cast alloy",climate change: fossil,4.959818431190529
+2020,ef,Al market cast (baseline),"aluminium, cast alloy",climate change: land use and land use change,0.009706240566066907
+2020,ef,Al market cast (baseline),"aluminium, cast alloy",ecotoxicity: freshwater,29.80439160060565
+2020,ef,Al market cast (baseline),"aluminium, cast alloy","ecotoxicity: freshwater, inorganics ",28.891958407348856
+2020,ef,Al market cast (baseline),"aluminium, cast alloy","ecotoxicity: freshwater, organics ",0.9124331932567874
+2020,ef,Al market cast (baseline),"aluminium, cast alloy",energy resources: non-renewable,49.819723772138076
+2020,ef,Al market cast (baseline),"aluminium, cast alloy",eutrophication: freshwater,0.0017667418205013273
+2020,ef,Al market cast (baseline),"aluminium, cast alloy",eutrophication: marine,0.004010900234538275
+2020,ef,Al market cast (baseline),"aluminium, cast alloy",eutrophication: terrestrial,0.04059392015442688
+2020,ef,Al market cast (baseline),"aluminium, cast alloy",human toxicity: carcinogenic,4.532830852873885e-09
+2020,ef,Al market cast (baseline),"aluminium, cast alloy","human toxicity: carcinogenic, inorganics ",1.1808953603561593e-09
+2020,ef,Al market cast (baseline),"aluminium, cast alloy","human toxicity: carcinogenic, organics ",3.351935492517726e-09
+2020,ef,Al market cast (baseline),"aluminium, cast alloy",human toxicity: non-carcinogenic,7.635528055063436e-08
+2020,ef,Al market cast (baseline),"aluminium, cast alloy","human toxicity: non-carcinogenic, inorganics ",7.521554429709559e-08
+2020,ef,Al market cast (baseline),"aluminium, cast alloy","human toxicity: non-carcinogenic, organics ",1.139736253538779e-09
+2020,ef,Al market cast (baseline),"aluminium, cast alloy",ionising radiation: human health,0.24558565076816946
+2020,ef,Al market cast (baseline),"aluminium, cast alloy",land use,12.145450861530723
+2020,ef,Al market cast (baseline),"aluminium, cast alloy",material resources: metals/minerals,2.639266358239477e-05
+2020,ef,Al market cast (baseline),"aluminium, cast alloy",ozone depletion,3.260708822771951e-08
+2020,ef,Al market cast (baseline),"aluminium, cast alloy",particulate matter formation,3.793966294092253e-07
+2020,ef,Al market cast (baseline),"aluminium, cast alloy",photochemical oxidant formation: human health,0.012747731075315946
+2020,ef,Al market cast (baseline),"aluminium, cast alloy",water use,1.3223078122150032
+2020,ef,Cu market cathode (baseline),"copper, cathode",acidification,0.5684058128138391
+2020,ef,Cu market cathode (baseline),"copper, cathode",climate change,5.778194038803109
+2020,ef,Cu market cathode (baseline),"copper, cathode",climate change: biogenic,0.03128332813538307
+2020,ef,Cu market cathode (baseline),"copper, cathode",climate change: fossil,5.720859949138231
+2020,ef,Cu market cathode (baseline),"copper, cathode",climate change: land use and land use change,0.026050761529495734
+2020,ef,Cu market cathode (baseline),"copper, cathode",ecotoxicity: freshwater,716.7443211912702
+2020,ef,Cu market cathode (baseline),"copper, cathode","ecotoxicity: freshwater, inorganics ",714.9982051514033
+2020,ef,Cu market cathode (baseline),"copper, cathode","ecotoxicity: freshwater, organics ",1.7461160398671263
+2020,ef,Cu market cathode (baseline),"copper, cathode",energy resources: non-renewable,70.78348383723807
+2020,ef,Cu market cathode (baseline),"copper, cathode",eutrophication: freshwater,0.043061592665367535
+2020,ef,Cu market cathode (baseline),"copper, cathode",eutrophication: marine,0.02560827377945471
+2020,ef,Cu market cathode (baseline),"copper, cathode",eutrophication: terrestrial,0.36087041178010093
+2020,ef,Cu market cathode (baseline),"copper, cathode",human toxicity: carcinogenic,5.7927798168050916e-08
+2020,ef,Cu market cathode (baseline),"copper, cathode","human toxicity: carcinogenic, inorganics ",5.660418619982486e-08
+2020,ef,Cu market cathode (baseline),"copper, cathode","human toxicity: carcinogenic, organics ",1.3236119682260459e-09
+2020,ef,Cu market cathode (baseline),"copper, cathode",human toxicity: non-carcinogenic,5.891359895926712e-06
+2020,ef,Cu market cathode (baseline),"copper, cathode","human toxicity: non-carcinogenic, inorganics ",5.543243113387029e-06
+2020,ef,Cu market cathode (baseline),"copper, cathode","human toxicity: non-carcinogenic, organics ",3.481167825396849e-07
+2020,ef,Cu market cathode (baseline),"copper, cathode",ionising radiation: human health,0.6482079833578682
+2020,ef,Cu market cathode (baseline),"copper, cathode",land use,157.87870720464394
+2020,ef,Cu market cathode (baseline),"copper, cathode",material resources: metals/minerals,0.0012034755646302636
+2020,ef,Cu market cathode (baseline),"copper, cathode",ozone depletion,8.566870942052264e-08
+2020,ef,Cu market cathode (baseline),"copper, cathode",particulate matter formation,1.1003939304186963e-06
+2020,ef,Cu market cathode (baseline),"copper, cathode",photochemical oxidant formation: human health,0.10309239892295766
+2020,ef,Cu market cathode (baseline),"copper, cathode",water use,6.139916291477498
+2030,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",climate change,8.678267786001264
+2030,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",climate change w bio,8.681172091364
+2030,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",acidification: terrestrial,0.043365868531404714
+2030,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",ecotoxicity: freshwater,0.4817222015431581
+2030,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",ecotoxicity: marine,0.7371980729467938
+2030,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",ecotoxicity: terrestrial,56.14592719216835
+2030,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",energy resources depletion: non-renewable,1.926493202282424
+2030,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",eutrophication: freshwater,0.002966968078620062
+2030,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",eutrophication: marine,0.00032868752531409217
+2030,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",human toxicity: carcinogenic,10.340916635390418
+2030,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",human toxicity: non-carcinogenic,10.377867960237904
+2030,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",ionising radiation,1.0775014209083915
+2030,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",land use,0.07366113257888687
+2030,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",material resources: metals/minerals,0.27962657876969255
+2030,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",ozone depletion,1.9364970053516483e-06
+2030,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",particulate matter formation,0.014717783497199285
+2030,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",photochemical oxidant formation: human health,0.016030822103670125
+2030,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",photochemical oxidant formation: terrestrial ecosystems,0.016606410982625754
+2030,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",water use,0.23194545132728855
+2030,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",energy resources: non-renewable,109.62212887603685
+2030,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",energy resources: renewable,47.39617947651904
+2030,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",total,157.0183083525559
+2030,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",Human noise impacts,0.0
+2030,recipe,Al primary RoW,"aluminium, primary, ingot",climate change,10.73448800973892
+2030,recipe,Al primary RoW,"aluminium, primary, ingot",climate change w bio,10.739749223946129
+2030,recipe,Al primary RoW,"aluminium, primary, ingot",acidification: terrestrial,0.04574590943344676
+2030,recipe,Al primary RoW,"aluminium, primary, ingot",ecotoxicity: freshwater,0.6157461827111522
+2030,recipe,Al primary RoW,"aluminium, primary, ingot",ecotoxicity: marine,0.8579087834701583
+2030,recipe,Al primary RoW,"aluminium, primary, ingot",ecotoxicity: terrestrial,10.533425926426904
+2030,recipe,Al primary RoW,"aluminium, primary, ingot",energy resources depletion: non-renewable,2.2241154155455134
+2030,recipe,Al primary RoW,"aluminium, primary, ingot",eutrophication: freshwater,0.003144390654456158
+2030,recipe,Al primary RoW,"aluminium, primary, ingot",eutrophication: marine,0.00033726589525144476
+2030,recipe,Al primary RoW,"aluminium, primary, ingot",human toxicity: carcinogenic,11.879499455456697
+2030,recipe,Al primary RoW,"aluminium, primary, ingot",human toxicity: non-carcinogenic,14.966116399601638
+2030,recipe,Al primary RoW,"aluminium, primary, ingot",ionising radiation,0.5694746528537967
+2030,recipe,Al primary RoW,"aluminium, primary, ingot",land use,0.23172789298258412
+2030,recipe,Al primary RoW,"aluminium, primary, ingot",material resources: metals/minerals,0.2509603580139165
+2030,recipe,Al primary RoW,"aluminium, primary, ingot",ozone depletion,1.8507351279237792e-06
+2030,recipe,Al primary RoW,"aluminium, primary, ingot",particulate matter formation,0.016031290878507208
+2030,recipe,Al primary RoW,"aluminium, primary, ingot",photochemical oxidant formation: human health,0.017895059391823738
+2030,recipe,Al primary RoW,"aluminium, primary, ingot",photochemical oxidant formation: terrestrial ecosystems,0.018461199117366066
+2030,recipe,Al primary RoW,"aluminium, primary, ingot",water use,0.07251429819893787
+2030,recipe,Al primary RoW,"aluminium, primary, ingot",energy resources: non-renewable,112.90789897659025
+2030,recipe,Al primary RoW,"aluminium, primary, ingot",energy resources: renewable,50.804142434337976
+2030,recipe,Al primary RoW,"aluminium, primary, ingot",total,163.71204141092824
+2030,recipe,Al primary RoW,"aluminium, primary, ingot",Human noise impacts,0.0
+2030,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",climate change,0.46094599094099487
+2030,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",climate change w bio,0.47721499226834085
+2030,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",acidification: terrestrial,0.007437130503519132
+2030,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",ecotoxicity: freshwater,12.410506519863171
+2030,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",ecotoxicity: marine,14.829499346115385
+2030,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",ecotoxicity: terrestrial,15.890132204124708
+2030,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",energy resources depletion: non-renewable,0.08038465720501739
+2030,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",eutrophication: freshwater,0.0006537897558516183
+2030,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",eutrophication: marine,2.4514853138090293e-05
+2030,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",human toxicity: carcinogenic,0.12268336547934511
+2030,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",human toxicity: non-carcinogenic,10.590172474958871
+2030,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",ionising radiation,0.041896463638959804
+2030,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",land use,0.04580136612414404
+2030,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",material resources: metals/minerals,0.027097902871735177
+2030,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",ozone depletion,2.8789738054892124e-07
+2030,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",particulate matter formation,0.0023837350262498557
+2030,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",photochemical oxidant formation: human health,0.0016581216511523272
+2030,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",photochemical oxidant formation: terrestrial ecosystems,0.0017021005892741993
+2030,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",water use,0.003838944452377163
+2030,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",energy resources: non-renewable,4.4967633509070675
+2030,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",energy resources: renewable,9.728219038274139
+2030,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",total,14.224982389181207
+2030,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",Human noise impacts,0.0
+2030,recipe,Al secondary cast (refiner),"aluminium, cast alloy",climate change,0.5969866236176935
+2030,recipe,Al secondary cast (refiner),"aluminium, cast alloy",climate change w bio,0.6135102433024068
+2030,recipe,Al secondary cast (refiner),"aluminium, cast alloy",acidification: terrestrial,0.002532897199934628
+2030,recipe,Al secondary cast (refiner),"aluminium, cast alloy",ecotoxicity: freshwater,12.371083488113996
+2030,recipe,Al secondary cast (refiner),"aluminium, cast alloy",ecotoxicity: marine,14.783966675923413
+2030,recipe,Al secondary cast (refiner),"aluminium, cast alloy",ecotoxicity: terrestrial,9.602303738184077
+2030,recipe,Al secondary cast (refiner),"aluminium, cast alloy",energy resources depletion: non-renewable,0.09662427673052124
+2030,recipe,Al secondary cast (refiner),"aluminium, cast alloy",eutrophication: freshwater,0.00028052943069676694
+2030,recipe,Al secondary cast (refiner),"aluminium, cast alloy",eutrophication: marine,2.7976164822984662e-05
+2030,recipe,Al secondary cast (refiner),"aluminium, cast alloy",human toxicity: carcinogenic,0.14980450427636688
+2030,recipe,Al secondary cast (refiner),"aluminium, cast alloy",human toxicity: non-carcinogenic,9.56697783798044
+2030,recipe,Al secondary cast (refiner),"aluminium, cast alloy",ionising radiation,0.04064977192087072
+2030,recipe,Al secondary cast (refiner),"aluminium, cast alloy",land use,0.04003578477888986
+2030,recipe,Al secondary cast (refiner),"aluminium, cast alloy",material resources: metals/minerals,0.02681393132399329
+2030,recipe,Al secondary cast (refiner),"aluminium, cast alloy",ozone depletion,5.777870021732889e-07
+2030,recipe,Al secondary cast (refiner),"aluminium, cast alloy",particulate matter formation,0.0009354594747357614
+2030,recipe,Al secondary cast (refiner),"aluminium, cast alloy",photochemical oxidant formation: human health,0.0017881038104079442
+2030,recipe,Al secondary cast (refiner),"aluminium, cast alloy",photochemical oxidant formation: terrestrial ecosystems,0.0018297748740825279
+2030,recipe,Al secondary cast (refiner),"aluminium, cast alloy",water use,0.006381020292755477
+2030,recipe,Al secondary cast (refiner),"aluminium, cast alloy",energy resources: non-renewable,5.232423777850322
+2030,recipe,Al secondary cast (refiner),"aluminium, cast alloy",energy resources: renewable,10.691313470252588
+2030,recipe,Al secondary cast (refiner),"aluminium, cast alloy",total,15.923737248102912
+2030,recipe,Al secondary cast (refiner),"aluminium, cast alloy",Human noise impacts,0.0
+2030,recipe,Al market wrought (baseline),"aluminium, wrought alloy",climate change,7.54390124556891
+2030,recipe,Al market wrought (baseline),"aluminium, wrought alloy",climate change w bio,7.552788682469245
+2030,recipe,Al market wrought (baseline),"aluminium, wrought alloy",acidification: terrestrial,0.03427772038984752
+2030,recipe,Al market wrought (baseline),"aluminium, wrought alloy",ecotoxicity: freshwater,1.2559762603399856
+2030,recipe,Al market wrought (baseline),"aluminium, wrought alloy",ecotoxicity: marine,1.5933917671302658
+2030,recipe,Al market wrought (baseline),"aluminium, wrought alloy",ecotoxicity: terrestrial,11.953845577499873
+2030,recipe,Al market wrought (baseline),"aluminium, wrought alloy",energy resources depletion: non-renewable,1.5453518008649954
+2030,recipe,Al market wrought (baseline),"aluminium, wrought alloy",eutrophication: freshwater,0.0023435032337659318
+2030,recipe,Al market wrought (baseline),"aluminium, wrought alloy",eutrophication: marine,0.00023535123927634339
+2030,recipe,Al market wrought (baseline),"aluminium, wrought alloy",human toxicity: carcinogenic,8.302892954154744
+2030,recipe,Al market wrought (baseline),"aluminium, wrought alloy",human toxicity: non-carcinogenic,13.023673917232008
+2030,recipe,Al market wrought (baseline),"aluminium, wrought alloy",ionising radiation,0.40359050649401107
+2030,recipe,Al market wrought (baseline),"aluminium, wrought alloy",land use,0.17282962159241277
+2030,recipe,Al market wrought (baseline),"aluminium, wrought alloy",material resources: metals/minerals,0.18222275008377553
+2030,recipe,Al market wrought (baseline),"aluminium, wrought alloy",ozone depletion,1.5316691558452814e-06
+2030,recipe,Al market wrought (baseline),"aluminium, wrought alloy",particulate matter formation,0.012023261600582976
+2030,recipe,Al market wrought (baseline),"aluminium, wrought alloy",photochemical oxidant formation: human health,0.012937409445736039
+2030,recipe,Al market wrought (baseline),"aluminium, wrought alloy",photochemical oxidant formation: terrestrial ecosystems,0.013338001098957941
+2030,recipe,Al market wrought (baseline),"aluminium, wrought alloy",water use,0.05318424471745223
+2030,recipe,Al market wrought (baseline),"aluminium, wrought alloy",energy resources: non-renewable,78.54332054082937
+2030,recipe,Al market wrought (baseline),"aluminium, wrought alloy",energy resources: renewable,37.32087366106322
+2030,recipe,Al market wrought (baseline),"aluminium, wrought alloy",total,115.86419420189259
+2030,recipe,Al market wrought (baseline),"aluminium, wrought alloy",Human noise impacts,0.0
+2030,recipe,Al market cast (baseline),"aluminium, cast alloy",climate change,3.7050636979296776
+2030,recipe,Al market cast (baseline),"aluminium, cast alloy",climate change w bio,3.719637890078518
+2030,recipe,Al market cast (baseline),"aluminium, cast alloy",acidification: terrestrial,0.016046117532218775
+2030,recipe,Al market cast (baseline),"aluminium, cast alloy",ecotoxicity: freshwater,1.55828311113046
+2030,recipe,Al market cast (baseline),"aluminium, cast alloy",ecotoxicity: marine,1.9196200726223849
+2030,recipe,Al market cast (baseline),"aluminium, cast alloy",ecotoxicity: terrestrial,9.452078511214049
+2030,recipe,Al market cast (baseline),"aluminium, cast alloy",energy resources depletion: non-renewable,0.762616842697134
+2030,recipe,Al market cast (baseline),"aluminium, cast alloy",eutrophication: freshwater,0.0011465486733601732
+2030,recipe,Al market cast (baseline),"aluminium, cast alloy",eutrophication: marine,0.00012165165179663669
+2030,recipe,Al market cast (baseline),"aluminium, cast alloy",human toxicity: carcinogenic,3.803645293805462
+2030,recipe,Al market cast (baseline),"aluminium, cast alloy",human toxicity: non-carcinogenic,9.813427552387774
+2030,recipe,Al market cast (baseline),"aluminium, cast alloy",ionising radiation,0.19723815529214422
+2030,recipe,Al market cast (baseline),"aluminium, cast alloy",land use,0.09593804156760831
+2030,recipe,Al market cast (baseline),"aluminium, cast alloy",material resources: metals/minerals,0.0954380957535532
+2030,recipe,Al market cast (baseline),"aluminium, cast alloy",ozone depletion,1.0775201859640996e-06
+2030,recipe,Al market cast (baseline),"aluminium, cast alloy",particulate matter formation,0.005677571377222167
+2030,recipe,Al market cast (baseline),"aluminium, cast alloy",photochemical oxidant formation: human health,0.006895666554719815
+2030,recipe,Al market cast (baseline),"aluminium, cast alloy",photochemical oxidant formation: terrestrial ecosystems,0.007103745799094921
+2030,recipe,Al market cast (baseline),"aluminium, cast alloy",water use,0.027518780603577136
+2030,recipe,Al market cast (baseline),"aluminium, cast alloy",energy resources: non-renewable,38.75444196422101
+2030,recipe,Al market cast (baseline),"aluminium, cast alloy",energy resources: renewable,19.728356330323308
+2030,recipe,Al market cast (baseline),"aluminium, cast alloy",total,58.482798294544324
+2030,recipe,Al market cast (baseline),"aluminium, cast alloy",Human noise impacts,0.0
+2030,recipe,Cu market cathode (baseline),"copper, cathode",climate change,4.463037369073348
+2030,recipe,Cu market cathode (baseline),"copper, cathode",climate change w bio,4.460874025924126
+2030,recipe,Cu market cathode (baseline),"copper, cathode",acidification: terrestrial,0.408275565091151
+2030,recipe,Cu market cathode (baseline),"copper, cathode",ecotoxicity: freshwater,34.602387943051106
+2030,recipe,Cu market cathode (baseline),"copper, cathode",ecotoxicity: marine,43.374653390529815
+2030,recipe,Cu market cathode (baseline),"copper, cathode",ecotoxicity: terrestrial,951.9834020878191
+2030,recipe,Cu market cathode (baseline),"copper, cathode",energy resources depletion: non-renewable,1.0746628606881226
+2030,recipe,Cu market cathode (baseline),"copper, cathode",eutrophication: freshwater,0.04036421378135521
+2030,recipe,Cu market cathode (baseline),"copper, cathode",eutrophication: marine,0.0007908111846534338
+2030,recipe,Cu market cathode (baseline),"copper, cathode",human toxicity: carcinogenic,5.633304260188562
+2030,recipe,Cu market cathode (baseline),"copper, cathode",human toxicity: non-carcinogenic,546.9968185007758
+2030,recipe,Cu market cathode (baseline),"copper, cathode",ionising radiation,0.4119425463220453
+2030,recipe,Cu market cathode (baseline),"copper, cathode",land use,0.9894814065182306
+2030,recipe,Cu market cathode (baseline),"copper, cathode",material resources: metals/minerals,1.1729923401737037
+2030,recipe,Cu market cathode (baseline),"copper, cathode",ozone depletion,7.197297517977251e-06
+2030,recipe,Cu market cathode (baseline),"copper, cathode",particulate matter formation,0.12406193552880046
+2030,recipe,Cu market cathode (baseline),"copper, cathode",photochemical oxidant formation: human health,0.05740093941505685
+2030,recipe,Cu market cathode (baseline),"copper, cathode",photochemical oxidant formation: terrestrial ecosystems,0.05869374853890651
+2030,recipe,Cu market cathode (baseline),"copper, cathode",water use,0.13663319644322403
+2030,recipe,Cu market cathode (baseline),"copper, cathode",energy resources: non-renewable,57.412975918645046
+2030,recipe,Cu market cathode (baseline),"copper, cathode",energy resources: renewable,38.69152798978731
+2030,recipe,Cu market cathode (baseline),"copper, cathode",total,96.10450390843235
+2030,recipe,Cu market cathode (baseline),"copper, cathode",Human noise impacts,0.0
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",acidification,0.060956020734716586
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",climate change,8.284150288713402
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",climate change: biogenic,0.026613523171409834
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",climate change: fossil,8.11109686405408
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",climate change: land use and land use change,0.14643990148791328
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",ecotoxicity: freshwater,25.83988363309921
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot","ecotoxicity: freshwater, inorganics ",13.78637481046237
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot","ecotoxicity: freshwater, organics ",12.05350882263684
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",energy resources: non-renewable,103.06503426542145
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",eutrophication: freshwater,0.002966795574014175
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",eutrophication: marine,0.006849434849974445
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",eutrophication: terrestrial,0.06717063223554218
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",human toxicity: carcinogenic,4.338647075133695e-08
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot","human toxicity: carcinogenic, inorganics ",1.5046518175890167e-09
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot","human toxicity: carcinogenic, organics ",4.188181893374794e-08
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",human toxicity: non-carcinogenic,8.529136502302333e-08
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot","human toxicity: non-carcinogenic, inorganics ",8.35806464191162e-08
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot","human toxicity: non-carcinogenic, organics ",1.7107186039071132e-09
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",ionising radiation: human health,1.2002203366871265
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",land use,11.388171686927333
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",material resources: metals/minerals,1.5791638677982935e-05
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",ozone depletion,1.5883565325026363e-07
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",particulate matter formation,7.05333454105991e-07
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",photochemical oxidant formation: human health,0.02799096805768199
+2030,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",water use,9.962057311467385
+2030,ef,Al primary RoW,"aluminium, primary, ingot",acidification,0.06460508127467261
+2030,ef,Al primary RoW,"aluminium, primary, ingot",climate change,10.73448800973892
+2030,ef,Al primary RoW,"aluminium, primary, ingot",climate change: biogenic,0.013097643647022063
+2030,ef,Al primary RoW,"aluminium, primary, ingot",climate change: fossil,10.699299797580506
+2030,ef,Al primary RoW,"aluminium, primary, ingot",climate change: land use and land use change,0.022090568511391396
+2030,ef,Al primary RoW,"aluminium, primary, ingot",ecotoxicity: freshwater,27.475237639303888
+2030,ef,Al primary RoW,"aluminium, primary, ingot","ecotoxicity: freshwater, inorganics ",25.073627464241145
+2030,ef,Al primary RoW,"aluminium, primary, ingot","ecotoxicity: freshwater, organics ",2.401610175062747
+2030,ef,Al primary RoW,"aluminium, primary, ingot",energy resources: non-renewable,106.31738098633315
+2030,ef,Al primary RoW,"aluminium, primary, ingot",eutrophication: freshwater,0.003143948431120782
+2030,ef,Al primary RoW,"aluminium, primary, ingot",eutrophication: marine,0.007613000281846408
+2030,ef,Al primary RoW,"aluminium, primary, ingot",eutrophication: terrestrial,0.07597259240265454
+2030,ef,Al primary RoW,"aluminium, primary, ingot",human toxicity: carcinogenic,1.3858216343387273e-08
+2030,ef,Al primary RoW,"aluminium, primary, ingot","human toxicity: carcinogenic, inorganics ",1.563670019306203e-09
+2030,ef,Al primary RoW,"aluminium, primary, ingot","human toxicity: carcinogenic, organics ",1.229454632408107e-08
+2030,ef,Al primary RoW,"aluminium, primary, ingot",human toxicity: non-carcinogenic,8.775770420868181e-08
+2030,ef,Al primary RoW,"aluminium, primary, ingot","human toxicity: non-carcinogenic, inorganics ",8.572735501740776e-08
+2030,ef,Al primary RoW,"aluminium, primary, ingot","human toxicity: non-carcinogenic, organics ",2.030349191274046e-09
+2030,ef,Al primary RoW,"aluminium, primary, ingot",ionising radiation: human health,0.6403834658356355
+2030,ef,Al primary RoW,"aluminium, primary, ingot",land use,31.75505096379021
+2030,ef,Al primary RoW,"aluminium, primary, ingot",material resources: metals/minerals,2.0479367316088148e-05
+2030,ef,Al primary RoW,"aluminium, primary, ingot",ozone depletion,8.913162721983224e-08
+2030,ef,Al primary RoW,"aluminium, primary, ingot",particulate matter formation,8.675216659785939e-07
+2030,ef,Al primary RoW,"aluminium, primary, ingot",photochemical oxidant formation: human health,0.02584654378206693
+2030,ef,Al primary RoW,"aluminium, primary, ingot",water use,3.1144891629684
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",acidification,0.010227660968578724
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",climate change,0.46094599094099487
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",climate change: biogenic,0.005751226630113074
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",climate change: fossil,0.45443732640121665
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",climate change: land use and land use change,0.0007574379096651774
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",ecotoxicity: freshwater,11.381618019366034
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy","ecotoxicity: freshwater, inorganics ",11.302955263646703
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy","ecotoxicity: freshwater, organics ",0.0786627557193317
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",energy resources: non-renewable,4.244460906535125
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",eutrophication: freshwater,0.0006536204891255665
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",eutrophication: marine,0.0006839906640918237
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",eutrophication: terrestrial,0.008526738438976795
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",human toxicity: carcinogenic,1.0710521889320128e-09
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy","human toxicity: carcinogenic, inorganics ",9.291697382627026e-10
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy","human toxicity: carcinogenic, organics ",1.4188245066931002e-10
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",human toxicity: non-carcinogenic,9.656636690556988e-08
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy","human toxicity: non-carcinogenic, inorganics ",9.089356983635044e-08
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy","human toxicity: non-carcinogenic, organics ",5.672797069219444e-09
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",ionising radiation: human health,0.04711236517383831
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",land use,7.911610084414085
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",material resources: metals/minerals,1.8249118178895273e-05
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",ozone depletion,6.257039280969175e-09
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",particulate matter formation,5.0800697822800875e-08
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",photochemical oxidant formation: human health,0.0025565009108845706
+2030,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",water use,0.16488266715848138
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy",acidification,0.003814535552136767
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy",climate change,0.5969866236176935
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy",climate change: biogenic,0.005721961956875924
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy",climate change: fossil,0.5902658304154559
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy",climate change: land use and land use change,0.000998831245361689
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy",ecotoxicity: freshwater,26.568736231452345
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy","ecotoxicity: freshwater, inorganics ",26.46596547504812
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy","ecotoxicity: freshwater, organics ",0.10277075640422507
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy",energy resources: non-renewable,4.918474349469868
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy",eutrophication: freshwater,0.00028034040239646106
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy",eutrophication: marine,0.0007457095420392072
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy",eutrophication: terrestrial,0.008404647731851402
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy",human toxicity: carcinogenic,1.107154557284906e-09
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy","human toxicity: carcinogenic, inorganics ",9.489710780203386e-10
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy","human toxicity: carcinogenic, organics ",1.581834792645673e-10
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy",human toxicity: non-carcinogenic,6.781686624897597e-08
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy","human toxicity: non-carcinogenic, inorganics ",6.698958234584767e-08
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy","human toxicity: non-carcinogenic, organics ",8.272839031283399e-10
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy",ionising radiation: human health,0.045785672788086915
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy",land use,6.9884048921879725
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy",material resources: metals/minerals,3.3369477822140434e-05
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy",ozone depletion,7.576396476670011e-09
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy",particulate matter formation,4.490919567262512e-08
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy",photochemical oxidant formation: human health,0.0022722875638901937
+2030,ef,Al secondary cast (refiner),"aluminium, cast alloy",water use,0.2740648264421799
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy",acidification,0.048303021402446335
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy",climate change,7.54390124556891
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy",climate change: biogenic,0.010590548090381914
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy",climate change: fossil,7.514539367425851
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy",climate change: land use and land use change,0.018771330052677684
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy",ecotoxicity: freshwater,22.426597454606583
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy","ecotoxicity: freshwater, inorganics ",20.697535246874146
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy","ecotoxicity: freshwater, organics ",1.7290622077324311
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy",energy resources: non-renewable,74.02581026008576
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy",eutrophication: freshwater,0.0023431878716918416
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy",eutrophication: marine,0.005485743557547448
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy",eutrophication: terrestrial,0.055385816793746476
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy",human toxicity: carcinogenic,8.644114518304795e-09
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy","human toxicity: carcinogenic, inorganics ",1.355122590639782e-09
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy","human toxicity: carcinogenic, organics ",7.288991927665015e-09
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy",human toxicity: non-carcinogenic,8.902701923392166e-08
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy","human toxicity: non-carcinogenic, inorganics ",8.594152986136271e-08
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy","human toxicity: non-carcinogenic, organics ",3.085489372558959e-09
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy",ionising radiation: human health,0.4539383375445138
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy",land use,23.899302907785497
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy",material resources: metals/minerals,1.9485640457977214e-05
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy",ozone depletion,6.077353586774145e-08
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy",particulate matter formation,6.458455672331279e-07
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy",photochemical oxidant formation: human health,0.018705938127030777
+2030,ef,Al market wrought (baseline),"aluminium, wrought alloy",water use,2.284263351190932
+2030,ef,Al market cast (baseline),"aluminium, cast alloy",acidification,0.02284073545101422
+2030,ef,Al market cast (baseline),"aluminium, cast alloy",climate change,3.7050636979296776
+2030,ef,Al market cast (baseline),"aluminium, cast alloy",climate change: biogenic,0.006812464541355493
+2030,ef,Al market cast (baseline),"aluminium, cast alloy",climate change: fossil,3.689229080973142
+2030,ef,Al market cast (baseline),"aluminium, cast alloy",climate change: land use and land use change,0.009022152415179847
+2030,ef,Al market cast (baseline),"aluminium, cast alloy",ecotoxicity: freshwater,26.545237522557034
+2030,ef,Al market cast (baseline),"aluminium, cast alloy","ecotoxicity: freshwater, inorganics ",25.69115293586735
+2030,ef,Al market cast (baseline),"aluminium, cast alloy","ecotoxicity: freshwater, organics ",0.8540845866896933
+2030,ef,Al market cast (baseline),"aluminium, cast alloy",energy resources: non-renewable,36.4935651364423
+2030,ef,Al market cast (baseline),"aluminium, cast alloy",eutrophication: freshwater,0.0011463522017099083
+2030,ef,Al market cast (baseline),"aluminium, cast alloy",eutrophication: marine,0.0029136169668463876
+2030,ef,Al market cast (baseline),"aluminium, cast alloy",eutrophication: terrestrial,0.029767718919415237
+2030,ef,Al market cast (baseline),"aluminium, cast alloy",human toxicity: carcinogenic,4.451004720559058e-09
+2030,ef,Al market cast (baseline),"aluminium, cast alloy","human toxicity: carcinogenic, inorganics ",1.110471280124376e-09
+2030,ef,Al market cast (baseline),"aluminium, cast alloy","human toxicity: carcinogenic, organics ",3.3405334404346824e-09
+2030,ef,Al market cast (baseline),"aluminium, cast alloy",human toxicity: non-carcinogenic,7.100211893422454e-08
+2030,ef,Al market cast (baseline),"aluminium, cast alloy","human toxicity: non-carcinogenic, inorganics ",6.995634593058552e-08
+2030,ef,Al market cast (baseline),"aluminium, cast alloy","human toxicity: non-carcinogenic, organics ",1.0457730036390212e-09
+2030,ef,Al market cast (baseline),"aluminium, cast alloy",ionising radiation: human health,0.22212099429946708
+2030,ef,Al market cast (baseline),"aluminium, cast alloy",land use,13.965177623885044
+2030,ef,Al market cast (baseline),"aluminium, cast alloy",material resources: metals/minerals,2.904869172935411e-05
+2030,ef,Al market cast (baseline),"aluminium, cast alloy",ozone depletion,3.133513180041718e-08
+2030,ef,Al market cast (baseline),"aluminium, cast alloy",particulate matter formation,3.0670064976449783e-07
+2030,ef,Al market cast (baseline),"aluminium, cast alloy",photochemical oxidant formation: human health,0.009731807647067468
+2030,ef,Al market cast (baseline),"aluminium, cast alloy",water use,1.1819316479188016
+2030,ef,Cu market cathode (baseline),"copper, cathode",acidification,0.5533385222483785
+2030,ef,Cu market cathode (baseline),"copper, cathode",climate change,4.463037369073348
+2030,ef,Cu market cathode (baseline),"copper, cathode",climate change: biogenic,0.028965380890498268
+2030,ef,Cu market cathode (baseline),"copper, cathode",climate change: fossil,4.411494146419317
+2030,ef,Cu market cathode (baseline),"copper, cathode",climate change: land use and land use change,0.022577841763532818
+2030,ef,Cu market cathode (baseline),"copper, cathode",ecotoxicity: freshwater,692.1798544085278
+2030,ef,Cu market cathode (baseline),"copper, cathode","ecotoxicity: freshwater, inorganics ",690.5151029195279
+2030,ef,Cu market cathode (baseline),"copper, cathode","ecotoxicity: freshwater, organics ",1.6647514889999089
+2030,ef,Cu market cathode (baseline),"copper, cathode",energy resources: non-renewable,53.745147608323144
+2030,ef,Cu market cathode (baseline),"copper, cathode",eutrophication: freshwater,0.04036382617077032
+2030,ef,Cu market cathode (baseline),"copper, cathode",eutrophication: marine,0.02389463106178324
+2030,ef,Cu market cathode (baseline),"copper, cathode",eutrophication: terrestrial,0.34450767614987043
+2030,ef,Cu market cathode (baseline),"copper, cathode",human toxicity: carcinogenic,5.7793551530644145e-08
+2030,ef,Cu market cathode (baseline),"copper, cathode","human toxicity: carcinogenic, inorganics ",5.6495884351296626e-08
+2030,ef,Cu market cathode (baseline),"copper, cathode","human toxicity: carcinogenic, organics ",1.2976671793475112e-09
+2030,ef,Cu market cathode (baseline),"copper, cathode",human toxicity: non-carcinogenic,5.885669385392035e-06
+2030,ef,Cu market cathode (baseline),"copper, cathode","human toxicity: non-carcinogenic, inorganics ",5.537628958851467e-06
+2030,ef,Cu market cathode (baseline),"copper, cathode","human toxicity: non-carcinogenic, organics ",3.480404265405689e-07
+2030,ef,Cu market cathode (baseline),"copper, cathode",ionising radiation: human health,0.5216465892402798
+2030,ef,Cu market cathode (baseline),"copper, cathode",land use,160.26585602798548
+2030,ef,Cu market cathode (baseline),"copper, cathode",material resources: metals/minerals,0.0012095858443149049
+2030,ef,Cu market cathode (baseline),"copper, cathode",ozone depletion,8.228478367354179e-08
+2030,ef,Cu market cathode (baseline),"copper, cathode",particulate matter formation,1.038864788904771e-06
+2030,ef,Cu market cathode (baseline),"copper, cathode",photochemical oxidant formation: human health,0.09809062036741242
+2030,ef,Cu market cathode (baseline),"copper, cathode",water use,5.868395891479327
+2040,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",climate change,7.962246659422275
+2040,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",climate change w bio,7.962301203989945
+2040,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",acidification: terrestrial,0.040914361864578544
+2040,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",ecotoxicity: freshwater,0.48088322040842496
+2040,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",ecotoxicity: marine,0.7357441250421142
+2040,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",ecotoxicity: terrestrial,56.28608020410404
+2040,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",energy resources depletion: non-renewable,1.726993560824414
+2040,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",eutrophication: freshwater,0.0026721019708522325
+2040,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",eutrophication: marine,0.00030782521393644095
+2040,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",human toxicity: carcinogenic,10.323870194691455
+2040,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",human toxicity: non-carcinogenic,9.910633235611398
+2040,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",ionising radiation,1.0412277372137138
+2040,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",land use,0.0856189333028168
+2040,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",material resources: metals/minerals,0.2794551686183992
+2040,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",ozone depletion,1.813713726357943e-06
+2040,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",particulate matter formation,0.013931203986853762
+2040,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",photochemical oxidant formation: human health,0.015131115786010615
+2040,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",photochemical oxidant formation: terrestrial ecosystems,0.015665642192587977
+2040,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",water use,0.22500264940014145
+2040,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",energy resources: non-renewable,99.66868946275854
+2040,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",energy resources: renewable,51.22053648803955
+2040,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",total,150.88922595079808
+2040,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",Human noise impacts,0.0
+2040,recipe,Al primary RoW,"aluminium, primary, ingot",climate change,7.778214343412463
+2040,recipe,Al primary RoW,"aluminium, primary, ingot",climate change w bio,7.814407870927182
+2040,recipe,Al primary RoW,"aluminium, primary, ingot",acidification: terrestrial,0.04000325648200688
+2040,recipe,Al primary RoW,"aluminium, primary, ingot",ecotoxicity: freshwater,0.5839378827429451
+2040,recipe,Al primary RoW,"aluminium, primary, ingot",ecotoxicity: marine,0.8099474183391943
+2040,recipe,Al primary RoW,"aluminium, primary, ingot",ecotoxicity: terrestrial,10.016394316968867
+2040,recipe,Al primary RoW,"aluminium, primary, ingot",energy resources depletion: non-renewable,1.5202970823696254
+2040,recipe,Al primary RoW,"aluminium, primary, ingot",eutrophication: freshwater,0.0020286630322829693
+2040,recipe,Al primary RoW,"aluminium, primary, ingot",eutrophication: marine,0.00026807777807945235
+2040,recipe,Al primary RoW,"aluminium, primary, ingot",human toxicity: carcinogenic,11.545714548621905
+2040,recipe,Al primary RoW,"aluminium, primary, ingot",human toxicity: non-carcinogenic,12.099887055442414
+2040,recipe,Al primary RoW,"aluminium, primary, ingot",ionising radiation,0.5059982160713714
+2040,recipe,Al primary RoW,"aluminium, primary, ingot",land use,0.22968658631485608
+2040,recipe,Al primary RoW,"aluminium, primary, ingot",material resources: metals/minerals,0.25291709259537043
+2040,recipe,Al primary RoW,"aluminium, primary, ingot",ozone depletion,1.3344091827116165e-06
+2040,recipe,Al primary RoW,"aluminium, primary, ingot",particulate matter formation,0.013760561560239845
+2040,recipe,Al primary RoW,"aluminium, primary, ingot",photochemical oxidant formation: human health,0.014362007921300187
+2040,recipe,Al primary RoW,"aluminium, primary, ingot",photochemical oxidant formation: terrestrial ecosystems,0.014882304277909021
+2040,recipe,Al primary RoW,"aluminium, primary, ingot",water use,0.06287784820961564
+2040,recipe,Al primary RoW,"aluminium, primary, ingot",energy resources: non-renewable,79.5615100270404
+2040,recipe,Al primary RoW,"aluminium, primary, ingot",energy resources: renewable,57.78124649758557
+2040,recipe,Al primary RoW,"aluminium, primary, ingot",total,137.34275652462597
+2040,recipe,Al primary RoW,"aluminium, primary, ingot",Human noise impacts,0.0
+2040,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",climate change,0.3834209817907714
+2040,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",climate change w bio,0.4014807713323117
+2040,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",acidification: terrestrial,0.0072172323258614625
+2040,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",ecotoxicity: freshwater,12.405119817995296
+2040,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",ecotoxicity: marine,14.822559991397213
+2040,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",ecotoxicity: terrestrial,15.850602602433165
+2040,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",energy resources depletion: non-renewable,0.06186894325707494
+2040,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",eutrophication: freshwater,0.0006182166676391811
+2040,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",eutrophication: marine,2.23836398466232e-05
+2040,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",human toxicity: carcinogenic,0.11534551374822627
+2040,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",human toxicity: non-carcinogenic,10.452894923018762
+2040,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",ionising radiation,0.02552058833575787
+2040,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",land use,0.042298391781968106
+2040,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",material resources: metals/minerals,0.027375277729105946
+2040,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",ozone depletion,2.465072203958633e-07
+2040,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",particulate matter formation,0.002287021917637583
+2040,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",photochemical oxidant formation: human health,0.0014357813911577
+2040,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",photochemical oxidant formation: terrestrial ecosystems,0.001477385587602758
+2040,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",water use,0.0034416358267898425
+2040,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",energy resources: non-renewable,3.3420687337830337
+2040,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",energy resources: renewable,12.763656824641107
+2040,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",total,16.10572555842414
+2040,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",Human noise impacts,0.0
+2040,recipe,Al secondary cast (refiner),"aluminium, cast alloy",climate change,0.5041412904682507
+2040,recipe,Al secondary cast (refiner),"aluminium, cast alloy",climate change w bio,0.5224632231680549
+2040,recipe,Al secondary cast (refiner),"aluminium, cast alloy",acidification: terrestrial,0.0022728613607924664
+2040,recipe,Al secondary cast (refiner),"aluminium, cast alloy",ecotoxicity: freshwater,12.367116162191353
+2040,recipe,Al secondary cast (refiner),"aluminium, cast alloy",ecotoxicity: marine,14.77848400121129
+2040,recipe,Al secondary cast (refiner),"aluminium, cast alloy",ecotoxicity: terrestrial,9.55705570255438
+2040,recipe,Al secondary cast (refiner),"aluminium, cast alloy",energy resources depletion: non-renewable,0.07427875978802878
+2040,recipe,Al secondary cast (refiner),"aluminium, cast alloy",eutrophication: freshwater,0.0002361926417601286
+2040,recipe,Al secondary cast (refiner),"aluminium, cast alloy",eutrophication: marine,2.5136030799163138e-05
+2040,recipe,Al secondary cast (refiner),"aluminium, cast alloy",human toxicity: carcinogenic,0.14131255587350572
+2040,recipe,Al secondary cast (refiner),"aluminium, cast alloy",human toxicity: non-carcinogenic,9.37814361297108
+2040,recipe,Al secondary cast (refiner),"aluminium, cast alloy",ionising radiation,0.025105753546904357
+2040,recipe,Al secondary cast (refiner),"aluminium, cast alloy",land use,0.03616499042091128
+2040,recipe,Al secondary cast (refiner),"aluminium, cast alloy",material resources: metals/minerals,0.027112091969355545
+2040,recipe,Al secondary cast (refiner),"aluminium, cast alloy",ozone depletion,5.305517868323507e-07
+2040,recipe,Al secondary cast (refiner),"aluminium, cast alloy",particulate matter formation,0.0008226640526113532
+2040,recipe,Al secondary cast (refiner),"aluminium, cast alloy",photochemical oxidant formation: human health,0.0015238429610766498
+2040,recipe,Al secondary cast (refiner),"aluminium, cast alloy",photochemical oxidant formation: terrestrial ecosystems,0.0015624132436048838
+2040,recipe,Al secondary cast (refiner),"aluminium, cast alloy",water use,0.005902135422772507
+2040,recipe,Al secondary cast (refiner),"aluminium, cast alloy",energy resources: non-renewable,3.9181692418503165
+2040,recipe,Al secondary cast (refiner),"aluminium, cast alloy",energy resources: renewable,14.190558733615134
+2040,recipe,Al secondary cast (refiner),"aluminium, cast alloy",total,18.10872797546545
+2040,recipe,Al secondary cast (refiner),"aluminium, cast alloy",Human noise impacts,0.0
+2040,recipe,Al market wrought (baseline),"aluminium, wrought alloy",climate change,5.49406554434954
+2040,recipe,Al market wrought (baseline),"aluminium, wrought alloy",climate change w bio,5.52557373429093
+2040,recipe,Al market wrought (baseline),"aluminium, wrought alloy",acidification: terrestrial,0.030247323787860946
+2040,recipe,Al market wrought (baseline),"aluminium, wrought alloy",ecotoxicity: freshwater,1.2324006168495931
+2040,recipe,Al market wrought (baseline),"aluminium, wrought alloy",ecotoxicity: marine,1.5582322794446966
+2040,recipe,Al market wrought (baseline),"aluminium, wrought alloy",ecotoxicity: terrestrial,11.591478685047008
+2040,recipe,Al market wrought (baseline),"aluminium, wrought alloy",energy resources depletion: non-renewable,1.0638485107126627
+2040,recipe,Al market wrought (baseline),"aluminium, wrought alloy",eutrophication: freshwater,0.0015835442923867581
+2040,recipe,Al market wrought (baseline),"aluminium, wrought alloy",eutrophication: marine,0.00018939843542057331
+2040,recipe,Al market wrought (baseline),"aluminium, wrought alloy",human toxicity: carcinogenic,8.066568362937721
+2040,recipe,Al market wrought (baseline),"aluminium, wrought alloy",human toxicity: non-carcinogenic,10.997881163799903
+2040,recipe,Al market wrought (baseline),"aluminium, wrought alloy",ionising radiation,0.3668768324268108
+2040,recipe,Al market wrought (baseline),"aluminium, wrought alloy",land use,0.17032494324124528
+2040,recipe,Al market wrought (baseline),"aluminium, wrought alloy",material resources: metals/minerals,0.183707508266963
+2040,recipe,Al market wrought (baseline),"aluminium, wrought alloy",ozone depletion,1.1689674497265367e-06
+2040,recipe,Al market wrought (baseline),"aluminium, wrought alloy",particulate matter formation,0.010420906245227717
+2040,recipe,Al market wrought (baseline),"aluminium, wrought alloy",photochemical oxidant formation: human health,0.010466627737841357
+2040,recipe,Al market wrought (baseline),"aluminium, wrought alloy",photochemical oxidant formation: terrestrial ecosystems,0.010838961475921536
+2040,recipe,Al market wrought (baseline),"aluminium, wrought alloy",water use,0.0465430057957987
+2040,recipe,Al market wrought (baseline),"aluminium, wrought alloy",energy resources: non-renewable,55.88357948990823
+2040,recipe,Al market wrought (baseline),"aluminium, wrought alloy",energy resources: renewable,42.00070033150185
+2040,recipe,Al market wrought (baseline),"aluminium, wrought alloy",total,97.88427982141008
+2040,recipe,Al market wrought (baseline),"aluminium, wrought alloy",Human noise impacts,0.0
+2040,recipe,Al market cast (baseline),"aluminium, cast alloy",climate change,2.7291217410230564
+2040,recipe,Al market cast (baseline),"aluminium, cast alloy",climate change w bio,2.7553714902164677
+2040,recipe,Al market cast (baseline),"aluminium, cast alloy",acidification: terrestrial,0.014065589829557737
+2040,recipe,Al market cast (baseline),"aluminium, cast alloy",ecotoxicity: freshwater,1.5459305289083713
+2040,recipe,Al market cast (baseline),"aluminium, cast alloy",ecotoxicity: marine,1.9013088027894824
+2040,recipe,Al market cast (baseline),"aluminium, cast alloy",ecotoxicity: terrestrial,9.287053381263753
+2040,recipe,Al market cast (baseline),"aluminium, cast alloy",energy resources depletion: non-renewable,0.5339190524238588
+2040,recipe,Al market cast (baseline),"aluminium, cast alloy",eutrophication: freshwater,0.0007802457607010961
+2040,recipe,Al market cast (baseline),"aluminium, cast alloy",eutrophication: marine,9.938102926713206e-05
+2040,recipe,Al market cast (baseline),"aluminium, cast alloy",human toxicity: carcinogenic,3.6922149805875986
+2040,recipe,Al market cast (baseline),"aluminium, cast alloy",human toxicity: non-carcinogenic,8.79956990948274
+2040,recipe,Al market cast (baseline),"aluminium, cast alloy",ionising radiation,0.175346534176398
+2040,recipe,Al market cast (baseline),"aluminium, cast alloy",land use,0.09365793810205189
+2040,recipe,Al market cast (baseline),"aluminium, cast alloy",material resources: metals/minerals,0.0963983854858907
+2040,recipe,Al market cast (baseline),"aluminium, cast alloy",ozone depletion,8.896350210057567e-07
+2040,recipe,Al market cast (baseline),"aluminium, cast alloy",particulate matter formation,0.004891843442793148
+2040,recipe,Al market cast (baseline),"aluminium, cast alloy",photochemical oxidant formation: human health,0.005649633649967152
+2040,recipe,Al market cast (baseline),"aluminium, cast alloy",photochemical oxidant formation: terrestrial ecosystems,0.005843437281267937
+2040,recipe,Al market cast (baseline),"aluminium, cast alloy",water use,0.024304622596827998
+2040,recipe,Al market cast (baseline),"aluminium, cast alloy",energy resources: non-renewable,27.910068674561295
+2040,recipe,Al market cast (baseline),"aluminium, cast alloy",energy resources: renewable,22.96291748876284
+2040,recipe,Al market cast (baseline),"aluminium, cast alloy",total,50.872986163324136
+2040,recipe,Al market cast (baseline),"aluminium, cast alloy",Human noise impacts,0.0
+2040,recipe,Cu market cathode (baseline),"copper, cathode",climate change,3.624693898752615
+2040,recipe,Cu market cathode (baseline),"copper, cathode",climate change w bio,3.6387979269543145
+2040,recipe,Cu market cathode (baseline),"copper, cathode",acidification: terrestrial,0.4055602718196032
+2040,recipe,Cu market cathode (baseline),"copper, cathode",ecotoxicity: freshwater,33.15731260814472
+2040,recipe,Cu market cathode (baseline),"copper, cathode",ecotoxicity: marine,41.58183775181627
+2040,recipe,Cu market cathode (baseline),"copper, cathode",ecotoxicity: terrestrial,951.9903926126065
+2040,recipe,Cu market cathode (baseline),"copper, cathode",energy resources depletion: non-renewable,0.8447478919634712
+2040,recipe,Cu market cathode (baseline),"copper, cathode",eutrophication: freshwater,0.038226417850305484
+2040,recipe,Cu market cathode (baseline),"copper, cathode",eutrophication: marine,0.0007564393557362816
+2040,recipe,Cu market cathode (baseline),"copper, cathode",human toxicity: carcinogenic,5.501391468901878
+2040,recipe,Cu market cathode (baseline),"copper, cathode",human toxicity: non-carcinogenic,532.1540285112287
+2040,recipe,Cu market cathode (baseline),"copper, cathode",ionising radiation,0.30138391047743146
+2040,recipe,Cu market cathode (baseline),"copper, cathode",land use,0.9805219943433191
+2040,recipe,Cu market cathode (baseline),"copper, cathode",material resources: metals/minerals,1.1758821182188242
+2040,recipe,Cu market cathode (baseline),"copper, cathode",ozone depletion,6.946472897210722e-06
+2040,recipe,Cu market cathode (baseline),"copper, cathode",particulate matter formation,0.12306788687700401
+2040,recipe,Cu market cathode (baseline),"copper, cathode",photochemical oxidant formation: human health,0.0558208347867394
+2040,recipe,Cu market cathode (baseline),"copper, cathode",photochemical oxidant formation: terrestrial ecosystems,0.05708877060826891
+2040,recipe,Cu market cathode (baseline),"copper, cathode",water use,0.1290430556551374
+2040,recipe,Cu market cathode (baseline),"copper, cathode",energy resources: non-renewable,44.84254941379748
+2040,recipe,Cu market cathode (baseline),"copper, cathode",energy resources: renewable,45.82150092834402
+2040,recipe,Cu market cathode (baseline),"copper, cathode",total,90.66405034214151
+2040,recipe,Cu market cathode (baseline),"copper, cathode",Human noise impacts,0.0
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",acidification,0.05751706169750258
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",climate change,7.56852202523474
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",climate change: biogenic,0.025167560870423152
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",climate change: fossil,7.403430834289781
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",climate change: land use and land use change,0.1399236300745353
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",ecotoxicity: freshwater,25.374691815870257
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot","ecotoxicity: freshwater, inorganics ",13.142360439153258
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot","ecotoxicity: freshwater, organics ",12.232331376716994
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",energy resources: non-renewable,93.83405239035505
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",eutrophication: freshwater,0.002671952556459953
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",eutrophication: marine,0.006463276322254672
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",eutrophication: terrestrial,0.06350427929766492
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",human toxicity: carcinogenic,4.4154152839277145e-08
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot","human toxicity: carcinogenic, inorganics ",1.472848643444203e-09
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot","human toxicity: carcinogenic, organics ",4.268130419583293e-08
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",human toxicity: non-carcinogenic,8.267589900929937e-08
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot","human toxicity: non-carcinogenic, inorganics ",8.100595044233094e-08
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot","human toxicity: non-carcinogenic, organics ",1.6699485669684377e-09
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",ionising radiation: human health,1.1586586337669407
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",land use,15.78791981748814
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",material resources: metals/minerals,1.714766604754908e-05
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",ozone depletion,1.5116982044061066e-07
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",particulate matter formation,6.928148852466123e-07
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",photochemical oxidant formation: human health,0.02658267071387691
+2040,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",water use,9.66386396339948
+2040,ef,Al primary RoW,"aluminium, primary, ingot",acidification,0.05613937759681806
+2040,ef,Al primary RoW,"aluminium, primary, ingot",climate change,7.778214343412463
+2040,ef,Al primary RoW,"aluminium, primary, ingot",climate change: biogenic,0.011666830894151471
+2040,ef,Al primary RoW,"aluminium, primary, ingot",climate change: fossil,7.746790837935749
+2040,ef,Al primary RoW,"aluminium, primary, ingot",climate change: land use and land use change,0.01975667458256266
+2040,ef,Al primary RoW,"aluminium, primary, ingot",ecotoxicity: freshwater,20.244218271322747
+2040,ef,Al primary RoW,"aluminium, primary, ingot","ecotoxicity: freshwater, inorganics ",17.94230700013712
+2040,ef,Al primary RoW,"aluminium, primary, ingot","ecotoxicity: freshwater, organics ",2.301911271185628
+2040,ef,Al primary RoW,"aluminium, primary, ingot",energy resources: non-renewable,74.99908482158234
+2040,ef,Al primary RoW,"aluminium, primary, ingot",eutrophication: freshwater,0.0020281761584812204
+2040,ef,Al primary RoW,"aluminium, primary, ingot",eutrophication: marine,0.006039202772170754
+2040,ef,Al primary RoW,"aluminium, primary, ingot",eutrophication: terrestrial,0.06080465512299701
+2040,ef,Al primary RoW,"aluminium, primary, ingot",human toxicity: carcinogenic,1.3707774440870357e-08
+2040,ef,Al primary RoW,"aluminium, primary, ingot","human toxicity: carcinogenic, inorganics ",1.4236312693926917e-09
+2040,ef,Al primary RoW,"aluminium, primary, ingot","human toxicity: carcinogenic, organics ",1.2284143171477665e-08
+2040,ef,Al primary RoW,"aluminium, primary, ingot",human toxicity: non-carcinogenic,7.661599302598114e-08
+2040,ef,Al primary RoW,"aluminium, primary, ingot","human toxicity: non-carcinogenic, inorganics ",7.476700316826852e-08
+2040,ef,Al primary RoW,"aluminium, primary, ingot","human toxicity: non-carcinogenic, organics ",1.8489898577126124e-09
+2040,ef,Al primary RoW,"aluminium, primary, ingot",ionising radiation: human health,0.5584874588397425
+2040,ef,Al primary RoW,"aluminium, primary, ingot",land use,37.79275293352125
+2040,ef,Al primary RoW,"aluminium, primary, ingot",material resources: metals/minerals,2.7372821748675313e-05
+2040,ef,Al primary RoW,"aluminium, primary, ingot",ozone depletion,9.225550021160416e-08
+2040,ef,Al primary RoW,"aluminium, primary, ingot",particulate matter formation,7.499968526439764e-07
+2040,ef,Al primary RoW,"aluminium, primary, ingot",photochemical oxidant formation: human health,0.02148107659110658
+2040,ef,Al primary RoW,"aluminium, primary, ingot",water use,2.7006036285749833
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",acidification,0.009879643761946433
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",climate change,0.3834209817907714
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",climate change: biogenic,0.005646745670887503
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",climate change: fossil,0.3771338289690158
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",climate change: land use and land use change,0.0006404071508680591
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",ecotoxicity: freshwater,11.126066811368814
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy","ecotoxicity: freshwater, inorganics ",11.0544795702107
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy","ecotoxicity: freshwater, organics ",0.07158724115811019
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",energy resources: non-renewable,3.1427360687350614
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",eutrophication: freshwater,0.0006181135571295066
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",eutrophication: marine,0.0005913417103269503
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",eutrophication: terrestrial,0.0075570254175776315
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",human toxicity: carcinogenic,1.061487544539425e-09
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy","human toxicity: carcinogenic, inorganics ",9.262661434761243e-10
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy","human toxicity: carcinogenic, organics ",1.3522140106330072e-10
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",human toxicity: non-carcinogenic,9.625251391614006e-08
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy","human toxicity: non-carcinogenic, inorganics ",9.057767071800267e-08
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy","human toxicity: non-carcinogenic, organics ",5.674843198137374e-09
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",ionising radiation: human health,0.028905254863957747
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",land use,7.730042860923573
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",material resources: metals/minerals,1.859416669902514e-05
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",ozone depletion,8.068020735276244e-09
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",particulate matter formation,4.366253031301379e-08
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",photochemical oxidant formation: human health,0.0023011653427012784
+2040,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",water use,0.1478182613863835
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy",acidification,0.003402907033244391
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy",climate change,0.5041412904682507
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy",climate change: biogenic,0.005571306877461262
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy",climate change: fossil,0.4977262803425728
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy",climate change: land use and land use change,0.0008437032482167118
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy",ecotoxicity: freshwater,25.942418706493136
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy","ecotoxicity: freshwater, inorganics ",25.848096695032343
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy","ecotoxicity: freshwater, organics ",0.09432201146079618
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy",energy resources: non-renewable,3.6688911628011525
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy",eutrophication: freshwater,0.00023607755582488114
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy",eutrophication: marine,0.0006349072870608611
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy",eutrophication: terrestrial,0.0072584973351680305
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy",human toxicity: carcinogenic,1.0955891369211017e-09
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy","human toxicity: carcinogenic, inorganics ",9.449461566304663e-10
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy","human toxicity: carcinogenic, organics ",1.5064298029063554e-10
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy",human toxicity: non-carcinogenic,6.741685230417191e-08
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy","human toxicity: non-carcinogenic, inorganics ",6.658809794519109e-08
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy","human toxicity: non-carcinogenic, organics ",8.28754358980801e-10
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy",ionising radiation: human health,0.028231918717923077
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy",land use,6.813486599918953
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy",material resources: metals/minerals,3.382857837236807e-05
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy",ozone depletion,9.540075752012211e-09
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy",particulate matter formation,3.6983494363911843e-08
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy",photochemical oxidant formation: human health,0.001966807019048004
+2040,ef,Al secondary cast (refiner),"aluminium, cast alloy",water use,0.25349672091105113
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy",acidification,0.04236220997888212
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy",climate change,5.49406554434954
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy",climate change: biogenic,0.009595208429022698
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy",climate change: fossil,5.467278762923044
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy",climate change: land use and land use change,0.01719157299747221
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy",ecotoxicity: freshwater,17.34085292071193
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy","ecotoxicity: freshwater, inorganics ",15.67827984127874
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy","ecotoxicity: freshwater, organics ",1.662573079433194
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy",energy resources: non-renewable,52.72557277289538
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy",eutrophication: freshwater,0.0015831981088508746
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy",eutrophication: marine,0.004388070512075581
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy",eutrophication: terrestrial,0.044752856989831176
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy",human toxicity: carcinogenic,8.54147090298333e-09
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy","human toxicity: carcinogenic, inorganics ",1.2586169213800908e-09
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy","human toxicity: carcinogenic, organics ",7.2828539816032405e-09
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy",human toxicity: non-carcinogenic,8.126338331216264e-08
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy","human toxicity: non-carcinogenic, inorganics ",7.830277626678574e-08
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy","human toxicity: non-carcinogenic, organics ",2.9606070453768918e-09
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy",ionising radiation: human health,0.4055327042543033
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy",land use,27.79561143052707
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy",material resources: metals/minerals,2.411741567908349e-05
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy",ozone depletion,6.491705126141889e-08
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy",particulate matter formation,5.615444260091012e-07
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy",photochemical oxidant formation: human health,0.01568112080896168
+2040,ef,Al market wrought (baseline),"aluminium, wrought alloy",water use,1.99902213443905
+2040,ef,Al market cast (baseline),"aluminium, cast alloy",acidification,0.01991298683344073
+2040,ef,Al market cast (baseline),"aluminium, cast alloy",climate change,2.7291217410230564
+2040,ef,Al market cast (baseline),"aluminium, cast alloy",climate change: biogenic,0.006299046128984024
+2040,ef,Al market cast (baseline),"aluminium, cast alloy",climate change: fossil,2.714600008161492
+2040,ef,Al market cast (baseline),"aluminium, cast alloy",climate change: land use and land use change,0.008222686732580621
+2040,ef,Al market cast (baseline),"aluminium, cast alloy",ecotoxicity: freshwater,23.864278595314488
+2040,ef,Al market cast (baseline),"aluminium, cast alloy","ecotoxicity: freshwater, inorganics ",23.047161339899205
+2040,ef,Al market cast (baseline),"aluminium, cast alloy","ecotoxicity: freshwater, organics ",0.8171172554152819
+2040,ef,Al market cast (baseline),"aluminium, cast alloy",energy resources: non-renewable,26.292192242426466
+2040,ef,Al market cast (baseline),"aluminium, cast alloy",eutrophication: freshwater,0.0007800493372250541
+2040,ef,Al market cast (baseline),"aluminium, cast alloy",eutrophication: marine,0.002362585751916477
+2040,ef,Al market cast (baseline),"aluminium, cast alloy",eutrophication: terrestrial,0.024407972665188547
+2040,ef,Al market cast (baseline),"aluminium, cast alloy",human toxicity: carcinogenic,4.402278340999685e-09
+2040,ef,Al market cast (baseline),"aluminium, cast alloy","human toxicity: carcinogenic, inorganics ",1.0652108774763283e-09
+2040,ef,Al market cast (baseline),"aluminium, cast alloy","human toxicity: carcinogenic, organics ",3.3370674635233566e-09
+2040,ef,Al market cast (baseline),"aluminium, cast alloy",human toxicity: non-carcinogenic,6.737795512660823e-08
+2040,ef,Al market cast (baseline),"aluminium, cast alloy","human toxicity: non-carcinogenic, inorganics ",6.638681077010695e-08
+2040,ef,Al market cast (baseline),"aluminium, cast alloy","human toxicity: non-carcinogenic, organics ",9.911443565013066e-10
+2040,ef,Al market cast (baseline),"aluminium, cast alloy",ionising radiation: human health,0.19413192958015446
+2040,ef,Al market cast (baseline),"aluminium, cast alloy",land use,15.730906884882737
+2040,ef,Al market cast (baseline),"aluminium, cast alloy",material resources: metals/minerals,3.1406449085038014e-05
+2040,ef,Al market cast (baseline),"aluminium, cast alloy",ozone depletion,3.535076565819733e-08
+2040,ef,Al market cast (baseline),"aluminium, cast alloy",particulate matter formation,2.65822119588433e-07
+2040,ef,Al market cast (baseline),"aluminium, cast alloy",photochemical oxidant formation: human health,0.008212226821960567
+2040,ef,Al market cast (baseline),"aluminium, cast alloy",water use,1.043883559076718
+2040,ef,Cu market cathode (baseline),"copper, cathode",acidification,0.5493644886442566
+2040,ef,Cu market cathode (baseline),"copper, cathode",climate change,3.624693898752615
+2040,ef,Cu market cathode (baseline),"copper, cathode",climate change: biogenic,0.02511503068627518
+2040,ef,Cu market cathode (baseline),"copper, cathode",climate change: fossil,3.581108058698113
+2040,ef,Cu market cathode (baseline),"copper, cathode",climate change: land use and land use change,0.01847080936822647
+2040,ef,Cu market cathode (baseline),"copper, cathode",ecotoxicity: freshwater,668.4623844212556
+2040,ef,Cu market cathode (baseline),"copper, cathode","ecotoxicity: freshwater, inorganics ",666.8554678792134
+2040,ef,Cu market cathode (baseline),"copper, cathode","ecotoxicity: freshwater, organics ",1.606916542042053
+2040,ef,Cu market cathode (baseline),"copper, cathode",energy resources: non-renewable,41.842185298016815
+2040,ef,Cu market cathode (baseline),"copper, cathode",eutrophication: freshwater,0.03822607671314236
+2040,ef,Cu market cathode (baseline),"copper, cathode",eutrophication: marine,0.023175402985175463
+2040,ef,Cu market cathode (baseline),"copper, cathode",eutrophication: terrestrial,0.33783674426822713
+2040,ef,Cu market cathode (baseline),"copper, cathode",human toxicity: carcinogenic,5.77285508806108e-08
+2040,ef,Cu market cathode (baseline),"copper, cathode","human toxicity: carcinogenic, inorganics ",5.6445210661253794e-08
+2040,ef,Cu market cathode (baseline),"copper, cathode","human toxicity: carcinogenic, organics ",1.283340219356989e-09
+2040,ef,Cu market cathode (baseline),"copper, cathode",human toxicity: non-carcinogenic,5.883393898611863e-06
+2040,ef,Cu market cathode (baseline),"copper, cathode","human toxicity: non-carcinogenic, inorganics ",5.535346897742663e-06
+2040,ef,Cu market cathode (baseline),"copper, cathode","human toxicity: non-carcinogenic, organics ",3.480470008691978e-07
+2040,ef,Cu market cathode (baseline),"copper, cathode",ionising radiation: human health,0.38783627861773917
+2040,ef,Cu market cathode (baseline),"copper, cathode",land use,162.19359286398307
+2040,ef,Cu market cathode (baseline),"copper, cathode",material resources: metals/minerals,0.0012158731734259543
+2040,ef,Cu market cathode (baseline),"copper, cathode",ozone depletion,9.040229836489008e-08
+2040,ef,Cu market cathode (baseline),"copper, cathode",particulate matter formation,1.0081294897290051e-06
+2040,ef,Cu market cathode (baseline),"copper, cathode",photochemical oxidant formation: human health,0.09609991844561137
+2040,ef,Cu market cathode (baseline),"copper, cathode",water use,5.542399338840188
+2050,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",climate change,7.418357225284062
+2050,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",climate change w bio,7.411443020289785
+2050,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",acidification: terrestrial,0.039823288124245355
+2050,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",ecotoxicity: freshwater,0.4848201082493647
+2050,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",ecotoxicity: marine,0.740556141755461
+2050,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",ecotoxicity: terrestrial,56.67375659542549
+2050,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",energy resources depletion: non-renewable,1.5625636912582581
+2050,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",eutrophication: freshwater,0.0025448933533482477
+2050,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",eutrophication: marine,0.0002973231063631655
+2050,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",human toxicity: carcinogenic,10.317445847171127
+2050,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",human toxicity: non-carcinogenic,9.727115475790317
+2050,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",ionising radiation,1.0208416007633228
+2050,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",land use,0.10131282318480506
+2050,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",material resources: metals/minerals,0.2798500444075213
+2050,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",ozone depletion,1.712105116301769e-06
+2050,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",particulate matter formation,0.013570808577120941
+2050,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",photochemical oxidant formation: human health,0.014565173662804907
+2050,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",photochemical oxidant formation: terrestrial ecosystems,0.015056562885965064
+2050,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",water use,0.22004201212889718
+2050,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",energy resources: non-renewable,91.57756210607663
+2050,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",energy resources: renewable,54.89189425022027
+2050,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",total,146.4694563562969
+2050,recipe,Al primary EU27&EFTA,"aluminium, primary, ingot",Human noise impacts,0.0
+2050,recipe,Al primary RoW,"aluminium, primary, ingot",climate change,6.297514382905829
+2050,recipe,Al primary RoW,"aluminium, primary, ingot",climate change w bio,6.32657785920305
+2050,recipe,Al primary RoW,"aluminium, primary, ingot",acidification: terrestrial,0.036910565026677514
+2050,recipe,Al primary RoW,"aluminium, primary, ingot",ecotoxicity: freshwater,0.566937830189644
+2050,recipe,Al primary RoW,"aluminium, primary, ingot",ecotoxicity: marine,0.7837369932198924
+2050,recipe,Al primary RoW,"aluminium, primary, ingot",ecotoxicity: terrestrial,9.624878777289073
+2050,recipe,Al primary RoW,"aluminium, primary, ingot",energy resources depletion: non-renewable,1.1728475858962577
+2050,recipe,Al primary RoW,"aluminium, primary, ingot",eutrophication: freshwater,0.0013647005712840276
+2050,recipe,Al primary RoW,"aluminium, primary, ingot",eutrophication: marine,0.00022710447722900146
+2050,recipe,Al primary RoW,"aluminium, primary, ingot",human toxicity: carcinogenic,11.378926839621512
+2050,recipe,Al primary RoW,"aluminium, primary, ingot",human toxicity: non-carcinogenic,10.540260975151194
+2050,recipe,Al primary RoW,"aluminium, primary, ingot",ionising radiation,0.45317972932623907
+2050,recipe,Al primary RoW,"aluminium, primary, ingot",land use,0.2133919175225804
+2050,recipe,Al primary RoW,"aluminium, primary, ingot",material resources: metals/minerals,0.2538075193742618
+2050,recipe,Al primary RoW,"aluminium, primary, ingot",ozone depletion,1.0082186806082304e-06
+2050,recipe,Al primary RoW,"aluminium, primary, ingot",particulate matter formation,0.012606011742799388
+2050,recipe,Al primary RoW,"aluminium, primary, ingot",photochemical oxidant formation: human health,0.0123322270759063
+2050,recipe,Al primary RoW,"aluminium, primary, ingot",photochemical oxidant formation: terrestrial ecosystems,0.012826102202634936
+2050,recipe,Al primary RoW,"aluminium, primary, ingot",water use,0.058017112484075
+2050,recipe,Al primary RoW,"aluminium, primary, ingot",energy resources: non-renewable,62.71649336618151
+2050,recipe,Al primary RoW,"aluminium, primary, ingot",energy resources: renewable,67.91743217754497
+2050,recipe,Al primary RoW,"aluminium, primary, ingot",total,130.6339255437265
+2050,recipe,Al primary RoW,"aluminium, primary, ingot",Human noise impacts,0.0
+2050,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",climate change,0.34176132036771245
+2050,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",climate change w bio,0.3613049807947252
+2050,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",acidification: terrestrial,0.0070883889551120426
+2050,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",ecotoxicity: freshwater,12.399874146827553
+2050,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",ecotoxicity: marine,14.815888040194038
+2050,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",ecotoxicity: terrestrial,15.828447544800058
+2050,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",energy resources depletion: non-renewable,0.05312197127441747
+2050,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",eutrophication: freshwater,0.000593566335033861
+2050,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",eutrophication: marine,2.089911623873731e-05
+2050,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",human toxicity: carcinogenic,0.11123657144365745
+2050,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",human toxicity: non-carcinogenic,10.347761255535886
+2050,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",ionising radiation,0.015046442893690065
+2050,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",land use,0.04041959426325767
+2050,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",material resources: metals/minerals,0.027567664162189205
+2050,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",ozone depletion,2.1657012322614192e-07
+2050,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",particulate matter formation,0.002231017854134913
+2050,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",photochemical oxidant formation: human health,0.0012891792441807823
+2050,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",photochemical oxidant formation: terrestrial ecosystems,0.0013295152874208658
+2050,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",water use,0.0031949013902997673
+2050,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",energy resources: non-renewable,2.750044897907037
+2050,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",energy resources: renewable,15.102317698433277
+2050,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",total,17.852362596340313
+2050,recipe,Al secondary wrought (remelter),"aluminium, wrought alloy",Human noise impacts,0.0
+2050,recipe,Al secondary cast (refiner),"aluminium, cast alloy",climate change,0.4534737635242112
+2050,recipe,Al secondary cast (refiner),"aluminium, cast alloy",climate change w bio,0.4730552519490772
+2050,recipe,Al secondary cast (refiner),"aluminium, cast alloy",acidification: terrestrial,0.0021156054939542386
+2050,recipe,Al secondary cast (refiner),"aluminium, cast alloy",ecotoxicity: freshwater,12.363417431756393
+2050,recipe,Al secondary cast (refiner),"aluminium, cast alloy",ecotoxicity: marine,14.773443782082236
+2050,recipe,Al secondary cast (refiner),"aluminium, cast alloy",ecotoxicity: terrestrial,9.531928272735186
+2050,recipe,Al secondary cast (refiner),"aluminium, cast alloy",energy resources depletion: non-renewable,0.06330434692051984
+2050,recipe,Al secondary cast (refiner),"aluminium, cast alloy",eutrophication: freshwater,0.0002063187627954399
+2050,recipe,Al secondary cast (refiner),"aluminium, cast alloy",eutrophication: marine,2.308955547518576e-05
+2050,recipe,Al secondary cast (refiner),"aluminium, cast alloy",human toxicity: carcinogenic,0.1366423512790689
+2050,recipe,Al secondary cast (refiner),"aluminium, cast alloy",human toxicity: non-carcinogenic,9.22788156574967
+2050,recipe,Al secondary cast (refiner),"aluminium, cast alloy",ionising radiation,0.014441130993342505
+2050,recipe,Al secondary cast (refiner),"aluminium, cast alloy",land use,0.03408003591599852
+2050,recipe,Al secondary cast (refiner),"aluminium, cast alloy",material resources: metals/minerals,0.027317516243405986
+2050,recipe,Al secondary cast (refiner),"aluminium, cast alloy",ozone depletion,4.963159781583872e-07
+2050,recipe,Al secondary cast (refiner),"aluminium, cast alloy",particulate matter formation,0.0007560293507222666
+2050,recipe,Al secondary cast (refiner),"aluminium, cast alloy",photochemical oxidant formation: human health,0.0013524684646583245
+2050,recipe,Al secondary cast (refiner),"aluminium, cast alloy",photochemical oxidant formation: terrestrial ecosystems,0.0013892970833958636
+2050,recipe,Al secondary cast (refiner),"aluminium, cast alloy",water use,0.005588852394017324
+2050,recipe,Al secondary cast (refiner),"aluminium, cast alloy",energy resources: non-renewable,3.2211320647884287
+2050,recipe,Al secondary cast (refiner),"aluminium, cast alloy",energy resources: renewable,16.905420243313106
+2050,recipe,Al secondary cast (refiner),"aluminium, cast alloy",total,20.126552308101534
+2050,recipe,Al secondary cast (refiner),"aluminium, cast alloy",Human noise impacts,0.0
+2050,recipe,Al market wrought (baseline),"aluminium, wrought alloy",climate change,4.470610729134508
+2050,recipe,Al market wrought (baseline),"aluminium, wrought alloy",climate change w bio,4.498119002662813
+2050,recipe,Al market wrought (baseline),"aluminium, wrought alloy",acidification: terrestrial,0.027997068859207736
+2050,recipe,Al market wrought (baseline),"aluminium, wrought alloy",ecotoxicity: freshwater,1.2189722787353785
+2050,recipe,Al market wrought (baseline),"aluminium, wrought alloy",ecotoxicity: marine,1.5379983002374131
+2050,recipe,Al market wrought (baseline),"aluminium, wrought alloy",ecotoxicity: terrestrial,11.305581582581448
+2050,recipe,Al market wrought (baseline),"aluminium, wrought alloy",energy resources depletion: non-renewable,0.830357355115537
+2050,recipe,Al market wrought (baseline),"aluminium, wrought alloy",eutrophication: freshwater,0.0011283984879311162
+2050,recipe,Al market wrought (baseline),"aluminium, wrought alloy",eutrophication: marine,0.0001622195404844015
+2050,recipe,Al market wrought (baseline),"aluminium, wrought alloy",human toxicity: carcinogenic,7.947250277451298
+2050,recipe,Al market wrought (baseline),"aluminium, wrought alloy",human toxicity: non-carcinogenic,9.879950695242913
+2050,recipe,Al market wrought (baseline),"aluminium, wrought alloy",ionising radiation,0.3343091484131179
+2050,recipe,Al market wrought (baseline),"aluminium, wrought alloy",land use,0.1579865595200278
+2050,recipe,Al market wrought (baseline),"aluminium, wrought alloy",material resources: metals/minerals,0.18442110041208012
+2050,recipe,Al market wrought (baseline),"aluminium, wrought alloy",ozone depletion,9.371074843238456e-07
+2050,recipe,Al market wrought (baseline),"aluminium, wrought alloy",particulate matter formation,0.009579251553536871
+2050,recipe,Al market wrought (baseline),"aluminium, wrought alloy",photochemical oxidant formation: human health,0.00901752628332447
+2050,recipe,Al market wrought (baseline),"aluminium, wrought alloy",photochemical oxidant formation: terrestrial ecosystems,0.009374482493876476
+2050,recipe,Al market wrought (baseline),"aluminium, wrought alloy",water use,0.04321388190861402
+2050,recipe,Al market wrought (baseline),"aluminium, wrought alloy",energy resources: non-renewable,44.646679078638655
+2050,recipe,Al market wrought (baseline),"aluminium, wrought alloy",energy resources: renewable,49.155195255428815
+2050,recipe,Al market wrought (baseline),"aluminium, wrought alloy",total,93.80187433406746
+2050,recipe,Al market wrought (baseline),"aluminium, wrought alloy",Human noise impacts,0.0
+2050,recipe,Al market cast (baseline),"aluminium, cast alloy",climate change,2.229790362497011
+2050,recipe,Al market cast (baseline),"aluminium, cast alloy",climate change w bio,2.2560341220666777
+2050,recipe,Al market cast (baseline),"aluminium, cast alloy",acidification: terrestrial,0.012910771418752829
+2050,recipe,Al market cast (baseline),"aluminium, cast alloy",ecotoxicity: freshwater,1.5383591665702656
+2050,recipe,Al market cast (baseline),"aluminium, cast alloy",ecotoxicity: marine,1.890022433999089
+2050,recipe,Al market cast (baseline),"aluminium, cast alloy",ecotoxicity: terrestrial,9.163498937611793
+2050,recipe,Al market cast (baseline),"aluminium, cast alloy",energy resources depletion: non-renewable,0.4208373023217933
+2050,recipe,Al market cast (baseline),"aluminium, cast alloy",eutrophication: freshwater,0.0005576813160475113
+2050,recipe,Al market cast (baseline),"aluminium, cast alloy",eutrophication: marine,8.571436056270472e-05
+2050,recipe,Al market cast (baseline),"aluminium, cast alloy",human toxicity: carcinogenic,3.634983689708084
+2050,recipe,Al market cast (baseline),"aluminium, cast alloy",human toxicity: non-carcinogenic,8.21008435242265
+2050,recipe,Al market cast (baseline),"aluminium, cast alloy",ionising radiation,0.15686861967472815
+2050,recipe,Al market cast (baseline),"aluminium, cast alloy",land use,0.08726447573418855
+2050,recipe,Al market cast (baseline),"aluminium, cast alloy",material resources: metals/minerals,0.09694002782087337
+2050,recipe,Al market cast (baseline),"aluminium, cast alloy",ozone depletion,7.639545376781109e-07
+2050,recipe,Al market cast (baseline),"aluminium, cast alloy",particulate matter formation,0.00446092561143504
+2050,recipe,Al market cast (baseline),"aluminium, cast alloy",photochemical oxidant formation: human health,0.004891237407389094
+2050,recipe,Al market cast (baseline),"aluminium, cast alloy",photochemical oxidant formation: terrestrial ecosystems,0.005077032451332728
+2050,recipe,Al market cast (baseline),"aluminium, cast alloy",water use,0.02264282742901117
+2050,recipe,Al market cast (baseline),"aluminium, cast alloy",energy resources: non-renewable,22.42002405806476
+2050,recipe,Al market cast (baseline),"aluminium, cast alloy",energy resources: renewable,27.731760645353205
+2050,recipe,Al market cast (baseline),"aluminium, cast alloy",total,50.151784703417974
+2050,recipe,Al market cast (baseline),"aluminium, cast alloy",Human noise impacts,0.0
+2050,recipe,Cu market cathode (baseline),"copper, cathode",climate change,3.2448513023077448
+2050,recipe,Cu market cathode (baseline),"copper, cathode",climate change w bio,3.265253543840571
+2050,recipe,Cu market cathode (baseline),"copper, cathode",acidification: terrestrial,0.40436983118650033
+2050,recipe,Cu market cathode (baseline),"copper, cathode",ecotoxicity: freshwater,31.71887120801997
+2050,recipe,Cu market cathode (baseline),"copper, cathode",ecotoxicity: marine,39.79825215846595
+2050,recipe,Cu market cathode (baseline),"copper, cathode",ecotoxicity: terrestrial,952.1002645080382
+2050,recipe,Cu market cathode (baseline),"copper, cathode",energy resources depletion: non-renewable,0.7457028813492264
+2050,recipe,Cu market cathode (baseline),"copper, cathode",eutrophication: freshwater,0.036254434930506126
+2050,recipe,Cu market cathode (baseline),"copper, cathode",eutrophication: marine,0.000731573806909817
+2050,recipe,Cu market cathode (baseline),"copper, cathode",human toxicity: carcinogenic,5.4097337670296675
+2050,recipe,Cu market cathode (baseline),"copper, cathode",human toxicity: non-carcinogenic,517.7049753836859
+2050,recipe,Cu market cathode (baseline),"copper, cathode",ionising radiation,0.22763744136944017
+2050,recipe,Cu market cathode (baseline),"copper, cathode",land use,0.9711985828185051
+2050,recipe,Cu market cathode (baseline),"copper, cathode",material resources: metals/minerals,1.1787314451074473
+2050,recipe,Cu market cathode (baseline),"copper, cathode",ozone depletion,6.7765050756896205e-06
+2050,recipe,Cu market cathode (baseline),"copper, cathode",particulate matter formation,0.12262172647047438
+2050,recipe,Cu market cathode (baseline),"copper, cathode",photochemical oxidant formation: human health,0.05483967632007101
+2050,recipe,Cu market cathode (baseline),"copper, cathode",photochemical oxidant formation: terrestrial ecosystems,0.056099038634750666
+2050,recipe,Cu market cathode (baseline),"copper, cathode",water use,0.12407065349828825
+2050,recipe,Cu market cathode (baseline),"copper, cathode",energy resources: non-renewable,39.0456399658893
+2050,recipe,Cu market cathode (baseline),"copper, cathode",energy resources: renewable,54.60251154700636
+2050,recipe,Cu market cathode (baseline),"copper, cathode",total,93.64815151289565
+2050,recipe,Cu market cathode (baseline),"copper, cathode",Human noise impacts,0.0
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",acidification,0.055953755066955005
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",climate change,7.024886363280195
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",climate change: biogenic,0.024119250905744193
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",climate change: fossil,6.865386925084096
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",climate change: land use and land use change,0.13538018729035417
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",ecotoxicity: freshwater,25.04995826859185
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot","ecotoxicity: freshwater, inorganics ",12.725451161508852
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot","ecotoxicity: freshwater, organics ",12.324507107082995
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",energy resources: non-renewable,86.40617318493176
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",eutrophication: freshwater,0.002544763467595349
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",eutrophication: marine,0.006242828046469921
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",eutrophication: terrestrial,0.06136328972579316
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",human toxicity: carcinogenic,4.4562184289320373e-08
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot","human toxicity: carcinogenic, inorganics ",1.4622743677850973e-09
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot","human toxicity: carcinogenic, organics ",4.3099909921535275e-08
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",human toxicity: non-carcinogenic,8.17122057861111e-08
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot","human toxicity: non-carcinogenic, inorganics ",8.00812873926379e-08
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot","human toxicity: non-carcinogenic, organics ",1.6309183934731995e-09
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",ionising radiation: human health,1.1349136584726047
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",land use,20.221575831264182
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",material resources: metals/minerals,1.83836429028244e-05
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",ozone depletion,1.4136960039884794e-07
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",particulate matter formation,6.866582104626489e-07
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",photochemical oxidant formation: human health,0.025594030225752046
+2050,ef,Al primary EU27&EFTA,"aluminium, primary, ingot",water use,9.450804588814878
+2050,ef,Al primary RoW,"aluminium, primary, ingot",acidification,0.05154280846343573
+2050,ef,Al primary RoW,"aluminium, primary, ingot",climate change,6.297514382905829
+2050,ef,Al primary RoW,"aluminium, primary, ingot",climate change: biogenic,0.01049566698415743
+2050,ef,Al primary RoW,"aluminium, primary, ingot",climate change: fossil,6.26853343931765
+2050,ef,Al primary RoW,"aluminium, primary, ingot",climate change: land use and land use change,0.018485276604021408
+2050,ef,Al primary RoW,"aluminium, primary, ingot",ecotoxicity: freshwater,17.073901917437716
+2050,ef,Al primary RoW,"aluminium, primary, ingot","ecotoxicity: freshwater, inorganics ",14.796687706095174
+2050,ef,Al primary RoW,"aluminium, primary, ingot","ecotoxicity: freshwater, organics ",2.277214211342547
+2050,ef,Al primary RoW,"aluminium, primary, ingot",energy resources: non-renewable,59.130944338795054
+2050,ef,Al primary RoW,"aluminium, primary, ingot",eutrophication: freshwater,0.0013643650852154109
+2050,ef,Al primary RoW,"aluminium, primary, ingot",eutrophication: marine,0.0051261197846261325
+2050,ef,Al primary RoW,"aluminium, primary, ingot",eutrophication: terrestrial,0.05198654678030868
+2050,ef,Al primary RoW,"aluminium, primary, ingot",human toxicity: carcinogenic,1.3615969894615992e-08
+2050,ef,Al primary RoW,"aluminium, primary, ingot","human toxicity: carcinogenic, inorganics ",1.3526087867709323e-09
+2050,ef,Al primary RoW,"aluminium, primary, ingot","human toxicity: carcinogenic, organics ",1.2263361107845063e-08
+2050,ef,Al primary RoW,"aluminium, primary, ingot",human toxicity: non-carcinogenic,7.07800682704017e-08
+2050,ef,Al primary RoW,"aluminium, primary, ingot","human toxicity: non-carcinogenic, inorganics ",6.901308547741321e-08
+2050,ef,Al primary RoW,"aluminium, primary, ingot","human toxicity: non-carcinogenic, organics ",1.7669827929884986e-09
+2050,ef,Al primary RoW,"aluminium, primary, ingot",ionising radiation: human health,0.49503909680164226
+2050,ef,Al primary RoW,"aluminium, primary, ingot",land use,37.41317689062199
+2050,ef,Al primary RoW,"aluminium, primary, ingot",material resources: metals/minerals,2.9010206672581462e-05
+2050,ef,Al primary RoW,"aluminium, primary, ingot",ozone depletion,9.211530524505078e-08
+2050,ef,Al primary RoW,"aluminium, primary, ingot",particulate matter formation,6.996437762481693e-07
+2050,ef,Al primary RoW,"aluminium, primary, ingot",photochemical oxidant formation: human health,0.019001523198979325
+2050,ef,Al primary RoW,"aluminium, primary, ingot",water use,2.491835025454565
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",acidification,0.009671033386708806
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",climate change,0.34176132036771245
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",climate change: biogenic,0.005571441642060827
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",climate change: fossil,0.3356386421535411
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",climate change: land use and land use change,0.0005512365721104871
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",ecotoxicity: freshwater,10.94383520067032
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy","ecotoxicity: freshwater, inorganics ",10.879536293847512
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy","ecotoxicity: freshwater, organics ",0.0642989068228117
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",energy resources: non-renewable,2.5703504979732603
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",eutrophication: freshwater,0.0005935094040692946
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",eutrophication: marine,0.0005293366988514508
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",eutrophication: terrestrial,0.006910631627509222
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",human toxicity: carcinogenic,1.0569599113145338e-09
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy","human toxicity: carcinogenic, inorganics ",9.249640425150391e-10
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy","human toxicity: carcinogenic, organics ",1.3199586879949457e-10
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",human toxicity: non-carcinogenic,9.609025186432925e-08
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy","human toxicity: non-carcinogenic, inorganics ",9.041217033176709e-08
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy","human toxicity: non-carcinogenic, organics ",5.678081532562166e-09
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",ionising radiation: human health,0.017258430002576312
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",land use,7.599255836667437
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",material resources: metals/minerals,1.8728041859842748e-05
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",ozone depletion,9.039691218346642e-09
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",particulate matter formation,3.966843841677639e-08
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",photochemical oxidant formation: human health,0.002137045854780825
+2050,ef,Al secondary wrought (remelter),"aluminium, wrought alloy",water use,0.1372210171508913
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy",acidification,0.003150502616261953
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy",climate change,0.4534737635242112
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy",climate change: biogenic,0.005457560213430286
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy",climate change: fossil,0.44729615416906726
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy",climate change: land use and land use change,0.0007200491417136657
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy",ecotoxicity: freshwater,25.400532669764562
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy","ecotoxicity: freshwater, inorganics ",25.31552873283532
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy","ecotoxicity: freshwater, organics ",0.0850039369292502
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy",energy resources: non-renewable,2.997693546097592
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy",eutrophication: freshwater,0.00020625579714987093
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy",eutrophication: marine,0.000561716690499136
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy",eutrophication: terrestrial,0.0065059299722699665
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy",human toxicity: carcinogenic,1.0899622501079557e-09
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy","human toxicity: carcinogenic, inorganics ",9.429528487568547e-10
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy","human toxicity: carcinogenic, organics ",1.4700940135110105e-10
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy",human toxicity: non-carcinogenic,6.720203303106836e-08
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy","human toxicity: non-carcinogenic, inorganics ",6.637005604272385e-08
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy","human toxicity: non-carcinogenic, organics ",8.319769883445108e-10
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy",ionising radiation: human health,0.016224107018929096
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy",land use,6.688824248761767
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy",material resources: metals/minerals,3.4013142086889476e-05
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy",ozone depletion,1.0575186366430735e-08
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy",particulate matter formation,3.252216626214345e-08
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy",photochemical oxidant formation: human health,0.0017723026583503997
+2050,ef,Al secondary cast (refiner),"aluminium, cast alloy",water use,0.24004121458700006
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy",acidification,0.0390237398999347
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy",climate change,4.470610729134508
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy",climate change: biogenic,0.0087840294569824
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy",climate change: fossil,4.44548585585895
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy",climate change: land use and land use change,0.01634084381857677
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy",ecotoxicity: freshwater,15.128544828262804
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy","ecotoxicity: freshwater, inorganics ",13.476824098159044
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy","ecotoxicity: freshwater, organics ",1.6517207301037589
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy",energy resources: non-renewable,42.11593433489765
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy",eutrophication: freshwater,0.001128159804510816
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy",eutrophication: marine,0.0037387097735935492
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy",eutrophication: terrestrial,0.038435684050478695
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy",human toxicity: carcinogenic,8.477798933995042e-09
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy","human toxicity: carcinogenic, inorganics ",1.2092869840076285e-09
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy","human toxicity: carcinogenic, organics ",7.268511949987414e-09
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy",human toxicity: non-carcinogenic,7.717544082288699e-08
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy","human toxicity: non-carcinogenic, inorganics ",7.427026929249138e-08
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy","human toxicity: non-carcinogenic, organics ",2.9051715303955782e-09
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy",ionising radiation: human health,0.36627131806951896
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy",land use,27.29735756609312
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy",material resources: metals/minerals,2.517940687311844e-05
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy",ozone depletion,6.609267282380919e-08
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy",particulate matter formation,5.24672526787306e-07
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy",photochemical oxidant formation: human health,0.013935353679731144
+2050,ef,Al market wrought (baseline),"aluminium, wrought alloy",water use,1.8560362609445475
+2050,ef,Al market cast (baseline),"aluminium, cast alloy",acidification,0.018195850885504992
+2050,ef,Al market cast (baseline),"aluminium, cast alloy",climate change,2.229790362497011
+2050,ef,Al market cast (baseline),"aluminium, cast alloy",climate change: biogenic,0.005882849948699477
+2050,ef,Al market cast (baseline),"aluminium, cast alloy",climate change: fossil,2.2161417921867024
+2050,ef,Al market cast (baseline),"aluminium, cast alloy",climate change: land use and land use change,0.007765720361608999
+2050,ef,Al market cast (baseline),"aluminium, cast alloy",ecotoxicity: freshwater,22.489562198476776
+2050,ef,Al market cast (baseline),"aluminium, cast alloy","ecotoxicity: freshwater, inorganics ",21.687821716707703
+2050,ef,Al market cast (baseline),"aluminium, cast alloy","ecotoxicity: freshwater, organics ",0.8017404817690675
+2050,ef,Al market cast (baseline),"aluminium, cast alloy",energy resources: non-renewable,21.102132289126462
+2050,ef,Al market cast (baseline),"aluminium, cast alloy",eutrophication: freshwater,0.0005575422129722436
+2050,ef,Al market cast (baseline),"aluminium, cast alloy",eutrophication: marine,0.0020243763399043586
+2050,ef,Al market cast (baseline),"aluminium, cast alloy",eutrophication: terrestrial,0.021105685629939933
+2050,ef,Al market cast (baseline),"aluminium, cast alloy",human toxicity: carcinogenic,4.373153880083104e-09
+2050,ef,Al market cast (baseline),"aluminium, cast alloy","human toxicity: carcinogenic, inorganics ",1.0420174675798147e-09
+2050,ef,Al market cast (baseline),"aluminium, cast alloy","human toxicity: carcinogenic, organics ",3.3311364125032897e-09
+2050,ef,Al market cast (baseline),"aluminium, cast alloy",human toxicity: non-carcinogenic,6.547110104375104e-08
+2050,ef,Al market cast (baseline),"aluminium, cast alloy","human toxicity: non-carcinogenic, inorganics ",6.45022672560009e-08
+2050,ef,Al market cast (baseline),"aluminium, cast alloy","human toxicity: non-carcinogenic, organics ",9.688337877501494e-10
+2050,ef,Al market cast (baseline),"aluminium, cast alloy",ionising radiation: human health,0.17206703159831846
+2050,ef,Al market cast (baseline),"aluminium, cast alloy",land use,15.491990296227176
+2050,ef,Al market cast (baseline),"aluminium, cast alloy",material resources: metals/minerals,3.203482453190328e-05
+2050,ef,Al market cast (baseline),"aluminium, cast alloy",ozone depletion,3.704075826825943e-08
+2050,ef,Al market cast (baseline),"aluminium, cast alloy",particulate matter formation,2.4745366142488353e-07
+2050,ef,Al market cast (baseline),"aluminium, cast alloy",photochemical oxidant formation: human health,0.007301772683923452
+2050,ef,Al market cast (baseline),"aluminium, cast alloy",water use,0.9725094553511363
+2050,ef,Cu market cathode (baseline),"copper, cathode",acidification,0.5475421879114679
+2050,ef,Cu market cathode (baseline),"copper, cathode",climate change,3.2448513023077448
+2050,ef,Cu market cathode (baseline),"copper, cathode",climate change: biogenic,0.02236425861053733
+2050,ef,Cu market cathode (baseline),"copper, cathode",climate change: fossil,3.207011908406084
+2050,ef,Cu market cathode (baseline),"copper, cathode",climate change: land use and land use change,0.015475135291123761
+2050,ef,Cu market cathode (baseline),"copper, cathode",ecotoxicity: freshwater,645.7288413857837
+2050,ef,Cu market cathode (baseline),"copper, cathode","ecotoxicity: freshwater, inorganics ",644.1779413047927
+2050,ef,Cu market cathode (baseline),"copper, cathode","ecotoxicity: freshwater, organics ",1.5509000809906912
+2050,ef,Cu market cathode (baseline),"copper, cathode",energy resources: non-renewable,36.221616507660634
+2050,ef,Cu market cathode (baseline),"copper, cathode",eutrophication: freshwater,0.0362541379843906
+2050,ef,Cu market cathode (baseline),"copper, cathode",eutrophication: marine,0.02270557245472416
+2050,ef,Cu market cathode (baseline),"copper, cathode",eutrophication: terrestrial,0.3336209515917494
+2050,ef,Cu market cathode (baseline),"copper, cathode",human toxicity: carcinogenic,5.770628661888893e-08
+2050,ef,Cu market cathode (baseline),"copper, cathode","human toxicity: carcinogenic, inorganics ",5.6413405950083376e-08
+2050,ef,Cu market cathode (baseline),"copper, cathode","human toxicity: carcinogenic, organics ",1.2928806688055579e-09
+2050,ef,Cu market cathode (baseline),"copper, cathode",human toxicity: non-carcinogenic,5.882461570981847e-06
+2050,ef,Cu market cathode (baseline),"copper, cathode","human toxicity: non-carcinogenic, inorganics ",5.534366374857213e-06
+2050,ef,Cu market cathode (baseline),"copper, cathode","human toxicity: non-carcinogenic, organics ",3.4809519612463374e-07
+2050,ef,Cu market cathode (baseline),"copper, cathode",ionising radiation: human health,0.2989394798406859
+2050,ef,Cu market cathode (baseline),"copper, cathode",land use,162.44169629912517
+2050,ef,Cu market cathode (baseline),"copper, cathode",material resources: metals/minerals,0.0012186690457172415
+2050,ef,Cu market cathode (baseline),"copper, cathode",ozone depletion,9.711911996250303e-08
+2050,ef,Cu market cathode (baseline),"copper, cathode",particulate matter formation,9.946902513445555e-07
+2050,ef,Cu market cathode (baseline),"copper, cathode",photochemical oxidant formation: human health,0.09496145450298377
+2050,ef,Cu market cathode (baseline),"copper, cathode",water use,5.328834662409877

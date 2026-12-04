@@ -237,6 +237,7 @@ upper bounds leave out (ChatGPT's D9 point on imports and exports).
 | Q5  | How to build the CFF sensitivity (A, R1, R2, Qs/Qp per metal) and where the parameters come from.                                     | ChatGPT and Claude | Closed 3 Dec: see D11 |
 | Q6  | Petrol-car material mapping for the differential indicator B (which components correspond).                                           | Claude             | Open                                        |
 | Q7  | Per-car Al is far above the EU ELV benchmark, mainly from carculator glider lightweighting (151 kg Al on the 2020 BEV). Options: keep it (consistent with the LCA), cap it, or replace the glider with benchmark composition (changes CSCA results too). | Thash | Open |
+| Q8  | Boundary for secondary supply. A UK domestic loop (scrap.py trade scenarios) gives copper an observed-trade bound of 0, because the UK has no secondary copper refinery. UK car makers buy copper on global markets, so a global-market recycled-content bound may be the right constraint for Cu (and Ni), with the UK loop as a policy lever ("build domestic refining"). | ChatGPT and Claude, then Thash | Open |
 
 ## 8. Next actions
 
@@ -249,8 +250,9 @@ upper bounds leave out (ChatGPT's D9 point on imports and exports).
 4a. \[Claude\] Done: Annex C read (D11); scrap module built (4.5, 5.2).
 4b. \[ChatGPT\] (round 6 done without repo access) Re-review 4.5 and 5.2: content per car, the closed-loop
     upper bound and how to model competing demand / UK exports.
-4c. \[Claude\] Verify ChatGPT's benchmarks and the 2024 UK scrap export figures; add
-    trade scenarios (ii) and (iii) to scrap.py; check the ecoinvent nickel sulfate unit; check per-car Cu/Al
+4c. \[Claude\] Done 4 Dec: nickel unit, Cu benchmarks, trade figures, trade scenarios.
+4d. \[ChatGPT\] Q8 (boundary for secondary supply); re-review 4.5/5.2 with repo access.
+4e. \[Claude\] check per-car Cu/Al
     against published BEV figures; then the copper and aluminium lever models.
 5.  \[Thash\] Q1 to Q4.
 
@@ -507,4 +509,55 @@ no verdict on the text or code of 4.5 and 5.2.
   upper bound. The paper will label it "closed-market upper bound" and
   add scenarios (ii) and (iii).
 - ChatGPT's trade figures and benchmark sources need checking before use.
+
+4 Dec \[Claude\]: checks on round 6, and trade scenarios.
+
+1. Nickel unit confirmed. The traced "nickel sulfate" is anhydrous
+   NiSO4. The inventory uses 0.978 kg per kg of NMC622 hydroxide, against
+   1.009 stoichiometric for anhydrous and 1.714 for the hexahydrate; the
+   same holds for NMC523, NMC955 and NCA, at 95-97% of anhydrous.
+   Ni per car (40-43 kg) stands.
+2. Copper benchmarks (verified):
+   - JRC RMIS (Ciuta et al. 2021, JRC126564, doi 10.2760/351825): BEV
+     copper 48 kg excluding battery active materials. Ours outside the
+     battery: 48 kg. Match.
+   - ICA/IDTechEx: ICE 23 kg, BEV 83 kg in total.
+   - IDTechEx: 25.4 kg copper in an average 64 kWh battery.
+   - Benchmark Mineral Intelligence: BEV about 99 kg (2015), falling to
+     62 kg by 2030; foil 41 to 26 kg, wiring 30 to 17 kg.
+   Our battery Cu (45-51 kg; foil 35 kg) is at the high end, and our
+   total (93-97 kg) is about 10-25% above the industry averages. Our
+   petrol-car Cu (34 kg) is about 10 kg above the 23 kg figure. We
+   don't use the 14/35 kg ELV figures and the RSC 23/43.2 kg figures
+   that ChatGPT cited, because neither has been verified.
+   Aluminium: JRC126564 gives per-car Al only in annex figures (not
+   read). The ChatGPT 119/185 kg benchmark is still unverified, so Q7
+   remains open.
+3. Trade figures (verified):
+   - UK copper waste and scrap exports were 279,413 t in 2024 (BGS
+     OR/25/050, Table 4; 2020-24 average about 251 kt). The UK has no
+     secondary copper refinery; the last closed in 1999. A
+     parliamentary answer of 12 May 2025 gives about 0.3 Mt.
+   - Aluminium: Make UK (2025/26) says the UK exports almost half the
+     aluminium scrap it generates. Trade Data Monitor: about 624 kt
+     exported in 2025.
+   ChatGPT's figure of 612 kt for 2024 is not verified, but it is the
+   same order.
+4. scrap.py now has trade scenarios (results/scrap_trade_4.0_16.0.csv).
+   e is the share exported before domestic processing:
+   - closed_market: e = 0.
+   - observed_trade: Cu 1.0, Al 0.5, Ni 0.5 (the Ni value is a
+     placeholder with no UK data).
+   - half_retained: half of observed e.
+   UK-retained recycled-content bound, HT:
+   | Year | Al closed / half / observed | Cu closed / half / observed | Ni closed / half / observed |
+   |------|------------------|------------------|------------------|
+   | 2030 | 0.68 / 0.51 / 0.34 | 0.37 / 0.18 / 0 | 0.02 / 0.02 / 0.01 |
+   | 2040 | 0.70 / 0.52 / 0.35 | 0.50 / 0.25 / 0 | 0.30 / 0.23 / 0.15 |
+   | 2050 | 1.16 / 0.87 / 0.58 | 1.16 / 0.58 / 0 | 1.17 / 0.88 / 0.59 |
+   The copper observed-trade value of 0 is an artefact of a UK-only
+   boundary. UK car makers buy copper on global markets, which raises
+   the boundary question Q8. Sectoral allocation (ChatGPT's share
+   D_auto / sum of D) is not yet applied, so these remain upper bounds
+   on the automotive share.
 

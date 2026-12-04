@@ -97,5 +97,32 @@ def main():
     return df
 
 
+# Trade scenarios (round 6, ChatGPT; parameters checked by Claude 4 Dec):
+# e = share of recovered metal exported before domestic processing.
+#   closed_market : e = 0 for all metals (the R1_max upper bound).
+#   observed_trade: Al 0.5 (Make UK 2025/26: the UK exports almost half the Al
+#                   scrap it generates); Cu 1.0 (BGS OR/25/050: no UK secondary
+#                   copper refinery, 279 kt Cu scrap exported in 2024); Ni 0.5
+#                   (no UK data; placeholder, flagged).
+#   half_retained : half of the observed exports kept in the UK.
+TRADE = {"closed_market": {"Cu": 0.0, "Al": 0.0, "Ni": 0.0},
+         "observed_trade": {"Cu": 1.0, "Al": 0.5, "Ni": 0.5}}
+TRADE["half_retained"] = {m: e / 2 for m, e in TRADE["observed_trade"].items()}
+
+
+def domestic_bound(df):
+    """UK-retained recycled-content bound per pathway, year, material and trade scenario."""
+    g = df.groupby(["pathway", "year", "material"])[["recovered_kt", "new_car_demand_kt"]].sum().reset_index()
+    out = []
+    for sc, e in TRADE.items():
+        h = g.copy()
+        h["scenario"] = sc
+        h["retained_kt"] = h.recovered_kt * (1 - h.material.map(e))
+        h["R1_bound"] = h.retained_kt / h.new_car_demand_kt
+        out.append(h)
+    return pd.concat(out)
+
+
 if __name__ == "__main__":
-    main()
+    d = main()
+    domestic_bound(d).to_csv(ROOT + f"results/scrap_trade_{K}_{LAM}.csv", index=False)

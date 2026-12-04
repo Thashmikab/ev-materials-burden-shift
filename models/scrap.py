@@ -29,6 +29,7 @@ ROOT = sys.argv[4] if len(sys.argv) > 4 else "/home/claude/ev-materials-burden-s
 K = float(sys.argv[1]) if len(sys.argv) > 1 else 4.0
 LAM = float(sys.argv[2]) if len(sys.argv) > 2 else 16.0
 MOTOR_CU_R2 = float(sys.argv[3]) if len(sys.argv) > 3 else 0.80
+NO_LIGHTWEIGHTING = False   # D13 sensitivity: drop carculator glider-lightweighting Al
 
 PATHWAYS = ["Holistic Transition", "Electric Engagement", "Hydrogen Evolution", "Falling Behind"]
 ITEMS = {"BEV": ["# Cars - Electric Vehicles - Battery Electric Vehicle"],
@@ -76,6 +77,8 @@ def content_table(cont, pt):
 def main():
     ed5 = pd.read_csv(ROOT + "data/fes2025_cars.csv")
     cont = pd.read_csv(ROOT + "results/material_content_per_car.csv")
+    if NO_LIGHTWEIGHTING:
+        cont = cont[cont.component != "glider lightweighting"]
     years = [int(c) for c in ed5.columns if c.isdigit()]
     out = []
     for p in PATHWAYS:
@@ -93,7 +96,8 @@ def main():
                     out.append((p, y, pt, comp, mat, contained / 1e6, rec / 1e6, dem / 1e6))
     df = pd.DataFrame(out, columns=["pathway", "year", "powertrain", "component", "material",
                                     "retired_contained_kt", "recovered_kt", "new_car_demand_kt"])
-    df.to_csv(ROOT + f"results/scrap_{K}_{LAM}_motorR2-{MOTOR_CU_R2}.csv", index=False)
+    tag = "_noLW" if NO_LIGHTWEIGHTING else ""
+    df.to_csv(ROOT + f"results/scrap_{K}_{LAM}_motorR2-{MOTOR_CU_R2}{tag}.csv", index=False)
     return df
 
 

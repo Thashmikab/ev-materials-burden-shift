@@ -1,0 +1,102 @@
+\begin{thebibliography}{10}
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{\texttt{#1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+
+\bibitem[{Sacchi et~al.(2022)Sacchi, Bauer, Cox, and Mutel}]{sacchi2022}
+R.~Sacchi, C.~Bauer, B.~Cox, C.~Mutel, When, where and how can the
+  electrification of passenger cars reduce greenhouse gas emissions?, Renewable
+  and Sustainable Energy Reviews 162 (2022) 112475.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.rser.2022.112475}
+
+\bibitem[{Wernet et~al.(2016)Wernet, Bauer, Steubing, Reinhard, Moreno-Ruiz,
+  and Weidema}]{wernet2016}
+G.~Wernet, C.~Bauer, B.~Steubing, J.~Reinhard, E.~Moreno-Ruiz, B.~Weidema, The
+  ecoinvent database version 3 (part i): overview and methodology, The
+  International Journal of Life Cycle Assessment 21~(9) (2016) 1218–1230.
+\newline\urlprefix\url{http://dx.doi.org/10.1007/s11367-016-1087-8}
+
+\bibitem[{Huijbregts et~al.(2016)Huijbregts, Steinmann, Elshout, Stam, Verones,
+  Vieira, Zijp, Hollander, and van Zelm}]{huijbregts2017}
+M.~A.~J. Huijbregts, Z.~J.~N. Steinmann, P.~M.~F. Elshout, G.~Stam, F.~Verones,
+  M.~Vieira, M.~Zijp, A.~Hollander, R.~van Zelm, Recipe2016: a harmonised life
+  cycle impact assessment method at midpoint and endpoint level, The
+  International Journal of Life Cycle Assessment 22~(2) (2016) 138–147.
+\newline\urlprefix\url{http://dx.doi.org/10.1007/s11367-016-1246-y}
+
+\bibitem[{{European Commission, Joint Research Centre}(2022)}]{ef31_2022}
+{European Commission, Joint Research Centre}, Environmental footprint reference
+  package 3.1: characterisation factors, Tech. rep., European Platform on Life
+  Cycle Assessment (2022).
+
+\bibitem[{{European Commission, Joint Research Centre}(2020)}]{jrc_annexc_2020}
+{European Commission, Joint Research Centre}, Annex {C} to the {PEF/OEF}
+  methods: default parameters for the circular footprint formula, version 2.1,
+  Tech. rep., European Platform on Life Cycle Assessment, may 2020 (2020).
+
+\bibitem[{{European Commission}(2024)}]{ec_battery_cf_draft2024}
+{European Commission}, Draft delegated regulation supplementing regulation
+  ({EU}) 2023/1542 by establishing the methodology for the calculation and
+  verification of the carbon footprint of electric vehicle batteries, ref.
+  Ares(2024)3131389, draft for feedback, 30 April 2024 (2024).
+
+\bibitem[{{Argonne National Laboratory}(2020)}]{greet_composition2020}
+{Argonne National Laboratory}, Vehicle material composition in the {GREET}
+  model, Technical memorandum, Argonne National Laboratory, Systems Assessment
+  Center (2020).
+
+\bibitem[{Bandara et~al.(2026)Bandara, Rathnayake, and
+  Rakocevic}]{bandara_csca_review}
+T.~Bandara, M.~Rathnayake, V.~Rakocevic, A diagnostic framework for evaluating
+  how materials carry the environmental burden shift in transition to renewable
+  energy, under review, The International Journal of Life Cycle Assessment
+  (2026).
+
+\bibitem[{{National Energy System Operator}(2025)}]{neso_fes2025}
+{National Energy System Operator}, Future energy scenarios 2025: data workbook,
+  NESO, Warwick, UK (2025).
+
+\bibitem[{Ciuta et~al.(2021)Ciuta, Garbossa, Mathieux, and
+  W{\"a}ger}]{ciuta2021}
+T.~Ciuta, E.~Garbossa, F.~Mathieux, P.~W{\"a}ger, Material composition trends
+  in vehicles: critical raw materials and other relevant metals, Tech. Rep. EUR
+  30916 EN, JRC126564, European Commission, Joint Research Centre, Luxembourg
+  (2021).
+
+\bibitem[{{International Copper Association}(2017)}]{idtechex_cu}
+{International Copper Association}, The electric vehicle market and copper
+  demand, Tech. rep., ICA, research by IDTechEx (2017).
+
+\bibitem[{{Make UK}(2025)}]{makeuk_al2025}
+{Make UK}, Aluminium recycling: securing the {UK}'s secondary aluminium supply,
+  Tech. rep., Make UK, London (2025).
+
+\bibitem[{{British Geological Survey}(2025)}]{bgs_or25050}
+{British Geological Survey}, Waste and scrap flows in the {UK}: assessing
+  copper and tungsten, Tech. Rep. OR/25/050, British Geological Survey,
+  Keyworth, Nottingham (2025).
+
+\bibitem[{{International Copper Study Group}(2025)}]{icsg_factbook2025}
+{International Copper Study Group}, The world copper factbook 2025, Tech. rep.,
+  ICSG, Lisbon (2025).
+
+\bibitem[{{International Aluminium Institute}(2021)}]{iai_mfa2021}
+{International Aluminium Institute}, Global aluminium material flow model, 2021
+  update, Tech. rep., International Aluminium Institute, London (2021).
+
+\bibitem[{{International Energy Agency}(2026)}]{iea_gcmo2026}
+{International Energy Agency}, Global critical minerals outlook 2026, Tech.
+  rep., IEA, Paris (2026).
+
+\bibitem[{{OECD}(2026)}]{oecd_traceability2026}
+{OECD}, Enhancing resilience through traceability, Tech. rep., OECD Publishing,
+  Paris (2026).
+
+\bibitem[{Bandara et~al.(2026)Bandara, Rathnayake, and
+  Rakocevic}]{bandara2026ces}
+T.~Bandara, M.~Rathnayake, V.~Rakocevic, Multi-objective optimisation of
+  renewable energy roadmaps for critical material sustainability, Cleaner
+  Environmental Systems 23 (2026) 100539.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.cesys.2026.100539}
+
+\end{thebibliography}

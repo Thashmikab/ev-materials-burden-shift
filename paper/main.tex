@@ -1,0 +1,225 @@
+\documentclass[a4paper,fleqn]{cas-dc}
+
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{multirow}
+
+\def\tsc#1{\csdef{#1}{\textsc{\lowercase{#1}}\xspace}}
+\tsc{WGM}
+
+\begin{document}
+\let\WriteBookmarks\relax
+\def\floatpagepagefraction{1}
+\def\textpagefraction{.001}
+
+\shorttitle{Material carriers of the UK electric car burden shift}
+\shortauthors{T. Bandara et al.}
+
+\title [mode = title]{Which materials carry the burden shift of UK car electrification, and how far can their supply chains reduce it by 2050?}
+
+\author[1]{Thashmika Bandara}
+\cormark[1]
+\ead{thashmika.bandara@citystgeorges.ac.uk}
+\credit{Conceptualization, Methodology, Software, Formal analysis, Writing -- original draft}
+
+\author[2]{Mahinsasa Rathnayake}
+\credit{Methodology, Validation, Writing -- review \& editing}
+
+\author[1]{Veselin Rakocevic}
+\credit{Supervision, Writing -- review \& editing}
+
+\affiliation[1]{organization={Department of Electrical and Electronic Engineering, School of Science \& Technology, City St George's, University of London},
+    city={London},
+    postcode={EC1V 0HB},
+    country={United Kingdom}}
+
+\affiliation[2]{organization={[Affiliation to be confirmed]},
+    country={}}
+
+\cortext[cor1]{Corresponding author}
+
+\begin{abstract}
+Battery electric cars lower the climate impact of road transport, but they raise several other impacts, and most of that burden shift arises in the supply chains of the materials they contain. This study asks which vehicle materials carry the burden shift when UK battery electric cars replace petrol cars, and how far technically constrained changes in those materials' supply chains can reduce it by 2050. A prospective life cycle assessment of a medium car in carculator, evaluated with ReCiPe 2016 and Environmental Footprint 3.1, is combined with Category-Specific Contribution Allocation (CSCA), a differential material indicator, a fleet cohort model driven by the 2025 Future Energy Scenarios, and lever models for copper and aluminium bounded by global secondary-supply references. The battery electric car has a higher impact than the petrol car in 13 to 15 of the categories assessed. Copper is the leading material carrier of non-cancer human toxicity, acidification and freshwater eutrophication under both methods, and nickel carries 31\% to 41\% of water use. The differential indicator confirms both results but shows that CSCA overstates the role of aluminium, which petrol cars also contain in large amounts. UK car scrap could meet less than a tenth of nickel demand before 2035. Raising recycled content to projected global limits lowers the cumulative 2024--2050 impacts of copper and aluminium in new cars by about a tenth in most categories, and for copper it closes about half of the 2050 acidification gap. Primary sourcing changes yield further gains only through preferential access to cleaner supply. The material that matters most for the burden shift is copper rather than the battery metals that dominate criticality debates.
+\end{abstract}
+
+\begin{highlights}
+\item Copper carries most of the toxicity and acidification burden shift of UK BEVs
+\item Nickel carries 31--41\% of the water use of a battery electric car
+\item A differential indicator shows that CSCA overstates aluminium's role
+\item UK car scrap can supply under a tenth of nickel demand before 2035
+\item Recycled content cuts Cu and Al impacts by about a tenth to 2050
+\end{highlights}
+
+\begin{keywords}
+Battery electric vehicles \sep Burden shifting \sep Material attribution \sep Copper \sep Prospective life cycle assessment \sep Secondary supply
+\end{keywords}
+
+\maketitle
+
+% ---------------------------------------------------------------------------
+\input{sec_introduction}
+
+% ---------------------------------------------------------------------------
+\section{Methods}\label{sec:methods}
+
+The study has two parts that share one inventory (Fig.~\ref{fig:framework}). The first part asks which materials carry the burden shift at vehicle level. The second part asks how far changes in the supply chains of the leading carriers can reduce it between 2024 and 2050, under limits set by secondary supply.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_framework.png}
+\caption{Study design. Part 1 attributes the difference between a battery electric car and a petrol car to the materials they contain. Part 2 combines a UK fleet cohort model with secondary-supply bounds and lever models for the leading material carriers. GSSE-2050 is the global secondary-supply expansion scenario defined in Section~\ref{sec:levers}.}
+\label{fig:framework}
+\end{figure*}
+
+\subsection{Vehicle life cycle assessment}\label{sec:lca}
+
+The functional unit is one vehicle-kilometre driven by a medium passenger car in the United Kingdom. A battery electric car (BEV) is compared with a petrol internal combustion engine car (ICEV) over a lifetime of 200,000\,km, with both cars modelled in carculator \cite{sacchi2022} and its bundled ecoinvent cut-off background \cite{wernet2016}, under the SSP2-NPi background scenario. The BEV uses an NMC-622 battery in 2020 and an NMC-955 battery from 2030 onwards, and it is charged with UK grid electricity. Vehicles produced in 2020, 2030, 2040 and 2050 are assessed with the prospective background of the same year. Impacts are characterised with ReCiPe 2016 midpoint (Hierarchist) \cite{huijbregts2017} and with Environmental Footprint (EF) 3.1 \cite{ef31_2022}. Results under both methods are reported because the identity of the leading material changes with the method in some categories, and that sensitivity is itself a finding.
+
+Recycling follows the cut-off approach for copper, aluminium and nickel, in line with the vehicle background, so that recycled content enters as a burden-free scrap input that carries only its processing impacts. The Circular Footprint Formula \cite{jrc_annexc_2020} is kept as a sensitivity case, with parameters taken from PEF Annex C version 2.1 for vehicle parts and from the draft EU methodology for electric vehicle batteries for battery materials \cite{ec_battery_cf_draft2024}.
+
+\subsection{Material tracing and contribution allocation}\label{sec:csca}
+
+The impact of material $m$ in category $i$, $I_{m,i}$, is traced through the inventory in two ways. In the resolved foreground, which covers the battery supply chain and the glider lightweighting step, every purchase of a material market by an activity outside that material's own group is multiplied by the cradle-to-gate impact of that market. Only activities with a positive supply are counted, so that end-of-life treatment does not offset production. Aggregated components (glider, power electronics, charger and converter) are split by mass using the Argonne GREET material compositions \cite{greet_composition2020}, and each material mass is multiplied by its ecoinvent market factor. The share of each aggregated component's impact that its materials do not explain is kept as a manufacturing residual, so that all carriers sum to the vehicle total. The electric motor and the drivetrain dataset that carculator uses for the remaining internal combustion parts are kept as separate unresolved carriers, because their GREET compositions explain more than their full impact in the toxicity categories.
+
+Category-Specific Contribution Allocation (CSCA) \cite{bandara_csca_review} is then applied. For each category, the system-level difference is
+\begin{equation}
+A_i = I_i^{\mathrm{ICEV}} - I_i^{\mathrm{BEV}},
+\label{eq:A}
+\end{equation}
+so that $A_i>0$ marks a benefit and $A_i<0$ marks a burden shift. The contribution share of material $m$ is
+\begin{equation}
+S_{m,i} = \frac{I_{m,i}}{I_i^{\mathrm{BEV}}},
+\label{eq:S}
+\end{equation}
+the signed attribution of the system difference is $C_{m,i}=A_i S_{m,i}$, and the net attributed impact is $NI_{m,i}=I_{m,i}-C_{m,i}$. The sign of $C_{m,i}$ is fixed at system level, so a material can only be a carrier of a burden shift in a category where the BEV is worse than the petrol car.
+
+\subsection{Differential material indicator}\label{sec:diffB}
+
+CSCA allocates a difference between two systems using the composition of one of them. A complementary differential indicator is therefore computed with the same tracing applied to both cars,
+\begin{equation}
+B_{m,i} = I_{m,i}^{\mathrm{BEV}} - I_{m,i}^{\mathrm{ICEV}},
+\label{eq:B}
+\end{equation}
+and expressed relative to $I_i^{\mathrm{BEV}}$ so that it shares a denominator with $S_{m,i}$. A positive $B_{m,i}$ means that the material adds burden in the BEV relative to the petrol car. The material values of $B$ do not sum to $A_i$, because non-material carriers such as fuel, electricity and exhaust emissions are not part of it. $B$ is therefore used as a robustness lens on the ranking of carriers and not as a second decomposition.
+
+\subsection{UK fleet cohort model}\label{sec:fleet}
+
+Battery electric car stocks for 2023 to 2050 are taken from the four pathways of the National Energy System Operator's Future Energy Scenarios 2025 \cite{neso_fes2025}. Annual registrations are backed out of the stock path as the stock in each year minus the surviving cars of earlier cohorts, using a Weibull survival function with a shape of 4 and a scale of 16 years. The pre-2023 BEV fleet is back-cast from 2012 at a growth rate of 45\% per year and scaled to the 2023 stock. Petrol cars, which here include plug-in hybrids, follow the same model with constant historical registrations from 1990. Under these assumptions the BEV fleet reaches 31.5 to 36.1 million cars in 2050 across the pathways, with 49 to 57 million new BEVs registered between 2024 and 2050. The implied annual additions peak at about 2.9 million cars in the mid-2030s, which is above recent UK registrations of about 2 million cars per year.
+
+\subsection{Material content and secondary supply}\label{sec:scrap}
+
+The copper, aluminium and nickel content of each car is resolved by component and model year (Table~\ref{tab:content}). Component masses come from carculator, compositions from GREET for the glider, motor and electronics, and the battery and glider-lightweighting metals from the traced inventory. Nickel is taken from the traced nickel sulfate input, which the inventory specifies as anhydrous NiSO$_4$ at 95\% to 97\% of the stoichiometric requirement of each cathode precursor. The BEV copper content outside the battery (48\,kg) matches the JRC estimate for battery electric cars \cite{ciuta2021}. The total copper content is at the upper end of industry estimates \cite{idtechex_cu}, mainly because of battery foil, and the aluminium content is high because carculator adds aluminium to the glider for lightweighting. That lightweighting is kept in the main case for consistency with the vehicle LCA, and a case without it is reported as a sensitivity.
+
+\begin{table}[t]
+\caption{Copper, aluminium and nickel content per car (kg), 2020 and 2050 model years.}
+\label{tab:content}
+\centering
+\small
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Car & Metal & 2020 & 2050 \\
+\midrule
+\multirow{3}{*}{BEV} & Copper & 93 & 97 \\
+ & Aluminium & 384 & 373 \\
+ & Nickel & 40 & 43 \\
+\midrule
+\multirow{2}{*}{Petrol} & Copper & 34 & 36 \\
+ & Aluminium & 276 & 275 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Metal recovered from retired cars in year $t$ is the sum over cohorts of retirements, content and the recycling output rate $R_2$ of each component. $R_2$ values come from PEF Annex C version 2.1 \cite{jrc_annexc_2020}, with 0.90 for automotive aluminium, 0.95 for copper in cables, and 0.80 for copper in electronic and mechanical applications. Battery values follow the draft EU battery methodology \cite{ec_battery_cf_draft2024}, with 0.9 for copper and nickel and 0.9 for aluminium in the pack, and zero for aluminium in the cells. Recovered metal is compared with the metal in all new cars of the same year. This ratio is a closed-market upper bound, because it assumes that all metal recovered from UK cars returns to UK car production. A UK-retention case reflects current conditions, in which about half of UK aluminium scrap is exported \cite{makeuk_al2025} and the UK has no secondary copper refinery \cite{bgs_or25050}.
+
+\subsection{Supply-chain levers}\label{sec:levers}
+
+Because UK car makers buy metal on global markets, the recycled-content lever is bounded by global market references rather than by the UK scrap loop, and the UK loop is reported as a separate circularity indicator. The reference recycled share is 0.17 for copper, the secondary share of refined copper output in 2024 \cite{icsg_factbook2025}, and 0.34 for aluminium \cite{iai_mfa2021}. A global secondary-supply expansion scenario, GSSE-2050, raises these linearly to 0.41 for copper \cite{iea_gcmo2026} and 0.50 for aluminium \cite{iai_mfa2021} by 2050. No defensible global reference exists yet for recycled battery-grade nickel sulfate, since the 26\% secondary share of all nickel in 2023 \cite{oecd_traceability2026} is dominated by stainless steel, so nickel is left out of the lever models.
+
+For material $m$ in year $t$, the cradle-to-gate factor per kilogram under lever case $k$ is
+\begin{multline}
+EF_{m,k}(t) = r_k(t)\,EF_m^{\mathrm{sec}}(t) \\
++ \left[1-r_k(t)\right]\sum_j w_{j,k}(t)\,EF_{m,j}^{\mathrm{prim}}(t),
+\label{eq:lever}
+\end{multline}
+where $r_k$ is the recycled share and $w_{j,k}$ is the share of primary metal from region $j$. In the reference case, $r$ is the global reference and $w$ is the world production-share mix. Lever L1 raises $r$ along GSSE-2050. Lever L2 fills the regions with the lowest climate change factor first, each up to $k$ times its world production share, with $k=2$ as the central case. With $k=1$ the mix equals the reference, so any gain from L2 requires preferential access to cleaner supply. Aluminium factors are taken from the cut-off background for primary ingot in the EU27 and EFTA and in the rest of the world and for secondary wrought and cast alloy, for each background year. Copper factors are taken provisionally from the authors' earlier copper model \cite{bandara2026ces}, which uses ecoinvent with the allocation at the point of substitution and ReCiPe only, and they will be replaced by cut-off factors. Each lever is expressed as a ratio to the reference factor and applied to the vehicle-level material impacts, so that the ecoinvent market baseline of the vehicle LCA is kept. Effects are reported as the change in cumulative 2024--2050 cradle-to-gate impacts of the metal in new BEVs and as the change in the 2050 BEV material impact relative to the burden-shift gap $|A_i|$.
+
+% ---------------------------------------------------------------------------
+\section{Results}\label{sec:results}
+
+\subsection{System-level burden shift}
+
+The BEV has a lower climate change impact than the petrol car in every year, at 38\% of the petrol car's impact in 2030 under both methods. It has a higher impact in 13 of 20 ReCiPe categories and in 14 to 15 of 25 EF categories. In 2030 the largest relative increases are in ionising radiation (4.4 times the petrol car under ReCiPe), metals and minerals scarcity (2.4 times), water use (2.2 times), non-cancer human toxicity (2.1 times) and freshwater eutrophication (2.0 times). Acidification and particulate matter are only slightly higher for the BEV, by 11\% and 15\% under ReCiPe. Particulate matter becomes a benefit under EF from 2030.
+
+\subsection{Material carriers of the burden shift}
+
+Copper is the leading material carrier of the burden shift under both methods (Fig.~\ref{fig:carriers}). It accounts for 24\% of the BEV's non-cancer human toxicity under ReCiPe and 32\% under EF in 2030, and for 17\% to 21\% of acidification, freshwater eutrophication and particulate matter under ReCiPe. Its share of freshwater ecotoxicity is 20\% under ReCiPe and 10\% under EF, so the carrier is the same but the size depends on the method. Nickel carries 38\% of the BEV's water use in 2030, and this share rises from 31\% in 2020 to 41\% in 2050 as the battery moves to high-nickel chemistry. The role of aluminium depends on the method. It leads cancer human toxicity under ReCiPe (28\%) and metals and minerals scarcity under EF (30\%), while copper leads cancer toxicity under EF. Lithium never accounts for more than 5\% of any category, and cobalt stays below 2\% once the battery moves to NMC-955.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_carriers.png}
+\caption{CSCA contribution shares $S_m$ of six materials in the categories where the 2030 BEV has a higher impact than the petrol car, under (a) ReCiPe 2016 and (b) EF 3.1. Columns are ordered by the copper share. Shares of non-material carriers (charging electricity, road, tyre and brake wear, manufacturing residuals) are not shown, so columns do not sum to 100\%. EF organic and inorganic toxicity subcategories are omitted for readability.}
+\label{fig:carriers}
+\end{figure*}
+
+Non-material carriers remain important. Charging electricity accounts for 13\% to 17\% of the toxicity categories and about 70\% of ionising radiation, road infrastructure accounts for 64\% of land use, and tyre and brake wear account for 43\% of terrestrial ecotoxicity.
+
+\subsection{Robustness to the allocation convention}
+
+The differential indicator confirms the two headline carriers in every year (Fig.~\ref{fig:diffB}). Copper remains the leading material in non-cancer human toxicity, with $B$ equal to 14\% to 17\% of the BEV impact under ReCiPe and 20\% to 23\% under EF, against CSCA shares of 24\% to 25\% and 32\% to 34\%. Nickel remains the leading material in water use, and its $B$ is almost equal to its CSCA share because the petrol car contains no traced nickel. Aluminium changes most. Its share of EF metals and minerals scarcity falls from 26.5\% under CSCA to 6.4\% under $B$ in 2020, and its share of ReCiPe cancer toxicity falls from 27.2\% to 10.3\%, because the petrol car also carries a large amount of aluminium. The two indicators name the same leading material in 15 of 20 ReCiPe categories and 18 of 25 EF categories in 2020, and in 12 to 13 of 20 and 12 of 25 categories from 2030 onwards. Most disagreements occur in categories where no material accounts for more than about 6\% of the impact, or in benefit categories. Steel has a negative $B$ in every category because the BEV contains less steel than the petrol car.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_diffB.png}
+\caption{Differential indicator $B_m$ against CSCA share $S_m$ for copper, aluminium and nickel in the 2030 burden-shift categories, under (a) ReCiPe 2016 and (b) EF 3.1. Both are expressed as a share of the BEV impact. Points below the dashed line are materials whose CSCA share exceeds their differential contribution, because the petrol car also contains them.}
+\label{fig:diffB}
+\end{figure*}
+
+\subsection{Secondary supply from the UK fleet}
+
+Secondary supply from UK car retirements lags demand for all three metals until the 2040s (Fig.~\ref{fig:scrap}). In the Holistic Transition pathway, metal recovered from retired cars equals 37\% of the copper, 68\% of the aluminium and 2\% of the nickel in new cars in 2030, under the closed-market upper bound. The ratios fall to 29\%, 52\% and 7\% in 2035, when registrations peak, and rise to 50\%, 70\% and 30\% in 2040. Until the mid-2030s almost all recovered copper and aluminium comes from retiring petrol cars, and by 2050 almost all comes from retiring BEVs. After about 2045 recovered metal exceeds the needs of new cars in three pathways, and the surplus must find other uses or be exported. The Falling Behind pathway stays below this level, at 75\% for copper, 81\% for aluminium and 70\% for nickel in 2050. Under current UK retention the aluminium ratio is about half the closed-market value, and the copper loop is closed only if copper is refined abroad. Changing the Weibull scale to 14 or 18 years, or the motor copper recycling rate to 0.95, changes these ratios by at most about 0.07 to 2040.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_scrap.png}
+\caption{Metal recovered from UK car retirements as a share of the metal in all new UK cars of the same year, for (a) copper, (b) aluminium and (c) nickel. Solid lines are the closed-market upper bound for the Holistic Transition and Falling Behind pathways. The dashed line applies current UK retention (aluminium) or the absence of UK secondary copper refining (copper, zero). Black dotted lines show the global secondary-share reference and the GSSE-2050 bound used for the recycled-content lever. No UK retention case or global reference is available for battery-grade nickel.}
+\label{fig:scrap}
+\end{figure*}
+
+\subsection{Supply-chain levers}
+
+Raising recycled content along GSSE-2050 (lever L1) lowers the cumulative 2024--2050 cradle-to-gate impacts of the copper in new BEVs by 11\% to 15\% in every ReCiPe category, and those of aluminium by 10\% to 13\% in most categories (Fig.~\ref{fig:levers}a). The copper results are provisional because they rest on placeholder factors. Recycled aluminium raises ReCiPe freshwater ecotoxicity by 22\%, while EF freshwater ecotoxicity falls by 2\%. Against the 2050 burden-shift gap, recycled copper closes 56\% of acidification, 35\% of particulate matter, 12\% of non-cancer human toxicity and 11\% of freshwater ecotoxicity (Fig.~\ref{fig:levers}b). Recycled aluminium closes 43\% of the ReCiPe cancer toxicity gap and 18\% of the acidification gap under ReCiPe (32\% under EF). The climate benefit of the BEV grows by only about 2\% of its impact.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_levers.png}
+\caption{Effect of the supply-chain levers under ReCiPe 2016. (a) Change in the cumulative 2024--2050 cradle-to-gate impact of copper and aluminium in new BEVs in the Holistic Transition pathway, relative to the reference supply. (b) Change in the 2050 BEV material impact as a share of the burden-shift gap $|A_i|$, where negative values close the gap. L1 raises recycled content along GSSE-2050. L2 fills the lowest-climate primary regions up to twice their world production share. Copper results are provisional.}
+\label{fig:levers}
+\end{figure*}
+
+Primary sourcing (L2) matters only for copper. Aluminium from the EU27 and EFTA is 4.4\% of world primary output and loses its climate advantage over the rest of the world in the late 2030s as backgrounds decarbonise, so preferential sourcing changes aluminium impacts by about 1\% at most and raises EF cancer toxicity and water use. For copper at twice the world share, cumulative acidification falls by 19\%, non-cancer toxicity by 21\%, freshwater ecotoxicity by 26\%, particulate matter by 21\% and climate change by 9\%, while land use rises by 25\%. Combined with recycled content, it closes about 86\% of the 2050 acidification gap and 55\% of the particulate matter gap.
+
+% ---------------------------------------------------------------------------
+\input{sec_discussion}
+
+% ---------------------------------------------------------------------------
+\section{Conclusions}\label{sec:conclusions}
+
+The burden shift of UK car electrification is carried mainly by copper and, for water, by nickel. Copper leads non-cancer human toxicity, acidification and freshwater eutrophication under both ReCiPe 2016 and EF 3.1, and a differential indicator confirms that this result does not depend on the allocation convention. The same check shows that a contribution share overstates the role of aluminium, which petrol cars also contain. Lithium and cobalt, which dominate debates on battery criticality, carry little of the environmental burden shift.
+
+Supply-chain changes can reduce but not remove the burden shift. Recycled content raised to projected global limits lowers the impacts of copper and aluminium in new cars by about a tenth in most categories by 2050 and closes about half of the copper-related acidification gap. Primary sourcing adds more for copper, but at global scale it moves cleaner supply between buyers rather than creating it. UK car scrap cannot support much recycled nickel before the late 2030s, and without domestic refining the UK copper loop runs through other countries. These results point to copper recycling and refining capacity, and to a product-specific evidence base for recycled battery-grade nickel, as the priorities for limiting the burden shift of UK electrification. The copper lever results will be updated with cut-off factors, and a constrained multi-objective optimisation of the lever mix over time is the next step.
+
+% ---------------------------------------------------------------------------
+\section*{Data availability}
+The models, input data and results are available in the project repository [repository link to be added on publication].
+
+\section*{Declaration of competing interest}
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+\section*{Declaration of generative AI and AI-assisted technologies in the writing process}
+During the preparation of this work the authors used Claude (Anthropic) and ChatGPT (OpenAI) to support model development, literature checks and drafting. After using these tools, the authors reviewed and edited the content as needed and take full responsibility for the content of the publication.
+
+\bibliographystyle{elsarticle-num-names}
+\bibliography{cas-refs}
+
+\end{document}

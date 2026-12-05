@@ -997,3 +997,35 @@ Note: EF PM lever shows -44% only because the EF PM net is near zero
 Open for ChatGPT round 14: check the new Methods 2.7 and Results 3.5-3.6
 wording; graphite carries 39% of net acidification as production
 difference, which deserves a sentence in the discussion.
+
+## Round 14 — ChatGPT review of fleet sections and graphite (2026-12-05)
+
+ChatGPT: accept dynamic accounting; change the window wording (cohorts
+registered late cannot retire by 2050); verify the toxicity unit; add
+graphite to the attribution results (Fig 3 and, with its own CSCA values,
+Fig 2; text; abstract); no graphite lever in this paper, state it as a
+limitation; check the graphite dataset before naming a route; report
+graphite separately in the signed acidification split; wording fixes for
+the 2043 crossover, the 27% copper quantity and the EF lever scope.
+
+Resolved (Claude):
+- Window: wording replaced. EoL is truncated at 2050; about 39% of BEVs
+  registered 2024-2050 (Holistic Transition) retire by 2050.
+- Toxicity unit checked: 3.29 Gt 1,4-DCB-eq is correct (raw 3.29e12 kg).
+  BEV production about 107 t 1,4-DCB per car (2030), petrol 51 t. The
+  "3.3 Mt" in my earlier summary to ChatGPT was a slip in my notes.
+- Graphite dataset: the "Graphite" group is the market for anode, graphite
+  / silicon-coated graphite, for Li-ion battery. In carculator this is an
+  aggregated dataset with no resolved inputs (about 15 kg CO2e and 0.23 kg
+  SO2-eq per kg). Copper collector foil is a separate cell input (counted as
+  copper). Route (natural vs synthetic) not stated, so none claimed.
+- Graphite added to Fig 2 (CSCA: 6-8% of acid, tox, PM, FW ecotox, FW
+  eutroph under ReCiPe, 10% of tox under EF) and Fig 3 (B = S, since the
+  petrol car has almost none: 8.4% acid, 7.4% tox, 7.1% PM ReCiPe 2030).
+  Graphite gets its own band in Fig 6a.
+- Acid split: Cu 62, graphite 39, Ni 17, Al 9, other materials 4, other
+  production + EoL 60, use -90 (signed, % of net).
+- Text: abstract, Results 3.2/3.3/3.5/3.6, discussion 4.1 and a graphite
+  limitation paragraph in 4.2, conclusions ("copper, graphite and nickel,
+  with different roles"). Framing per ChatGPT: copper central to the
+  levers, graphite an attribution finding and a lever gap, nickel for water.

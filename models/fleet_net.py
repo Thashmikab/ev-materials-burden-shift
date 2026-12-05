@@ -1,14 +1,17 @@
 """Time-resolved fleet net impact of UK car electrification (D15).
 
 For FES pathway p, calendar year t (2024-2050) and impact category i:
-    Net_i(t) = N(t) [P_i^BEV(t) - P_i^ICE(t)]  +  V(t) [U_i^BEV(t) - U_i^ICE(t)]
+    Net_i(t) = N(t) [P_i^BEV(t) - P_i^ICE(t)] + V(t) [U_i^BEV(t) - U_i^ICE(t)]
+               + R(t) [E_i^BEV(t) - E_i^ICE(t)]
 N(t)  new BEVs registered in year t (fleet cohort model, FES 2025)
-V(t)  BEV vehicle-km driven in year t
+V(t)  vehicle-km driven in year t by BEVs registered from 2024 (cohort-consistent
+      window: cars registered before 2024 are outside it, for production and use)
+R(t)  of those cars, the number retired in year t; E end of life per car
 P     production impact per car of model year t (booked in the production year)
 U     use-phase impact per km in calendar year t (energy chain, exhaust, road,
-      maintenance, end of life)
-The counterfactual is the same number of new cars and the same vehicle-km by
-petrol cars, so Net > 0 is a burden shift and Net < 0 a benefit.
+      maintenance)
+The counterfactual is a one-for-one replacement: the same number of new cars,
+the same vehicle-km and the same retirements by petrol cars, at reference supply, so Net > 0 is a burden shift and Net < 0 a benefit.
 
 The production term is split into material carriers with the differential
 indicator, N(t)[P_m^BEV - P_m^ICE], plus "other production". The split sums
@@ -45,16 +48,16 @@ def survival(a):
     return np.exp(-(np.maximum(a, 0) / LAM) ** K)
 
 
-def vkm(fleet_p, profile="constant"):
-    """BEV vehicle-km per calendar year from cohorts (back-cast as in fleet.py)."""
+def vkm_and_retirements(fleet_p, profile="constant", first=2024):
+    """Vehicle-km and retirements per calendar year of the cohorts registered from
+    `first` onwards (cohort-consistent window: the same cars' production, use and
+    end of life)."""
     years = fleet_p.year.values
-    stock = fleet_p.bev_stock.values
-    hist = np.arange(2012, years[0]); shape = 1.45 ** (hist - 2012)
-    scale = stock[0] / sum(s * survival(years[0] - h) for h, s in zip(hist, shape))
-    coh = dict(zip(hist, shape * scale))
-    coh.update(dict(zip(years[1:], fleet_p.new_bev.values[1:])))
+    coh = {c: n for c, n in zip(years, fleet_p.new_bev.values) if c >= first}
     km = (lambda a: 12000.0) if profile == "constant" else (lambda a: 15000.0 * np.exp(-0.05 * a))
-    return pd.Series({t: sum(n * survival(t - c) * km(t - c) for c, n in coh.items() if c <= t) for t in years})
+    V = pd.Series({t: sum(n * survival(t - c) * km(t - c) for c, n in coh.items() if c <= t) for t in years})
+    Rt = pd.Series({t: sum(n * (survival(t - 1 - c) - survival(t - c)) for c, n in coh.items() if c < t) for t in years})
+    return V, Rt
 
 
 def run(method, profile="constant", both=False):
@@ -70,7 +73,7 @@ def run(method, profile="constant", both=False):
     LR = {(r.material, r.year, r.category, r.case): r.ratio_to_REF for r in lr.itertuples()}
     for p, fp in fl.groupby("pathway"):
         fp = fp.sort_values("year")
-        V = vkm(fp, profile)
+        V, Rt = vkm_and_retirements(fp, profile)
         N = fp.set_index("year").new_bev
         for t in YEARS:
             for case in cases:
@@ -93,6 +96,7 @@ def run(method, profile="constant", both=False):
                         comp[m] = N[t] * (b - i)
                     comp["Other production"] = N[t] * ((prodB - prodI) - msum)
                     comp["Use phase"] = use
+                    comp["End of life"] = Rt[t] * (F[("BEV", "eol")].loc[t, cat] - F[("ICEV-p", "eol")].loc[t, cat])
                     for k, v in comp.items():
                         out.append((p, t, case, cat, k, v))
     df = pd.DataFrame(out, columns=["pathway", "year", "case", "category", "component", "value"])

@@ -1,53 +1,78 @@
 method,year,powertrain,block,category,value
-ef,2020,BEV,production,acidification,168.78041640705143
+ef,2020,BEV,production,acidification,165.7546681666899
+ef,2020,BEV,eol,acidification,3.0257482403615445
 ef,2020,BEV,use,acidification,0.00033789024425259827
-ef,2020,BEV,production,climate change,18002.34125750383
+ef,2020,BEV,production,climate change,17594.21982901987
+ef,2020,BEV,eol,climate change,408.1214284839635
 ef,2020,BEV,use,climate change,0.07866590133609991
-ef,2020,BEV,production,climate change: biogenic,67.54680615399455
+ef,2020,BEV,production,climate change: biogenic,46.71296666781612
+ef,2020,BEV,eol,climate change: biogenic,20.833839486178437
 ef,2020,BEV,use,climate change: biogenic,4.597653271948607e-05
-ef,2020,BEV,production,climate change: fossil,17894.800015456265
+ef,2020,BEV,production,climate change: fossil,17508.507622198194
+ef,2020,BEV,eol,climate change: fossil,386.29239325807043
 ef,2020,BEV,use,climate change: fossil,0.07851259865555735
-ef,2020,BEV,production,climate change: land use and land use change,39.994435893570525
+ef,2020,BEV,production,climate change: land use and land use change,38.99924015385686
+ef,2020,BEV,eol,climate change: land use and land use change,0.9951957397136617
 ef,2020,BEV,use,climate change: land use and land use change,0.00010732614782306762
-ef,2020,BEV,production,ecotoxicity: freshwater,290015.66244522255
+ef,2020,BEV,production,ecotoxicity: freshwater,285062.1807528391
+ef,2020,BEV,eol,ecotoxicity: freshwater,4953.48169238345
 ef,2020,BEV,use,ecotoxicity: freshwater,0.9117878412564357
-ef,2020,BEV,production,"ecotoxicity: freshwater, inorganics ",274310.0235676371
+ef,2020,BEV,production,"ecotoxicity: freshwater, inorganics ",269421.3391711578
+ef,2020,BEV,eol,"ecotoxicity: freshwater, inorganics ",4888.68439647925
 ef,2020,BEV,use,"ecotoxicity: freshwater, inorganics ",0.89495796917702
-ef,2020,BEV,production,"ecotoxicity: freshwater, organics ",15705.63887758566
+ef,2020,BEV,production,"ecotoxicity: freshwater, organics ",15640.841581681572
+ef,2020,BEV,eol,"ecotoxicity: freshwater, organics ",64.79729590408738
 ef,2020,BEV,use,"ecotoxicity: freshwater, organics ",0.016829872079416178
-ef,2020,BEV,production,energy resources: non-renewable,223382.91262775855
+ef,2020,BEV,production,energy resources: non-renewable,218849.26351475914
+ef,2020,BEV,eol,energy resources: non-renewable,4533.64911299942
 ef,2020,BEV,use,energy resources: non-renewable,1.670347182692459
-ef,2020,BEV,production,eutrophication: freshwater,14.810386969659087
+ef,2020,BEV,production,eutrophication: freshwater,14.596671036326338
+ef,2020,BEV,eol,eutrophication: freshwater,0.21371593333274838
 ef,2020,BEV,use,eutrophication: freshwater,3.381284981022536e-05
-ef,2020,BEV,production,eutrophication: marine,19.143666926182284
+ef,2020,BEV,production,eutrophication: marine,18.708411844415913
+ef,2020,BEV,eol,eutrophication: marine,0.43525508176636973
 ef,2020,BEV,use,eutrophication: marine,7.277641383940438e-05
-ef,2020,BEV,production,eutrophication: terrestrial,209.18204281174746
+ef,2020,BEV,production,eutrophication: terrestrial,205.65918147711295
+ef,2020,BEV,eol,eutrophication: terrestrial,3.5228613346345066
 ef,2020,BEV,use,eutrophication: terrestrial,0.0007190777702543183
-ef,2020,BEV,production,human toxicity: carcinogenic,2.7444819694331024e-05
+ef,2020,BEV,production,human toxicity: carcinogenic,2.1544852592673178e-05
+ef,2020,BEV,eol,human toxicity: carcinogenic,5.899967101657846e-06
 ef,2020,BEV,use,human toxicity: carcinogenic,2.2069844645105566e-11
-ef,2020,BEV,production,"human toxicity: carcinogenic, inorganics ",1.1147451148774404e-05
+ef,2020,BEV,production,"human toxicity: carcinogenic, inorganics ",1.106586434000562e-05
+ef,2020,BEV,eol,"human toxicity: carcinogenic, inorganics ",8.158680876878394e-08
 ef,2020,BEV,use,"human toxicity: carcinogenic, inorganics ",1.5087235902845482e-11
-ef,2020,BEV,production,"human toxicity: carcinogenic, organics ",1.6297368545556615e-05
+ef,2020,BEV,production,"human toxicity: carcinogenic, organics ",1.0478988252667553e-05
+ef,2020,BEV,eol,"human toxicity: carcinogenic, organics ",5.818380292889063e-06
 ef,2020,BEV,use,"human toxicity: carcinogenic, organics ",6.982608742260084e-12
-ef,2020,BEV,production,human toxicity: non-carcinogenic,0.0010081771504637132
+ef,2020,BEV,production,human toxicity: non-carcinogenic,0.0010012177517007572
+ef,2020,BEV,eol,human toxicity: non-carcinogenic,6.959398762955965e-06
 ef,2020,BEV,use,human toxicity: non-carcinogenic,1.5471450240215835e-09
-ef,2020,BEV,production,"human toxicity: non-carcinogenic, inorganics ",0.0009552880247281449
+ef,2020,BEV,production,"human toxicity: non-carcinogenic, inorganics ",0.0009486362314655579
+ef,2020,BEV,eol,"human toxicity: non-carcinogenic, inorganics ",6.651793262586965e-06
 ef,2020,BEV,use,"human toxicity: non-carcinogenic, inorganics ",1.47671519029983e-09
-ef,2020,BEV,production,"human toxicity: non-carcinogenic, organics ",5.288912573556844e-05
+ef,2020,BEV,production,"human toxicity: non-carcinogenic, organics ",5.258152023519954e-05
+ef,2020,BEV,eol,"human toxicity: non-carcinogenic, organics ",3.076055003688999e-07
 ef,2020,BEV,use,"human toxicity: non-carcinogenic, organics ",7.042983372175208e-11
-ef,2020,BEV,production,ionising radiation: human health,1514.8765274872537
+ef,2020,BEV,production,ionising radiation: human health,1470.332175837913
+ef,2020,BEV,eol,ionising radiation: human health,44.54435164934082
 ef,2020,BEV,use,ionising radiation: human health,0.030433935040578338
-ef,2020,BEV,production,land use,92270.60965725042
+ef,2020,BEV,production,land use,90802.20925150598
+ef,2020,BEV,eol,land use,1468.4004057444406
 ef,2020,BEV,use,land use,1.5239059390583511
-ef,2020,BEV,production,material resources: metals/minerals,1.701837539346476
+ef,2020,BEV,production,material resources: metals/minerals,1.6968232290437835
+ef,2020,BEV,eol,material resources: metals/minerals,0.005014310302692435
 ef,2020,BEV,use,material resources: metals/minerals,9.86423691685303e-07
-ef,2020,BEV,production,ozone depletion,0.0004159333150211405
+ef,2020,BEV,production,ozone depletion,0.00040355761701990915
+ef,2020,BEV,eol,ozone depletion,1.2375698001231364e-05
 ef,2020,BEV,use,ozone depletion,8.030180470494e-09
-ef,2020,BEV,production,particulate matter formation,0.0014770529846434494
+ef,2020,BEV,production,particulate matter formation,0.0014359757030380314
+ef,2020,BEV,eol,particulate matter formation,4.107728160541799e-05
 ef,2020,BEV,use,particulate matter formation,6.9259949966517684e-09
-ef,2020,BEV,production,photochemical oxidant formation: human health,73.86007517859387
+ef,2020,BEV,production,photochemical oxidant formation: human health,72.72846256768415
+ef,2020,BEV,eol,photochemical oxidant formation: human health,1.1316126109097324
 ef,2020,BEV,use,photochemical oxidant formation: human health,0.00029984914178162527
-ef,2020,BEV,production,water use,11900.884274552496
+ef,2020,BEV,production,water use,11696.667224664154
+ef,2020,BEV,eol,water use,204.21704988834153
 ef,2020,BEV,use,water use,0.02592931214282756
 ef,2020,BEV,Steel,acidification,4.199771435511965
 ef,2020,BEV,Steel,climate change,1085.931323928686
@@ -250,54 +275,79 @@ ef,2020,BEV,Graphite,particulate matter formation,9.871078984129397e-05
 ef,2020,BEV,Graphite,photochemical oxidant formation: human health,5.02124125787651
 ef,2020,BEV,Graphite,water use,287.29582518191717
 ef,2020,ICEV-p,production,acidification,66.37828621057457
+ef,2020,ICEV-p,eol,acidification,0.0
 ef,2020,ICEV-p,use,acidification,0.0006188231568274172
 ef,2020,ICEV-p,production,climate change,11317.159171109191
+ef,2020,ICEV-p,eol,climate change,0.0
 ef,2020,ICEV-p,use,climate change,0.2597200276759472
 ef,2020,ICEV-p,production,climate change: biogenic,21.061099346349305
+ef,2020,ICEV-p,eol,climate change: biogenic,0.0
 ef,2020,ICEV-p,use,climate change: biogenic,4.0506237862796525e-05
 ef,2020,ICEV-p,production,climate change: fossil,11274.482303284729
+ef,2020,ICEV-p,eol,climate change: fossil,0.0
 ef,2020,ICEV-p,use,climate change: fossil,0.2595679876349977
 ef,2020,ICEV-p,production,climate change: land use and land use change,21.615768478110372
+ef,2020,ICEV-p,eol,climate change: land use and land use change,0.0
 ef,2020,ICEV-p,use,climate change: land use and land use change,0.00011153380308685692
 ef,2020,ICEV-p,production,ecotoxicity: freshwater,151752.69296422863
+ef,2020,ICEV-p,eol,ecotoxicity: freshwater,0.0
 ef,2020,ICEV-p,use,ecotoxicity: freshwater,0.9314173332547346
 ef,2020,ICEV-p,production,"ecotoxicity: freshwater, inorganics ",117381.911694984
+ef,2020,ICEV-p,eol,"ecotoxicity: freshwater, inorganics ",0.0
 ef,2020,ICEV-p,use,"ecotoxicity: freshwater, inorganics ",0.8963893065088512
 ef,2020,ICEV-p,production,"ecotoxicity: freshwater, organics ",34370.781269244646
+ef,2020,ICEV-p,eol,"ecotoxicity: freshwater, organics ",0.0
 ef,2020,ICEV-p,use,"ecotoxicity: freshwater, organics ",0.035028026745882374
 ef,2020,ICEV-p,production,energy resources: non-renewable,136431.04048834377
+ef,2020,ICEV-p,eol,energy resources: non-renewable,0.0
 ef,2020,ICEV-p,use,energy resources: non-renewable,3.456036796216637
 ef,2020,ICEV-p,production,eutrophication: freshwater,6.7960317371668975
+ef,2020,ICEV-p,eol,eutrophication: freshwater,0.0
 ef,2020,ICEV-p,use,eutrophication: freshwater,2.003870108070434e-05
 ef,2020,ICEV-p,production,eutrophication: marine,10.727472326704232
+ef,2020,ICEV-p,eol,eutrophication: marine,0.0
 ef,2020,ICEV-p,use,eutrophication: marine,0.00011972208121472717
 ef,2020,ICEV-p,production,eutrophication: terrestrial,107.34870406287344
+ef,2020,ICEV-p,eol,eutrophication: terrestrial,0.0
 ef,2020,ICEV-p,use,eutrophication: terrestrial,0.0016350500563531165
 ef,2020,ICEV-p,production,human toxicity: carcinogenic,1.1080631759971408e-05
+ef,2020,ICEV-p,eol,human toxicity: carcinogenic,0.0
 ef,2020,ICEV-p,use,human toxicity: carcinogenic,6.634222985903755e-11
 ef,2020,ICEV-p,production,"human toxicity: carcinogenic, inorganics ",3.4263033681930584e-06
+ef,2020,ICEV-p,eol,"human toxicity: carcinogenic, inorganics ",0.0
 ef,2020,ICEV-p,use,"human toxicity: carcinogenic, inorganics ",1.2585899174060375e-11
 ef,2020,ICEV-p,production,"human toxicity: carcinogenic, organics ",7.654328391778351e-06
+ef,2020,ICEV-p,eol,"human toxicity: carcinogenic, organics ",0.0
 ef,2020,ICEV-p,use,"human toxicity: carcinogenic, organics ",5.3756330684977206e-11
 ef,2020,ICEV-p,production,human toxicity: non-carcinogenic,0.0002894105779272148
+ef,2020,ICEV-p,eol,human toxicity: non-carcinogenic,0.0
 ef,2020,ICEV-p,use,human toxicity: non-carcinogenic,1.2669946842292373e-09
 ef,2020,ICEV-p,production,"human toxicity: non-carcinogenic, inorganics ",0.00027509980502324376
+ef,2020,ICEV-p,eol,"human toxicity: non-carcinogenic, inorganics ",0.0
 ef,2020,ICEV-p,use,"human toxicity: non-carcinogenic, inorganics ",9.340858416382102e-10
 ef,2020,ICEV-p,production,"human toxicity: non-carcinogenic, organics ",1.4310772903971051e-05
+ef,2020,ICEV-p,eol,"human toxicity: non-carcinogenic, organics ",0.0
 ef,2020,ICEV-p,use,"human toxicity: non-carcinogenic, organics ",3.329088425910247e-10
 ef,2020,ICEV-p,production,ionising radiation: human health,763.455451704872
+ef,2020,ICEV-p,eol,ionising radiation: human health,0.0
 ef,2020,ICEV-p,use,ionising radiation: human health,0.006008059843863147
 ef,2020,ICEV-p,production,land use,44141.24464857231
+ef,2020,ICEV-p,eol,land use,0.0
 ef,2020,ICEV-p,use,land use,1.5320590780198153
 ef,2020,ICEV-p,production,material resources: metals/minerals,0.8000787250607122
+ef,2020,ICEV-p,eol,material resources: metals/minerals,0.0
 ef,2020,ICEV-p,use,material resources: metals/minerals,8.729536410866326e-07
 ef,2020,ICEV-p,production,ozone depletion,0.00022044193883325526
+ef,2020,ICEV-p,eol,ozone depletion,0.0
 ef,2020,ICEV-p,use,ozone depletion,1.154527412914666e-08
 ef,2020,ICEV-p,production,particulate matter formation,0.0007786113891113898
+ef,2020,ICEV-p,eol,particulate matter formation,0.0
 ef,2020,ICEV-p,use,particulate matter formation,1.025937253142859e-08
 ef,2020,ICEV-p,production,photochemical oxidant formation: human health,44.4089495572348
+ef,2020,ICEV-p,eol,photochemical oxidant formation: human health,0.0
 ef,2020,ICEV-p,use,photochemical oxidant formation: human health,0.0008779056619210134
 ef,2020,ICEV-p,production,water use,4075.1134220843464
+ef,2020,ICEV-p,eol,water use,0.0
 ef,2020,ICEV-p,use,water use,0.018684244927908142
 ef,2020,ICEV-p,Steel,acidification,4.965368725689904
 ef,2020,ICEV-p,Steel,climate change,1278.0224092717406
@@ -499,55 +549,80 @@ ef,2020,ICEV-p,Graphite,ozone depletion,0.0
 ef,2020,ICEV-p,Graphite,particulate matter formation,0.0
 ef,2020,ICEV-p,Graphite,photochemical oxidant formation: human health,0.0
 ef,2020,ICEV-p,Graphite,water use,0.0
-ef,2030,BEV,production,acidification,120.9326676324189
+ef,2030,BEV,production,acidification,118.70105271033871
+ef,2030,BEV,eol,acidification,2.231614922080178
 ef,2030,BEV,use,acidification,0.00022397198215548487
-ef,2030,BEV,production,climate change,12300.866223288223
+ef,2030,BEV,production,climate change,12014.752675136062
+ef,2030,BEV,eol,climate change,286.1135481521616
 ef,2030,BEV,use,climate change,0.03988753291895786
-ef,2030,BEV,production,climate change: biogenic,60.578314513432126
+ef,2030,BEV,production,climate change: biogenic,39.81807105313633
+ef,2030,BEV,eol,climate change: biogenic,20.760243460295797
 ef,2030,BEV,use,climate change: biogenic,4.313735152290519e-05
-ef,2030,BEV,production,climate change: fossil,12207.186362001663
+ef,2030,BEV,production,climate change: fossil,11942.684978114861
+ef,2030,BEV,eol,climate change: fossil,264.501383886802
 ef,2030,BEV,use,climate change: fossil,0.03976142426920424
-ef,2030,BEV,production,climate change: land use and land use change,33.10154677313035
+ef,2030,BEV,production,climate change: land use and land use change,32.249625968066574
+ef,2030,BEV,eol,climate change: land use and land use change,0.8519208050637804
 ef,2030,BEV,use,climate change: land use and land use change,8.297129823077015e-05
-ef,2030,BEV,production,ecotoxicity: freshwater,240866.75380092417
+ef,2030,BEV,production,ecotoxicity: freshwater,236178.66946716956
+ef,2030,BEV,eol,ecotoxicity: freshwater,4688.084333754617
 ef,2030,BEV,use,ecotoxicity: freshwater,0.8649201975599186
-ef,2030,BEV,production,"ecotoxicity: freshwater, inorganics ",226478.9035144977
+ef,2030,BEV,production,"ecotoxicity: freshwater, inorganics ",221848.91299735807
+ef,2030,BEV,eol,"ecotoxicity: freshwater, inorganics ",4629.990517139644
 ef,2030,BEV,use,"ecotoxicity: freshwater, inorganics ",0.848505514611904
-ef,2030,BEV,production,"ecotoxicity: freshwater, organics ",14387.850286426528
+ef,2030,BEV,production,"ecotoxicity: freshwater, organics ",14329.756469811555
+ef,2030,BEV,eol,"ecotoxicity: freshwater, organics ",58.093816614972674
 ef,2030,BEV,use,"ecotoxicity: freshwater, organics ",0.01641468294801368
-ef,2030,BEV,production,energy resources: non-renewable,156799.89743153966
+ef,2030,BEV,production,energy resources: non-renewable,153789.50268315373
+ef,2030,BEV,eol,energy resources: non-renewable,3010.3947483859265
 ef,2030,BEV,use,energy resources: non-renewable,1.1068776477978677
-ef,2030,BEV,production,eutrophication: freshwater,10.330624424169333
+ef,2030,BEV,production,eutrophication: freshwater,10.209522204747325
+ef,2030,BEV,eol,eutrophication: freshwater,0.12110221942200894
 ef,2030,BEV,use,eutrophication: freshwater,1.5144387882676712e-05
-ef,2030,BEV,production,eutrophication: marine,13.542851607435695
+ef,2030,BEV,production,eutrophication: marine,13.218531271960092
+ef,2030,BEV,eol,eutrophication: marine,0.3243203354756025
 ef,2030,BEV,use,eutrophication: marine,5.0703693325465635e-05
-ef,2030,BEV,production,eutrophication: terrestrial,149.47082984976257
+ef,2030,BEV,production,eutrophication: terrestrial,146.9672233630741
+ef,2030,BEV,eol,eutrophication: terrestrial,2.503606486688455
 ef,2030,BEV,use,eutrophication: terrestrial,0.0005088348375975598
-ef,2030,BEV,production,human toxicity: carcinogenic,2.4136656064480212e-05
+ef,2030,BEV,production,human toxicity: carcinogenic,1.824727463991792e-05
+ef,2030,BEV,eol,human toxicity: carcinogenic,5.889381424562293e-06
 ef,2030,BEV,use,human toxicity: carcinogenic,1.8764791539085316e-11
-ef,2030,BEV,production,"human toxicity: carcinogenic, inorganics ",9.319057503346269e-06
+ef,2030,BEV,production,"human toxicity: carcinogenic, inorganics ",9.246060078755008e-06
+ef,2030,BEV,eol,"human toxicity: carcinogenic, inorganics ",7.299742459126133e-08
 ef,2030,BEV,use,"human toxicity: carcinogenic, inorganics ",1.3203762375806755e-11
-ef,2030,BEV,production,"human toxicity: carcinogenic, organics ",1.4817598561133935e-05
+ef,2030,BEV,production,"human toxicity: carcinogenic, organics ",9.001214561162903e-06
+ef,2030,BEV,eol,"human toxicity: carcinogenic, organics ",5.816383999971032e-06
 ef,2030,BEV,use,"human toxicity: carcinogenic, organics ",5.561029163278523e-12
-ef,2030,BEV,production,human toxicity: non-carcinogenic,0.0008398742143296269
+ef,2030,BEV,production,human toxicity: non-carcinogenic,0.0008334474233967394
+ef,2030,BEV,eol,human toxicity: non-carcinogenic,6.4267909328874734e-06
 ef,2030,BEV,use,human toxicity: non-carcinogenic,1.3890654702227158e-09
-ef,2030,BEV,production,"human toxicity: non-carcinogenic, inorganics ",0.0007964050660233785
+ef,2030,BEV,production,"human toxicity: non-carcinogenic, inorganics ",0.0007902775757965332
+ef,2030,BEV,eol,"human toxicity: non-carcinogenic, inorganics ",6.127490226845321e-06
 ef,2030,BEV,use,"human toxicity: non-carcinogenic, inorganics ",1.3236404619091612e-09
-ef,2030,BEV,production,"human toxicity: non-carcinogenic, organics ",4.3469148306248494e-05
+ef,2030,BEV,production,"human toxicity: non-carcinogenic, organics ",4.3169847600206343e-05
+ef,2030,BEV,eol,"human toxicity: non-carcinogenic, organics ",2.9930070604215064e-07
 ef,2030,BEV,use,"human toxicity: non-carcinogenic, organics ",6.542500831354916e-11
-ef,2030,BEV,production,ionising radiation: human health,1141.0475408270156
+ef,2030,BEV,production,ionising radiation: human health,1109.4714290729207
+ef,2030,BEV,eol,ionising radiation: human health,31.57611175409487
 ef,2030,BEV,use,ionising radiation: human health,0.022541056783045535
-ef,2030,BEV,production,land use,87530.39951644727
+ef,2030,BEV,production,land use,85820.54194882535
+ef,2030,BEV,eol,land use,1709.857567621923
 ef,2030,BEV,use,land use,1.5159435936883376
-ef,2030,BEV,production,material resources: metals/minerals,1.546779003008046
+ef,2030,BEV,production,material resources: metals/minerals,1.5413146384361158
+ef,2030,BEV,eol,material resources: metals/minerals,0.005464364571930007
 ef,2030,BEV,use,material resources: metals/minerals,9.820151034850707e-07
-ef,2030,BEV,production,ozone depletion,0.0003576494183568845
+ef,2030,BEV,production,ozone depletion,0.00034572274017267247
+ef,2030,BEV,eol,ozone depletion,1.1926678184211996e-05
 ef,2030,BEV,use,ozone depletion,2.0660093169476442e-09
-ef,2030,BEV,production,particulate matter formation,0.0010121066592032788
+ef,2030,BEV,production,particulate matter formation,0.000975158213519215
+ef,2030,BEV,eol,particulate matter formation,3.6948445684063845e-05
 ef,2030,BEV,use,particulate matter formation,6.453750994448345e-09
-ef,2030,BEV,production,photochemical oxidant formation: human health,56.09503607176069
+ef,2030,BEV,production,photochemical oxidant formation: human health,55.2756572853315
+ef,2030,BEV,eol,photochemical oxidant formation: human health,0.8193787864291879
 ef,2030,BEV,use,photochemical oxidant formation: human health,0.00023683100500313702
-ef,2030,BEV,production,water use,11101.326327971281
+ef,2030,BEV,production,water use,10916.700222256739
+ef,2030,BEV,eol,water use,184.62610571454132
 ef,2030,BEV,use,water use,0.020797605521521448
 ef,2030,BEV,Steel,acidification,3.2139799781209057
 ef,2030,BEV,Steel,climate change,911.0755661392698
@@ -749,55 +824,80 @@ ef,2030,BEV,Graphite,ozone depletion,7.5840915439488195e-06
 ef,2030,BEV,Graphite,particulate matter formation,5.355791192785418e-05
 ef,2030,BEV,Graphite,photochemical oxidant formation: human health,3.020934239024434
 ef,2030,BEV,Graphite,water use,179.42584620368893
-ef,2030,ICEV-p,production,acidification,54.32461064985958
+ef,2030,ICEV-p,production,acidification,54.295170864501976
+ef,2030,ICEV-p,eol,acidification,0.0294397853576014
 ef,2030,ICEV-p,use,acidification,0.000508932350551398
-ef,2030,ICEV-p,production,climate change,8835.963041415707
+ef,2030,ICEV-p,production,climate change,8831.544297319304
+ef,2030,ICEV-p,eol,climate change,4.4187440964032305
 ef,2030,ICEV-p,use,climate change,0.2245713369287714
-ef,2030,ICEV-p,production,climate change: biogenic,21.72772464224444
+ef,2030,ICEV-p,production,climate change: biogenic,21.466261342370988
+ef,2030,ICEV-p,eol,climate change: biogenic,0.26146329987345074
 ef,2030,ICEV-p,use,climate change: biogenic,3.666825514703368e-05
-ef,2030,ICEV-p,production,climate change: fossil,8793.9260417912
+ef,2030,ICEV-p,production,climate change: fossil,8789.779618145836
+ef,2030,ICEV-p,eol,climate change: fossil,4.146423645363767
 ef,2030,ICEV-p,use,climate change: fossil,0.2244475642862158
-ef,2030,ICEV-p,production,climate change: land use and land use change,20.30927498226741
+ef,2030,ICEV-p,production,climate change: land use and land use change,20.2984178311014
+ef,2030,ICEV-p,eol,climate change: land use and land use change,0.010857151166012647
 ef,2030,ICEV-p,use,climate change: land use and land use change,8.710438740845304e-05
-ef,2030,ICEV-p,production,ecotoxicity: freshwater,147821.543775003
+ef,2030,ICEV-p,production,ecotoxicity: freshwater,147754.6258695512
+ef,2030,ICEV-p,eol,ecotoxicity: freshwater,66.91790545177552
 ef,2030,ICEV-p,use,ecotoxicity: freshwater,0.8934391463781446
-ef,2030,ICEV-p,production,"ecotoxicity: freshwater, inorganics ",115735.53675229955
+ef,2030,ICEV-p,production,"ecotoxicity: freshwater, inorganics ",115669.4008231645
+ef,2030,ICEV-p,eol,"ecotoxicity: freshwater, inorganics ",66.13592913504806
 ef,2030,ICEV-p,use,"ecotoxicity: freshwater, inorganics ",0.8589312325861791
-ef,2030,ICEV-p,production,"ecotoxicity: freshwater, organics ",32086.007022703503
+ef,2030,ICEV-p,production,"ecotoxicity: freshwater, organics ",32085.225046386775
+ef,2030,ICEV-p,eol,"ecotoxicity: freshwater, organics ",0.781976316727458
 ef,2030,ICEV-p,use,"ecotoxicity: freshwater, organics ",0.03450791379196577
-ef,2030,ICEV-p,production,energy resources: non-renewable,108027.64594223622
+ef,2030,ICEV-p,production,energy resources: non-renewable,107988.58461370788
+ef,2030,ICEV-p,eol,energy resources: non-renewable,39.06132852834808
 ef,2030,ICEV-p,use,energy resources: non-renewable,3.0575546697902243
-ef,2030,ICEV-p,production,eutrophication: freshwater,5.323044584749722
+ef,2030,ICEV-p,production,eutrophication: freshwater,5.321493877464225
+ef,2030,ICEV-p,eol,eutrophication: freshwater,0.0015507072854963457
 ef,2030,ICEV-p,use,eutrophication: freshwater,7.116267648952136e-06
-ef,2030,ICEV-p,production,eutrophication: marine,8.632687524148233
+ef,2030,ICEV-p,production,eutrophication: marine,8.628310651055276
+ef,2030,ICEV-p,eol,eutrophication: marine,0.0043768730929560126
 ef,2030,ICEV-p,use,eutrophication: marine,0.00010167877102708624
-ef,2030,ICEV-p,production,eutrophication: terrestrial,87.55604170746982
+ef,2030,ICEV-p,production,eutrophication: terrestrial,87.51872030429757
+ef,2030,ICEV-p,eol,eutrophication: terrestrial,0.03732140317224188
 ef,2030,ICEV-p,use,eutrophication: terrestrial,0.0014542208086012226
-ef,2030,ICEV-p,production,human toxicity: carcinogenic,1.1168735945785394e-05
+ef,2030,ICEV-p,production,human toxicity: carcinogenic,1.1094916699392145e-05
+ef,2030,ICEV-p,eol,human toxicity: carcinogenic,7.381924639324947e-08
 ef,2030,ICEV-p,use,human toxicity: carcinogenic,6.318826708848623e-11
-ef,2030,ICEV-p,production,"human toxicity: carcinogenic, inorganics ",3.591682708391847e-06
+ef,2030,ICEV-p,production,"human toxicity: carcinogenic, inorganics ",3.590651192564575e-06
+ef,2030,ICEV-p,eol,"human toxicity: carcinogenic, inorganics ",1.0315158272716817e-09
 ef,2030,ICEV-p,use,"human toxicity: carcinogenic, inorganics ",1.0773276735322958e-11
-ef,2030,ICEV-p,production,"human toxicity: carcinogenic, organics ",7.577053237393544e-06
+ef,2030,ICEV-p,production,"human toxicity: carcinogenic, organics ",7.504265506827566e-06
+ef,2030,ICEV-p,eol,"human toxicity: carcinogenic, organics ",7.27877305659778e-08
 ef,2030,ICEV-p,use,"human toxicity: carcinogenic, organics ",5.2414990353163336e-11
-ef,2030,ICEV-p,production,human toxicity: non-carcinogenic,0.00031081522336147643
+ef,2030,ICEV-p,production,human toxicity: non-carcinogenic,0.00031071603482572515
+ef,2030,ICEV-p,eol,human toxicity: non-carcinogenic,9.91885357512668e-08
 ef,2030,ICEV-p,use,human toxicity: non-carcinogenic,1.1031364876473623e-09
-ef,2030,ICEV-p,production,"human toxicity: non-carcinogenic, inorganics ",0.000295342153206149
+ef,2030,ICEV-p,production,"human toxicity: non-carcinogenic, inorganics ",0.000295246771944461
+ef,2030,ICEV-p,eol,"human toxicity: non-carcinogenic, inorganics ",9.538126168805867e-08
 ef,2030,ICEV-p,use,"human toxicity: non-carcinogenic, inorganics ",7.771728301901396e-10
-ef,2030,ICEV-p,production,"human toxicity: non-carcinogenic, organics ",1.54730701553273e-05
+ef,2030,ICEV-p,production,"human toxicity: non-carcinogenic, organics ",1.546926288126409e-05
+ef,2030,ICEV-p,eol,"human toxicity: non-carcinogenic, organics ",3.807274063208112e-09
 ef,2030,ICEV-p,use,"human toxicity: non-carcinogenic, organics ",3.2596365745722384e-10
-ef,2030,ICEV-p,production,ionising radiation: human health,597.8068138252994
+ef,2030,ICEV-p,production,ionising radiation: human health,597.4082142974297
+ef,2030,ICEV-p,eol,ionising radiation: human health,0.3985995278696428
 ef,2030,ICEV-p,use,ionising radiation: human health,0.003820499249136206
-ef,2030,ICEV-p,production,land use,50421.21679801416
+ef,2030,ICEV-p,production,land use,50393.81630768788
+ef,2030,ICEV-p,eol,land use,27.40049032628454
 ef,2030,ICEV-p,use,land use,1.5237643373680587
-ef,2030,ICEV-p,production,material resources: metals/minerals,0.8912483030983019
+ef,2030,ICEV-p,production,material resources: metals/minerals,0.8911785201152813
+ef,2030,ICEV-p,eol,material resources: metals/minerals,6.978298302061889e-05
 ef,2030,ICEV-p,use,material resources: metals/minerals,8.836736419832004e-07
-ef,2030,ICEV-p,production,ozone depletion,0.00021573448354668124
+ef,2030,ICEV-p,production,ozone depletion,0.00021558355583838933
+ef,2030,ICEV-p,eol,ozone depletion,1.5092770829191753e-07
 ef,2030,ICEV-p,use,ozone depletion,5.9234556803245025e-09
-ef,2030,ICEV-p,production,particulate matter formation,0.0006569601210163558
+ef,2030,ICEV-p,production,particulate matter formation,0.0006564723129668511
+ef,2030,ICEV-p,eol,particulate matter formation,4.878080495047648e-07
 ef,2030,ICEV-p,use,particulate matter formation,8.979710930204496e-09
-ef,2030,ICEV-p,production,photochemical oxidant formation: human health,38.38884900083146
+ef,2030,ICEV-p,production,photochemical oxidant formation: human health,38.37775761143532
+ef,2030,ICEV-p,eol,photochemical oxidant formation: human health,0.01109138939614216
 ef,2030,ICEV-p,use,photochemical oxidant formation: human health,0.000790405270078409
-ef,2030,ICEV-p,production,water use,3885.9489957250266
+ef,2030,ICEV-p,production,water use,3883.572524423688
+ef,2030,ICEV-p,eol,water use,2.376471301338748
 ef,2030,ICEV-p,use,water use,0.015994237338998754
 ef,2030,ICEV-p,Steel,acidification,3.501165193751254
 ef,2030,ICEV-p,Steel,climate change,991.0038484943705
@@ -999,55 +1099,80 @@ ef,2030,ICEV-p,Graphite,ozone depletion,9.480114429936022e-08
 ef,2030,ICEV-p,Graphite,particulate matter formation,6.69473899098177e-07
 ef,2030,ICEV-p,Graphite,photochemical oxidant formation: human health,0.03776167798780541
 ef,2030,ICEV-p,Graphite,water use,2.242823077546111
-ef,2040,BEV,production,acidification,111.11999625339452
+ef,2040,BEV,production,acidification,109.16790644262866
+ef,2040,BEV,eol,acidification,1.9520898107658589
 ef,2040,BEV,use,acidification,0.00019745713644978187
-ef,2040,BEV,production,climate change,9456.916843072615
+ef,2040,BEV,production,climate change,9255.331181323912
+ef,2040,BEV,eol,climate change,201.5856617487018
 ef,2040,BEV,use,climate change,0.033382867542194244
-ef,2040,BEV,production,climate change: biogenic,57.67455639019428
+ef,2040,BEV,production,climate change: biogenic,37.01494045794076
+ef,2040,BEV,eol,climate change: biogenic,20.659615932253523
 ef,2040,BEV,use,climate change: biogenic,4.09355234090015e-05
-ef,2040,BEV,production,climate change: fossil,9370.058029916952
+ef,2040,BEV,production,climate change: fossil,9189.850929879607
+ef,2040,BEV,eol,climate change: fossil,180.20710003734453
 ef,2040,BEV,use,climate change: fossil,0.033268565019272084
-ef,2040,BEV,production,climate change: land use and land use change,29.18425676546334
+ef,2040,BEV,production,climate change: land use and land use change,28.465310986359604
+ef,2040,BEV,eol,climate change: land use and land use change,0.7189457791037325
 ef,2040,BEV,use,climate change: land use and land use change,7.336699951320536e-05
-ef,2040,BEV,production,ecotoxicity: freshwater,229908.0198995488
+ef,2040,BEV,production,ecotoxicity: freshwater,225411.85891773851
+ef,2040,BEV,eol,ecotoxicity: freshwater,4496.160981810268
 ef,2040,BEV,use,ecotoxicity: freshwater,0.857645667729116
-ef,2040,BEV,production,"ecotoxicity: freshwater, inorganics ",216274.94789635684
+ef,2040,BEV,production,"ecotoxicity: freshwater, inorganics ",211831.32956733424
+ef,2040,BEV,eol,"ecotoxicity: freshwater, inorganics ",4443.6183290226145
 ef,2040,BEV,use,"ecotoxicity: freshwater, inorganics ",0.8406391370360207
-ef,2040,BEV,production,"ecotoxicity: freshwater, organics ",13633.07200319203
+ef,2040,BEV,production,"ecotoxicity: freshwater, organics ",13580.529350404377
+ef,2040,BEV,eol,"ecotoxicity: freshwater, organics ",52.54265278765313
 ef,2040,BEV,use,"ecotoxicity: freshwater, organics ",0.017006530693091756
-ef,2040,BEV,production,energy resources: non-renewable,123320.19748405616
+ef,2040,BEV,production,energy resources: non-renewable,121422.82793425344
+ef,2040,BEV,eol,energy resources: non-renewable,1897.3695498027275
 ef,2040,BEV,use,energy resources: non-renewable,1.034541515075177
-ef,2040,BEV,production,eutrophication: freshwater,8.87488404868968
+ef,2040,BEV,production,eutrophication: freshwater,8.797951400403093
+ef,2040,BEV,eol,eutrophication: freshwater,0.07693264828658598
 ef,2040,BEV,use,eutrophication: freshwater,1.0237310239189343e-05
-ef,2040,BEV,production,eutrophication: marine,11.677528796049142
+ef,2040,BEV,production,eutrophication: marine,11.41168510845988
+ef,2040,BEV,eol,eutrophication: marine,0.2658436875892631
 ef,2040,BEV,use,eutrophication: marine,4.584118870371744e-05
-ef,2040,BEV,production,eutrophication: terrestrial,130.971171192206
+ef,2040,BEV,production,eutrophication: terrestrial,129.0189358865843
+ef,2040,BEV,eol,eutrophication: terrestrial,1.9522353056216866
 ef,2040,BEV,use,eutrophication: terrestrial,0.0004620920259559792
-ef,2040,BEV,production,human toxicity: carcinogenic,2.3711200036210287e-05
+ef,2040,BEV,production,human toxicity: carcinogenic,1.782692519228e-05
+ef,2040,BEV,eol,human toxicity: carcinogenic,5.884274843930285e-06
 ef,2040,BEV,use,human toxicity: carcinogenic,1.8592426113876096e-11
-ef,2040,BEV,production,"human toxicity: carcinogenic, inorganics ",9.230680412948103e-06
+ef,2040,BEV,production,"human toxicity: carcinogenic, inorganics ",9.161767010476982e-06
+ef,2040,BEV,eol,"human toxicity: carcinogenic, inorganics ",6.891340247112161e-08
 ef,2040,BEV,use,"human toxicity: carcinogenic, inorganics ",1.3227784867250375e-11
-ef,2040,BEV,production,"human toxicity: carcinogenic, organics ",1.448051962326218e-05
+ef,2040,BEV,production,"human toxicity: carcinogenic, organics ",8.665158181803016e-06
+ef,2040,BEV,eol,"human toxicity: carcinogenic, organics ",5.815361441459164e-06
 ef,2040,BEV,use,"human toxicity: carcinogenic, organics ",5.36464124662574e-12
-ef,2040,BEV,production,human toxicity: non-carcinogenic,0.0008345148427993356
+ef,2040,BEV,production,human toxicity: non-carcinogenic,0.0008283608462703957
+ef,2040,BEV,eol,human toxicity: non-carcinogenic,6.153996528939903e-06
 ef,2040,BEV,use,human toxicity: non-carcinogenic,1.4039158801164477e-09
-ef,2040,BEV,production,"human toxicity: non-carcinogenic, inorganics ",0.0007914182405219574
+ef,2040,BEV,production,"human toxicity: non-carcinogenic, inorganics ",0.0007855604452942908
+ef,2040,BEV,eol,"human toxicity: non-carcinogenic, inorganics ",5.857795227666521e-06
 ef,2040,BEV,use,"human toxicity: non-carcinogenic, inorganics ",1.3365396215197202e-09
-ef,2040,BEV,production,"human toxicity: non-carcinogenic, organics ",4.309660227737825e-05
+ef,2040,BEV,production,"human toxicity: non-carcinogenic, organics ",4.280040097610486e-05
+ef,2040,BEV,eol,"human toxicity: non-carcinogenic, organics ",2.9620130127338256e-07
 ef,2040,BEV,use,"human toxicity: non-carcinogenic, organics ",6.737625859672399e-11
-ef,2040,BEV,production,ionising radiation: human health,863.8692449528799
+ef,2040,BEV,production,ionising radiation: human health,844.5768264957957
+ef,2040,BEV,eol,ionising radiation: human health,19.292418457084157
 ef,2040,BEV,use,ionising radiation: human health,0.022177321429258955
-ef,2040,BEV,production,land use,92317.9366931605
+ef,2040,BEV,production,land use,90423.52311860888
+ef,2040,BEV,eol,land use,1894.413574551624
 ef,2040,BEV,use,land use,1.5129742709942895
-ef,2040,BEV,production,material resources: metals/minerals,1.5688302587647445
+ef,2040,BEV,production,material resources: metals/minerals,1.5629221520815142
+ef,2040,BEV,eol,material resources: metals/minerals,0.005908106683230314
 ef,2040,BEV,use,material resources: metals/minerals,1.0020688855420424e-06
-ef,2040,BEV,production,ozone depletion,0.0003719583883114599
+ef,2040,BEV,production,ozone depletion,0.000359342377599278
+ef,2040,BEV,eol,ozone depletion,1.2616010712181909e-05
 ef,2040,BEV,use,ozone depletion,2.111251839827959e-09
-ef,2040,BEV,production,particulate matter formation,0.0008955136581478213
+ef,2040,BEV,production,particulate matter formation,0.0008610282239060126
+ef,2040,BEV,eol,particulate matter formation,3.448543424180878e-05
 ef,2040,BEV,use,particulate matter formation,6.273342943014432e-09
-ef,2040,BEV,production,photochemical oxidant formation: human health,50.58462447064737
+ef,2040,BEV,production,photochemical oxidant formation: human health,49.93132025900091
+ef,2040,BEV,eol,photochemical oxidant formation: human health,0.6533042116464556
 ef,2040,BEV,use,photochemical oxidant formation: human health,0.00022326376567000973
-ef,2040,BEV,production,water use,10567.571984969023
+ef,2040,BEV,production,water use,10400.074333284829
+ef,2040,BEV,eol,water use,167.49765168419444
 ef,2040,BEV,use,water use,0.019334227430110408
 ef,2040,BEV,Steel,acidification,2.6629154221460936
 ef,2040,BEV,Steel,climate change,756.090742385092
@@ -1249,55 +1374,80 @@ ef,2040,BEV,Graphite,ozone depletion,8.892561740681791e-06
 ef,2040,BEV,Graphite,particulate matter formation,4.2239488915481546e-05
 ef,2040,BEV,Graphite,photochemical oxidant formation: human health,2.6761928784791427
 ef,2040,BEV,Graphite,water use,154.91858679968263
-ef,2040,ICEV-p,production,acidification,48.81004100916352
+ef,2040,ICEV-p,production,acidification,48.783891092020944
+ef,2040,ICEV-p,eol,acidification,0.026149917142576834
 ef,2040,ICEV-p,use,acidification,0.0004543775245701433
-ef,2040,ICEV-p,production,climate change,6877.395175053127
+ef,2040,ICEV-p,production,climate change,6873.902040405319
+ef,2040,ICEV-p,eol,climate change,3.4931346478079304
 ef,2040,ICEV-p,use,climate change,0.2043791198472113
-ef,2040,ICEV-p,production,climate change: biogenic,21.007667854895107
+ef,2040,ICEV-p,production,climate change: biogenic,20.747132311951653
+ef,2040,ICEV-p,eol,climate change: biogenic,0.26053554294345427
 ef,2040,ICEV-p,use,climate change: biogenic,3.22832045225515e-05
-ef,2040,ICEV-p,production,climate change: fossil,6838.141276202656
+ef,2040,ICEV-p,production,climate change: fossil,6834.917883317721
+ef,2040,ICEV-p,eol,climate change: fossil,3.223392884934154
 ef,2040,ICEV-p,use,climate change: fossil,0.20427118379220294
-ef,2040,ICEV-p,production,climate change: land use and land use change,18.246230995572695
+ef,2040,ICEV-p,production,climate change: land use and land use change,18.237024775642375
+ef,2040,ICEV-p,eol,climate change: land use and land use change,0.009206219930321375
 ef,2040,ICEV-p,use,climate change: land use and land use change,7.565285048576932e-05
-ef,2040,ICEV-p,production,ecotoxicity: freshwater,141028.9005126644
+ef,2040,ICEV-p,production,ecotoxicity: freshwater,140962.98433868447
+ef,2040,ICEV-p,eol,ecotoxicity: freshwater,65.91617397993416
 ef,2040,ICEV-p,use,ecotoxicity: freshwater,0.8723518571395437
-ef,2040,ICEV-p,production,"ecotoxicity: freshwater, inorganics ",111396.43078719561
+ef,2040,ICEV-p,production,"ecotoxicity: freshwater, inorganics ",111331.2344206304
+ef,2040,ICEV-p,eol,"ecotoxicity: freshwater, inorganics ",65.19636656521334
 ef,2040,ICEV-p,use,"ecotoxicity: freshwater, inorganics ",0.8383155859374287
-ef,2040,ICEV-p,production,"ecotoxicity: freshwater, organics ",29632.46972546881
+ef,2040,ICEV-p,production,"ecotoxicity: freshwater, organics ",29631.74991805409
+ef,2040,ICEV-p,eol,"ecotoxicity: freshwater, organics ",0.7198074147208214
 ef,2040,ICEV-p,use,"ecotoxicity: freshwater, organics ",0.034036271202115054
-ef,2040,ICEV-p,production,energy resources: non-renewable,84783.65217123323
+ef,2040,ICEV-p,production,energy resources: non-renewable,84758.39278178832
+ef,2040,ICEV-p,eol,energy resources: non-renewable,25.25938944491446
 ef,2040,ICEV-p,use,energy resources: non-renewable,2.770066889305073
-ef,2040,ICEV-p,production,eutrophication: freshwater,4.473052267324821
+ef,2040,ICEV-p,production,eutrophication: freshwater,4.472053870628603
+ef,2040,ICEV-p,eol,eutrophication: freshwater,0.000998396696218131
 ef,2040,ICEV-p,use,eutrophication: freshwater,3.7853546337174304e-06
-ef,2040,ICEV-p,production,eutrophication: marine,7.445218158834878
+ef,2040,ICEV-p,production,eutrophication: marine,7.44153035270043
+ef,2040,ICEV-p,eol,eutrophication: marine,0.003687806134447931
 ef,2040,ICEV-p,use,eutrophication: marine,9.307498680162926e-05
-ef,2040,ICEV-p,production,eutrophication: terrestrial,75.81312544865075
+ef,2040,ICEV-p,production,eutrophication: terrestrial,75.78179637138774
+ef,2040,ICEV-p,eol,eutrophication: terrestrial,0.03132907726300471
 ef,2040,ICEV-p,use,eutrophication: terrestrial,0.0013324093572096127
-ef,2040,ICEV-p,production,human toxicity: carcinogenic,1.0790034499481822e-05
+ef,2040,ICEV-p,production,human toxicity: carcinogenic,1.0716246414207461e-05
+ef,2040,ICEV-p,eol,human toxicity: carcinogenic,7.378808527435998e-08
 ef,2040,ICEV-p,use,human toxicity: carcinogenic,6.156975916654583e-11
-ef,2040,ICEV-p,production,"human toxicity: carcinogenic, inorganics ",3.6299744081048236e-06
+ef,2040,ICEV-p,production,"human toxicity: carcinogenic, inorganics ",3.628972644509289e-06
+ef,2040,ICEV-p,eol,"human toxicity: carcinogenic, inorganics ",1.0017635955348046e-09
 ef,2040,ICEV-p,use,"human toxicity: carcinogenic, inorganics ",9.91685882713837e-12
-ef,2040,ICEV-p,production,"human toxicity: carcinogenic, organics ",7.160060091376999e-06
+ef,2040,ICEV-p,production,"human toxicity: carcinogenic, organics ",7.087273769698174e-06
+ef,2040,ICEV-p,eol,"human toxicity: carcinogenic, organics ",7.27863216788252e-08
 ef,2040,ICEV-p,use,"human toxicity: carcinogenic, organics ",5.1652900339407474e-11
-ef,2040,ICEV-p,production,human toxicity: non-carcinogenic,0.00031657724507523356
+ef,2040,ICEV-p,production,human toxicity: non-carcinogenic,0.00031647811127293377
+ef,2040,ICEV-p,eol,human toxicity: non-carcinogenic,9.91338022998004e-08
 ef,2040,ICEV-p,use,human toxicity: non-carcinogenic,1.038915834191529e-09
-ef,2040,ICEV-p,production,"human toxicity: non-carcinogenic, inorganics ",0.0003010327331935275
+ef,2040,ICEV-p,production,"human toxicity: non-carcinogenic, inorganics ",0.0003009373800016555
+ef,2040,ICEV-p,eol,"human toxicity: non-carcinogenic, inorganics ",9.535319187197848e-08
 ef,2040,ICEV-p,use,"human toxicity: non-carcinogenic, inorganics ",7.16377055356903e-10
-ef,2040,ICEV-p,production,"human toxicity: non-carcinogenic, organics ",1.554451188170604e-05
+ef,2040,ICEV-p,production,"human toxicity: non-carcinogenic, organics ",1.554073127127822e-05
+ef,2040,ICEV-p,eol,"human toxicity: non-carcinogenic, organics ",3.7806104278219204e-09
 ef,2040,ICEV-p,use,"human toxicity: non-carcinogenic, organics ",3.225387788346251e-10
-ef,2040,ICEV-p,production,ionising radiation: human health,407.929689111822
+ef,2040,ICEV-p,production,ionising radiation: human health,407.6853936759216
+ef,2040,ICEV-p,eol,ionising radiation: human health,0.24429543590036965
 ef,2040,ICEV-p,use,ionising radiation: human health,0.0017477582202742492
-ef,2040,ICEV-p,production,land use,54411.38590350334
+ef,2040,ICEV-p,production,land use,54380.61163768145
+ef,2040,ICEV-p,eol,land use,30.774265821888413
 ef,2040,ICEV-p,use,land use,1.4763747196895367
-ef,2040,ICEV-p,production,material resources: metals/minerals,0.972409866360713
+ef,2040,ICEV-p,production,material resources: metals/minerals,0.9723342043486848
+ef,2040,ICEV-p,eol,material resources: metals/minerals,7.56620120282639e-05
 ef,2040,ICEV-p,use,material resources: metals/minerals,8.730562510870445e-07
-ef,2040,ICEV-p,production,ozone depletion,0.00022411901134052149
+ef,2040,ICEV-p,production,ozone depletion,0.00022395835160441414
+ef,2040,ICEV-p,eol,ozone depletion,1.606597361073614e-07
 ef,2040,ICEV-p,use,ozone depletion,5.5997058639055705e-09
-ef,2040,ICEV-p,production,particulate matter formation,0.0005785450028196257
+ef,2040,ICEV-p,production,particulate matter formation,0.0005780843325314956
+ef,2040,ICEV-p,eol,particulate matter formation,4.606702881301517e-07
 ef,2040,ICEV-p,use,particulate matter formation,8.278256837557612e-09
-ef,2040,ICEV-p,production,photochemical oxidant formation: human health,34.66562040349287
+ef,2040,ICEV-p,production,photochemical oxidant formation: human health,34.656496812475794
+ef,2040,ICEV-p,eol,photochemical oxidant formation: human health,0.009123591017079463
 ef,2040,ICEV-p,use,photochemical oxidant formation: human health,0.000737443678145408
-ef,2040,ICEV-p,production,water use,3531.9946509061097
+ef,2040,ICEV-p,production,water use,3529.8225602347775
+ef,2040,ICEV-p,eol,water use,2.1720906713323394
 ef,2040,ICEV-p,use,water use,0.013970666431682405
 ef,2040,ICEV-p,Steel,acidification,2.656813133707845
 ef,2040,ICEV-p,Steel,climate change,754.3672895352653
@@ -1499,55 +1649,80 @@ ef,2040,ICEV-p,Graphite,ozone depletion,1.1115702175852236e-07
 ef,2040,ICEV-p,Graphite,particulate matter formation,5.279936114435189e-07
 ef,2040,ICEV-p,Graphite,photochemical oxidant formation: human health,0.033452410980989285
 ef,2040,ICEV-p,Graphite,water use,1.9364823349960325
-ef,2050,BEV,production,acidification,105.12689221678482
+ef,2050,BEV,production,acidification,103.32330605517804
+ef,2050,BEV,eol,acidification,1.8035861616067828
 ef,2050,BEV,use,acidification,0.00019186819037537832
-ef,2050,BEV,production,climate change,7924.768516030356
+ef,2050,BEV,production,climate change,7771.360179769898
+ef,2050,BEV,eol,climate change,153.40833626045765
 ef,2050,BEV,use,climate change,0.0326086670177067
-ef,2050,BEV,production,climate change: biogenic,55.22780790051005
+ef,2050,BEV,production,climate change: biogenic,34.652992598538106
+ef,2050,BEV,eol,climate change: biogenic,20.57481530197195
 ef,2050,BEV,use,climate change: biogenic,4.0228224082713385e-05
-ef,2050,BEV,production,climate change: fossil,7843.3959484521865
+ef,2050,BEV,production,climate change: fossil,7711.170525658271
+ef,2050,BEV,eol,climate change: fossil,132.22542279391598
 ef,2050,BEV,use,climate change: fossil,0.03250258960206698
-ef,2050,BEV,production,climate change: land use and land use change,26.144759677659927
+ef,2050,BEV,production,climate change: land use and land use change,25.53666151309025
+ef,2050,BEV,eol,climate change: land use and land use change,0.6080981645696769
 ef,2050,BEV,use,climate change: land use and land use change,6.584919155703994e-05
-ef,2050,BEV,production,ecotoxicity: freshwater,223125.24648259915
+ef,2050,BEV,production,ecotoxicity: freshwater,218733.95584971
+ef,2050,BEV,eol,ecotoxicity: freshwater,4391.290632889146
 ef,2050,BEV,use,ecotoxicity: freshwater,0.8537238132090816
-ef,2050,BEV,production,"ecotoxicity: freshwater, inorganics ",209586.42354063294
+ef,2050,BEV,production,"ecotoxicity: freshwater, inorganics ",205243.10082374394
+ef,2050,BEV,eol,"ecotoxicity: freshwater, inorganics ",4343.322716889005
 ef,2050,BEV,use,"ecotoxicity: freshwater, inorganics ",0.8372439753073142
-ef,2050,BEV,production,"ecotoxicity: freshwater, organics ",13538.822941966184
+ef,2050,BEV,production,"ecotoxicity: freshwater, organics ",13490.855025966044
+ef,2050,BEV,eol,"ecotoxicity: freshwater, organics ",47.96791600014038
 ef,2050,BEV,use,"ecotoxicity: freshwater, organics ",0.016479837901767977
-ef,2050,BEV,production,energy resources: non-renewable,105733.84110911675
+ef,2050,BEV,production,energy resources: non-renewable,104480.17442624284
+ef,2050,BEV,eol,energy resources: non-renewable,1253.6666828739085
 ef,2050,BEV,use,energy resources: non-renewable,1.020227159870784
-ef,2050,BEV,production,eutrophication: freshwater,7.88975785016682
+ef,2050,BEV,production,eutrophication: freshwater,7.842402693184945
+ef,2050,BEV,eol,eutrophication: freshwater,0.047355156981874834
 ef,2050,BEV,use,eutrophication: freshwater,9.42600216658807e-06
-ef,2050,BEV,production,eutrophication: marine,10.502913724793135
+ef,2050,BEV,production,eutrophication: marine,10.269782238883117
+ef,2050,BEV,eol,eutrophication: marine,0.2331314859100184
 ef,2050,BEV,use,eutrophication: marine,4.412186480939226e-05
-ef,2050,BEV,production,eutrophication: terrestrial,119.50808599184742
+ef,2050,BEV,production,eutrophication: terrestrial,117.85174379409963
+ef,2050,BEV,eol,eutrophication: terrestrial,1.6563421977477872
 ef,2050,BEV,use,eutrophication: terrestrial,0.00044529044295605247
-ef,2050,BEV,production,human toxicity: carcinogenic,2.355949818839904e-05
+ef,2050,BEV,production,human toxicity: carcinogenic,1.7677359982701322e-05
+ef,2050,BEV,eol,human toxicity: carcinogenic,5.882138205697719e-06
 ef,2050,BEV,use,human toxicity: carcinogenic,1.8618921920673968e-11
-ef,2050,BEV,production,"human toxicity: carcinogenic, inorganics ",9.209549651659417e-06
+ef,2050,BEV,production,"human toxicity: carcinogenic, inorganics ",9.142803947749923e-06
+ef,2050,BEV,eol,"human toxicity: carcinogenic, inorganics ",6.67457039094937e-08
 ef,2050,BEV,use,"human toxicity: carcinogenic, inorganics ",1.3302141675762885e-11
-ef,2050,BEV,production,"human toxicity: carcinogenic, organics ",1.4349948536739616e-05
+ef,2050,BEV,production,"human toxicity: carcinogenic, organics ",8.53455603495139e-06
+ef,2050,BEV,eol,"human toxicity: carcinogenic, organics ",5.815392501788225e-06
 ef,2050,BEV,use,"human toxicity: carcinogenic, organics ",5.3167802449110056e-12
-ef,2050,BEV,production,human toxicity: non-carcinogenic,0.000834670648437898
+ef,2050,BEV,production,human toxicity: non-carcinogenic,0.0008286499380956609
+ef,2050,BEV,eol,human toxicity: non-carcinogenic,6.020710342237142e-06
 ef,2050,BEV,use,human toxicity: non-carcinogenic,1.4135398334867205e-09
-ef,2050,BEV,production,"human toxicity: non-carcinogenic, inorganics ",0.0007916161606077632
+ef,2050,BEV,production,"human toxicity: non-carcinogenic, inorganics ",0.0007858908366620076
+ef,2050,BEV,eol,"human toxicity: non-carcinogenic, inorganics ",5.725323945755537e-06
 ef,2050,BEV,use,"human toxicity: non-carcinogenic, inorganics ",1.3456661253321643e-09
-ef,2050,BEV,production,"human toxicity: non-carcinogenic, organics ",4.305448783013508e-05
+ef,2050,BEV,production,"human toxicity: non-carcinogenic, organics ",4.275910143365347e-05
+ef,2050,BEV,eol,"human toxicity: non-carcinogenic, organics ",2.9538639648160536e-07
 ef,2050,BEV,use,"human toxicity: non-carcinogenic, organics ",6.787370815455414e-11
-ef,2050,BEV,production,ionising radiation: human health,683.9712631728322
+ef,2050,BEV,production,ionising radiation: human health,672.4939999754358
+ef,2050,BEV,eol,ionising radiation: human health,11.477263197396427
 ef,2050,BEV,use,ionising radiation: human health,0.02125464370474424
-ef,2050,BEV,production,land use,92851.85419222715
+ef,2050,BEV,production,land use,90901.38676640223
+ef,2050,BEV,eol,land use,1950.467425824929
 ef,2050,BEV,use,land use,1.514538515628163
-ef,2050,BEV,production,material resources: metals/minerals,1.5728561574409972
+ef,2050,BEV,production,material resources: metals/minerals,1.5667788295422755
+ef,2050,BEV,eol,material resources: metals/minerals,0.006077327898721707
 ef,2050,BEV,use,material resources: metals/minerals,9.973397194882319e-07
-ef,2050,BEV,production,ozone depletion,0.00038107578947784376
+ef,2050,BEV,production,ozone depletion,0.0003682177950088726
+ef,2050,BEV,eol,ozone depletion,1.2857994468971167e-05
 ef,2050,BEV,use,ozone depletion,2.160746625578536e-09
-ef,2050,BEV,production,particulate matter formation,0.0008443800441159826
+ef,2050,BEV,production,particulate matter formation,0.0008107827925124621
+ef,2050,BEV,eol,particulate matter formation,3.3597251603520486e-05
 ef,2050,BEV,use,particulate matter formation,6.221042060945391e-09
-ef,2050,BEV,production,photochemical oxidant formation: human health,47.32998133763721
+ef,2050,BEV,production,photochemical oxidant formation: human health,46.767857425660345
+ef,2050,BEV,eol,photochemical oxidant formation: human health,0.5621239119768608
 ef,2050,BEV,use,photochemical oxidant formation: human health,0.0002192182261592157
-ef,2050,BEV,production,water use,10241.058361599302
+ef,2050,BEV,production,water use,10085.09635442229
+ef,2050,BEV,eol,water use,155.962007177011
 ef,2050,BEV,use,water use,0.018417902769534943
 ef,2050,BEV,Steel,acidification,2.4227855013159996
 ef,2050,BEV,Steel,climate change,696.0202578842399
@@ -1749,55 +1924,80 @@ ef,2050,BEV,Graphite,ozone depletion,9.396059298999968e-06
 ef,2050,BEV,Graphite,particulate matter formation,3.6286794997326784e-05
 ef,2050,BEV,Graphite,photochemical oxidant formation: human health,2.4182585576348514
 ef,2050,BEV,Graphite,water use,139.3596402447788
-ef,2050,ICEV-p,production,acidification,44.74595845285845
+ef,2050,ICEV-p,production,acidification,44.72171641564092
+ef,2050,ICEV-p,eol,acidification,0.02424203721753369
 ef,2050,ICEV-p,use,acidification,0.00044740140258287166
-ef,2050,ICEV-p,production,climate change,5789.583627109
+ef,2050,ICEV-p,production,climate change,5786.700943209552
+ef,2050,ICEV-p,eol,climate change,2.882683899448084
 ef,2050,ICEV-p,use,climate change,0.2035327997387348
-ef,2050,ICEV-p,production,climate change: biogenic,19.58918285452823
+ef,2050,ICEV-p,production,climate change: biogenic,19.329720050702004
+ef,2050,ICEV-p,eol,climate change: biogenic,0.2594628038262243
 ef,2050,ICEV-p,use,climate change: biogenic,3.049215321420622e-05
-ef,2050,ICEV-p,production,climate change: fossil,5753.7781748125135
+ef,2050,ICEV-p,production,climate change: fossil,5751.162748535887
+ef,2050,ICEV-p,eol,climate change: fossil,2.615426276626759
 ef,2050,ICEV-p,use,climate change: fossil,0.20343416179905766
-ef,2050,ICEV-p,production,climate change: land use and land use change,16.21626944195919
+ef,2050,ICEV-p,production,climate change: land use and land use change,16.20847462296409
+ef,2050,ICEV-p,eol,climate change: land use and land use change,0.0077948189951004224
 ef,2050,ICEV-p,use,climate change: land use and land use change,6.814578646300322e-05
-ef,2050,ICEV-p,production,ecotoxicity: freshwater,136794.4869399397
+ef,2050,ICEV-p,production,ecotoxicity: freshwater,136729.93443323593
+ef,2050,ICEV-p,eol,ecotoxicity: freshwater,64.55250670376535
 ef,2050,ICEV-p,use,ecotoxicity: freshwater,0.8696916494850027
-ef,2050,ICEV-p,production,"ecotoxicity: freshwater, inorganics ",107331.35021449979
+ef,2050,ICEV-p,production,"ecotoxicity: freshwater, inorganics ",107267.45585831488
+ef,2050,ICEV-p,eol,"ecotoxicity: freshwater, inorganics ",63.89435618491987
 ef,2050,ICEV-p,use,"ecotoxicity: freshwater, inorganics ",0.8361173305773476
-ef,2050,ICEV-p,production,"ecotoxicity: freshwater, organics ",29463.136725439857
+ef,2050,ICEV-p,production,"ecotoxicity: freshwater, organics ",29462.478574921013
+ef,2050,ICEV-p,eol,"ecotoxicity: freshwater, organics ",0.6581505188454707
 ef,2050,ICEV-p,use,"ecotoxicity: freshwater, organics ",0.03357431890765514
-ef,2050,ICEV-p,production,energy resources: non-renewable,72087.2130085215
+ef,2050,ICEV-p,production,energy resources: non-renewable,72070.01773003885
+ef,2050,ICEV-p,eol,energy resources: non-renewable,17.195278482655443
 ef,2050,ICEV-p,use,energy resources: non-renewable,2.75081569393474
-ef,2050,ICEV-p,production,eutrophication: freshwater,3.838072776690637
+ef,2050,ICEV-p,production,eutrophication: freshwater,3.8374484983209194
+ef,2050,ICEV-p,eol,eutrophication: freshwater,0.000624278369717788
 ef,2050,ICEV-p,use,eutrophication: freshwater,3.175722539955563e-06
-ef,2050,ICEV-p,production,eutrophication: marine,6.640518986705044
+ef,2050,ICEV-p,production,eutrophication: marine,6.637251626343717
+ef,2050,ICEV-p,eol,eutrophication: marine,0.003267360361326922
 ef,2050,ICEV-p,use,eutrophication: marine,9.12484588261585e-05
-ef,2050,ICEV-p,production,eutrophication: terrestrial,67.84490506402891
+ef,2050,ICEV-p,production,eutrophication: terrestrial,67.81739526782442
+ef,2050,ICEV-p,eol,eutrophication: terrestrial,0.027509796204488807
 ef,2050,ICEV-p,use,eutrophication: terrestrial,0.0013114818270389063
-ef,2050,ICEV-p,production,human toxicity: carcinogenic,1.0632814733975547e-05
+ef,2050,ICEV-p,production,human toxicity: carcinogenic,1.055905439652644e-05
+ef,2050,ICEV-p,eol,human toxicity: carcinogenic,7.376033744910697e-08
 ef,2050,ICEV-p,use,human toxicity: carcinogenic,6.161883319220106e-11
-ef,2050,ICEV-p,production,"human toxicity: carcinogenic, inorganics ",3.6299057526870075e-06
+ef,2050,ICEV-p,production,"human toxicity: carcinogenic, inorganics ",3.6289308160680643e-06
+ef,2050,ICEV-p,eol,"human toxicity: carcinogenic, inorganics ",9.749366189434542e-10
 ef,2050,ICEV-p,use,"human toxicity: carcinogenic, inorganics ",9.967096999064746e-12
-ef,2050,ICEV-p,production,"human toxicity: carcinogenic, organics ",7.002908981288538e-06
+ef,2050,ICEV-p,production,"human toxicity: carcinogenic, organics ",6.930123580458375e-06
+ef,2050,ICEV-p,eol,"human toxicity: carcinogenic, organics ",7.278540083016351e-08
 ef,2050,ICEV-p,use,"human toxicity: carcinogenic, organics ",5.1651736193136363e-11
-ef,2050,ICEV-p,production,human toxicity: non-carcinogenic,0.0003179718249901512
+ef,2050,ICEV-p,production,human toxicity: non-carcinogenic,0.00031787432580323194
+ef,2050,ICEV-p,eol,human toxicity: non-carcinogenic,9.749918691925046e-08
 ef,2050,ICEV-p,use,human toxicity: non-carcinogenic,1.0480118589998526e-09
-ef,2050,ICEV-p,production,"human toxicity: non-carcinogenic, inorganics ",0.00030247985050730025
+ef,2050,ICEV-p,production,"human toxicity: non-carcinogenic, inorganics ",0.0003023861234207755
+ef,2050,ICEV-p,eol,"human toxicity: non-carcinogenic, inorganics ",9.372708652471444e-08
 ef,2050,ICEV-p,use,"human toxicity: non-carcinogenic, inorganics ",7.251489262587989e-10
-ef,2050,ICEV-p,production,"human toxicity: non-carcinogenic, organics ",1.5491974482851002e-05
+ef,2050,ICEV-p,production,"human toxicity: non-carcinogenic, organics ",1.5488202382456464e-05
+ef,2050,ICEV-p,eol,"human toxicity: non-carcinogenic, organics ",3.772100394536044e-09
 ef,2050,ICEV-p,use,"human toxicity: non-carcinogenic, organics ",3.228629327410529e-10
-ef,2050,ICEV-p,production,ionising radiation: human health,278.00704200283644
+ef,2050,ICEV-p,production,ionising radiation: human health,277.86142959812037
+ef,2050,ICEV-p,eol,ionising radiation: human health,0.14561240471608608
 ef,2050,ICEV-p,use,ionising radiation: human health,0.0007086689147779892
-ef,2050,ICEV-p,production,land use,54731.778925512204
+ef,2050,ICEV-p,production,land use,54700.31603495601
+ef,2050,ICEV-p,eol,land use,31.462890556193386
 ef,2050,ICEV-p,use,land use,1.4727754419890746
-ef,2050,ICEV-p,production,material resources: metals/minerals,0.9749107510655743
+ef,2050,ICEV-p,production,material resources: metals/minerals,0.9748329264628416
+ef,2050,ICEV-p,eol,material resources: metals/minerals,7.782460273272296e-05
 ef,2050,ICEV-p,use,material resources: metals/minerals,8.769964451328698e-07
-ef,2050,ICEV-p,production,ozone depletion,0.00022913121713751612
+ef,2050,ICEV-p,production,ozone depletion,0.0002289670268437423
+ef,2050,ICEV-p,eol,ozone depletion,1.6419029377383092e-07
 ef,2050,ICEV-p,use,ozone depletion,5.649444810172967e-09
-ef,2050,ICEV-p,production,particulate matter formation,0.0005423877297932698
+ef,2050,ICEV-p,production,particulate matter formation,0.0005419386645350697
+ef,2050,ICEV-p,eol,particulate matter formation,4.4906525820008685e-07
 ef,2050,ICEV-p,use,particulate matter formation,8.185300090899314e-09
-ef,2050,ICEV-p,production,photochemical oxidant formation: human health,32.36061324442708
+ef,2050,ICEV-p,production,photochemical oxidant formation: human health,32.35265663379567
+ef,2050,ICEV-p,eol,photochemical oxidant formation: human health,0.00795661063140813
 ef,2050,ICEV-p,use,photochemical oxidant formation: human health,0.0007312291682802141
-ef,2050,ICEV-p,production,water use,3307.3073000787185
+ef,2050,ICEV-p,production,water use,3305.280961267482
+ef,2050,ICEV-p,eol,water use,2.0263388112366783
 ef,2050,ICEV-p,use,water use,0.013155949928593612
 ef,2050,ICEV-p,Steel,acidification,2.4173246666903654
 ef,2050,ICEV-p,Steel,climate change,694.4476149855192

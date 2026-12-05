@@ -1,49 +1,72 @@
 method,year,powertrain,block,category,value
-recipe,2020,BEV,production,climate change,18006.15074484845
+recipe,2020,BEV,production,climate change,17598.029316364493
+recipe,2020,BEV,eol,climate change,408.12142848395865
 recipe,2020,BEV,use,climate change,0.07866619830603191
-recipe,2020,BEV,production,climate change w bio,17982.516580261214
+recipe,2020,BEV,production,climate change w bio,17566.025234156725
+recipe,2020,BEV,eol,climate change w bio,416.49134610449033
 recipe,2020,BEV,use,climate change w bio,0.07905291998968292
-recipe,2020,BEV,production,acidification: terrestrial,119.65079105168807
+recipe,2020,BEV,production,acidification: terrestrial,117.49795671990665
+recipe,2020,BEV,eol,acidification: terrestrial,2.152834331781416
 recipe,2020,BEV,use,acidification: terrestrial,0.00022480061086069952
-recipe,2020,BEV,production,ecotoxicity: freshwater,8918.275898619884
+recipe,2020,BEV,production,ecotoxicity: freshwater,8875.10575502948
+recipe,2020,BEV,eol,ecotoxicity: freshwater,43.17014359040405
 recipe,2020,BEV,use,ecotoxicity: freshwater,0.011113819222383796
-recipe,2020,BEV,production,ecotoxicity: marine,11469.247505368725
+recipe,2020,BEV,production,ecotoxicity: marine,11412.424494541829
+recipe,2020,BEV,eol,ecotoxicity: marine,56.823010826896265
 recipe,2020,BEV,use,ecotoxicity: marine,0.014427444615576018
-recipe,2020,BEV,production,ecotoxicity: terrestrial,210229.82404957342
+recipe,2020,BEV,production,ecotoxicity: terrestrial,208705.43598439742
+recipe,2020,BEV,eol,ecotoxicity: terrestrial,1524.3880651760082
 recipe,2020,BEV,use,ecotoxicity: terrestrial,1.2696940637474803
-recipe,2020,BEV,production,energy resources depletion: non-renewable,4662.552660458549
+recipe,2020,BEV,production,energy resources depletion: non-renewable,4573.483379095079
+recipe,2020,BEV,eol,energy resources depletion: non-renewable,89.06928136347072
 recipe,2020,BEV,use,energy resources depletion: non-renewable,0.026093227628760242
-recipe,2020,BEV,production,eutrophication: freshwater,14.811445763679062
+recipe,2020,BEV,production,eutrophication: freshwater,14.597705263723176
+recipe,2020,BEV,eol,eutrophication: freshwater,0.2137404999558869
 recipe,2020,BEV,use,eutrophication: freshwater,3.381936307108445e-05
-recipe,2020,BEV,production,eutrophication: marine,1.5335590237402084
+recipe,2020,BEV,production,eutrophication: marine,1.432361265526044
+recipe,2020,BEV,eol,eutrophication: marine,0.10119775821416442
 recipe,2020,BEV,use,eutrophication: marine,4.83469034013541e-06
-recipe,2020,BEV,production,human toxicity: carcinogenic,7805.6810728039845
+recipe,2020,BEV,production,human toxicity: carcinogenic,7745.229732061385
+recipe,2020,BEV,eol,human toxicity: carcinogenic,60.45134074259898
 recipe,2020,BEV,use,human toxicity: carcinogenic,0.0066779929275328845
-recipe,2020,BEV,production,human toxicity: non-carcinogenic,131668.6782248447
+recipe,2020,BEV,production,human toxicity: non-carcinogenic,130639.2555620826
+recipe,2020,BEV,eol,human toxicity: non-carcinogenic,1029.4226627621138
 recipe,2020,BEV,use,human toxicity: non-carcinogenic,0.1591680191612045
-recipe,2020,BEV,production,ionising radiation,1241.9784048239844
+recipe,2020,BEV,production,ionising radiation,1203.827306786275
+recipe,2020,BEV,eol,ionising radiation,38.15109803770951
 recipe,2020,BEV,use,ionising radiation,0.02891218498964608
-recipe,2020,BEV,production,land use,606.1871855555138
+recipe,2020,BEV,production,land use,597.2695283249525
+recipe,2020,BEV,eol,land use,8.917657230561266
 recipe,2020,BEV,use,land use,0.007617544009253185
-recipe,2020,BEV,production,material resources: metals/minerals,1507.2140092089458
+recipe,2020,BEV,production,material resources: metals/minerals,1488.5452489526413
+recipe,2020,BEV,eol,material resources: metals/minerals,18.668760256304562
 recipe,2020,BEV,use,material resources: metals/minerals,0.001231698527056708
-recipe,2020,BEV,production,ozone depletion,0.007535861429533703
+recipe,2020,BEV,production,ozone depletion,0.007372857206964937
+recipe,2020,BEV,eol,ozone depletion,0.00016300422256876565
 recipe,2020,BEV,use,ozone depletion,3.6803003706302036e-08
-recipe,2020,BEV,production,particulate matter formation,41.777878979241756
+recipe,2020,BEV,production,particulate matter formation,40.9477583814397
+recipe,2020,BEV,eol,particulate matter formation,0.8301205978020597
 recipe,2020,BEV,use,particulate matter formation,8.918811202607017e-05
-recipe,2020,BEV,production,photochemical oxidant formation: human health,44.38038304002336
+recipe,2020,BEV,production,photochemical oxidant formation: human health,43.608682735333296
+recipe,2020,BEV,eol,photochemical oxidant formation: human health,0.7717003046900619
 recipe,2020,BEV,use,photochemical oxidant formation: human health,0.00017662173137716357
-recipe,2020,BEV,production,photochemical oxidant formation: terrestrial ecosystems,46.907957065296166
+recipe,2020,BEV,production,photochemical oxidant formation: terrestrial ecosystems,46.114818632921015
+recipe,2020,BEV,eol,photochemical oxidant formation: terrestrial ecosystems,0.7931384323751522
 recipe,2020,BEV,use,photochemical oxidant formation: terrestrial ecosystems,0.00019057386166228103
-recipe,2020,BEV,production,water use,277.08693977098636
+recipe,2020,BEV,production,water use,272.33217734349523
+recipe,2020,BEV,eol,water use,4.754762427491148
 recipe,2020,BEV,use,water use,0.0006037092359076567
-recipe,2020,BEV,production,energy resources: non-renewable,238379.3918896759
+recipe,2020,BEV,production,energy resources: non-renewable,233555.56089878568
+recipe,2020,BEV,eol,energy resources: non-renewable,4823.830990890222
 recipe,2020,BEV,use,energy resources: non-renewable,1.765402877980657
-recipe,2020,BEV,production,energy resources: renewable,58989.110570568
+recipe,2020,BEV,production,energy resources: renewable,57471.01784997379
+recipe,2020,BEV,eol,energy resources: renewable,1518.0927205942153
 recipe,2020,BEV,use,energy resources: renewable,0.603140860501951
-recipe,2020,BEV,production,total,297368.5024602439
+recipe,2020,BEV,production,total,291026.5787487595
+recipe,2020,BEV,eol,total,6341.923711484376
 recipe,2020,BEV,use,total,2.3685437384826065
 recipe,2020,BEV,production,Human noise impacts,-0.0
+recipe,2020,BEV,eol,Human noise impacts,0.0
 recipe,2020,BEV,use,Human noise impacts,6753.585874882992
 recipe,2020,BEV,Steel,climate change,1085.931323928686
 recipe,2020,BEV,Steel,acidification: terrestrial,2.701403110474508
@@ -206,50 +229,73 @@ recipe,2020,BEV,Graphite,water use,6.6890761368697795
 recipe,2020,BEV,Graphite,energy resources: non-renewable,17516.079189185573
 recipe,2020,BEV,Graphite,energy resources: renewable,2657.9405855945424
 recipe,2020,ICEV-p,production,climate change,11317.159171109191
+recipe,2020,ICEV-p,eol,climate change,0.0
 recipe,2020,ICEV-p,use,climate change,0.2597223004049724
 recipe,2020,ICEV-p,production,climate change w bio,11278.350691904354
+recipe,2020,ICEV-p,eol,climate change w bio,0.0
 recipe,2020,ICEV-p,use,climate change w bio,0.2598163392436322
 recipe,2020,ICEV-p,production,acidification: terrestrial,45.794527526584424
+recipe,2020,ICEV-p,eol,acidification: terrestrial,0.0
 recipe,2020,ICEV-p,use,acidification: terrestrial,0.00040767079374013656
 recipe,2020,ICEV-p,production,ecotoxicity: freshwater,4429.499702856022
+recipe,2020,ICEV-p,eol,ecotoxicity: freshwater,0.0
 recipe,2020,ICEV-p,use,ecotoxicity: freshwater,0.0028644019972875606
 recipe,2020,ICEV-p,production,ecotoxicity: marine,5706.745401305376
+recipe,2020,ICEV-p,eol,ecotoxicity: marine,0.0
 recipe,2020,ICEV-p,use,ecotoxicity: marine,0.004671161915215587
 recipe,2020,ICEV-p,production,ecotoxicity: terrestrial,51917.17044464624
+recipe,2020,ICEV-p,eol,ecotoxicity: terrestrial,0.0
 recipe,2020,ICEV-p,use,ecotoxicity: terrestrial,1.8536549142841272
 recipe,2020,ICEV-p,production,energy resources depletion: non-renewable,2889.1460610984504
+recipe,2020,ICEV-p,eol,energy resources depletion: non-renewable,0.0
 recipe,2020,ICEV-p,use,energy resources depletion: non-renewable,0.07743939319702446
 recipe,2020,ICEV-p,production,eutrophication: freshwater,6.796632065617675
+recipe,2020,ICEV-p,eol,eutrophication: freshwater,0.0
 recipe,2020,ICEV-p,use,eutrophication: freshwater,2.004743498493593e-05
 recipe,2020,ICEV-p,production,eutrophication: marine,0.9307725124113054
+recipe,2020,ICEV-p,eol,eutrophication: marine,0.0
 recipe,2020,ICEV-p,use,eutrophication: marine,9.103659065041585e-06
 recipe,2020,ICEV-p,production,human toxicity: carcinogenic,5706.284436818779
+recipe,2020,ICEV-p,eol,human toxicity: carcinogenic,0.0
 recipe,2020,ICEV-p,use,human toxicity: carcinogenic,0.00586105380593974
 recipe,2020,ICEV-p,production,human toxicity: non-carcinogenic,51800.42594908949
+recipe,2020,ICEV-p,eol,human toxicity: non-carcinogenic,0.0
 recipe,2020,ICEV-p,use,human toxicity: non-carcinogenic,0.08821887440908072
 recipe,2020,ICEV-p,production,ionising radiation,653.8030214220184
+recipe,2020,ICEV-p,eol,ionising radiation,0.0
 recipe,2020,ICEV-p,use,ionising radiation,0.0053672659584603835
 recipe,2020,ICEV-p,production,land use,301.9568316079264
+recipe,2020,ICEV-p,eol,land use,0.0
 recipe,2020,ICEV-p,use,land use,0.008191402673095545
 recipe,2020,ICEV-p,production,material resources: metals/minerals,374.830842736324
+recipe,2020,ICEV-p,eol,material resources: metals/minerals,0.0
 recipe,2020,ICEV-p,use,material resources: metals/minerals,0.001084645883139368
 recipe,2020,ICEV-p,production,ozone depletion,0.004629281564602403
+recipe,2020,ICEV-p,eol,ozone depletion,0.0
 recipe,2020,ICEV-p,use,ozone depletion,7.560869308230083e-07
 recipe,2020,ICEV-p,production,particulate matter formation,17.98458267320536
+recipe,2020,ICEV-p,eol,particulate matter formation,0.0
 recipe,2020,ICEV-p,use,particulate matter formation,0.00013891609510506683
 recipe,2020,ICEV-p,production,photochemical oxidant formation: human health,25.462415608558018
+recipe,2020,ICEV-p,eol,photochemical oxidant formation: human health,0.0
 recipe,2020,ICEV-p,use,photochemical oxidant formation: human health,0.0003408711826278771
 recipe,2020,ICEV-p,production,photochemical oxidant formation: terrestrial ecosystems,27.34647436901603
+recipe,2020,ICEV-p,eol,photochemical oxidant formation: terrestrial ecosystems,0.0
 recipe,2020,ICEV-p,use,photochemical oxidant formation: terrestrial ecosystems,0.0004034586842751837
 recipe,2020,ICEV-p,production,water use,94.88040395102078
+recipe,2020,ICEV-p,eol,water use,0.0
 recipe,2020,ICEV-p,use,water use,0.00043502315740145736
 recipe,2020,ICEV-p,production,energy resources: non-renewable,145512.38432355755
+recipe,2020,ICEV-p,eol,energy resources: non-renewable,0.0
 recipe,2020,ICEV-p,use,energy resources: non-renewable,3.6725327133849865
 recipe,2020,ICEV-p,production,energy resources: renewable,25549.98258780219
+recipe,2020,ICEV-p,eol,energy resources: renewable,0.0
 recipe,2020,ICEV-p,use,energy resources: renewable,0.1878209234050465
 recipe,2020,ICEV-p,production,total,171062.36691135974
+recipe,2020,ICEV-p,eol,total,0.0
 recipe,2020,ICEV-p,use,total,3.8603536367900326
 recipe,2020,ICEV-p,production,Human noise impacts,0.0
+recipe,2020,ICEV-p,eol,Human noise impacts,0.0
 recipe,2020,ICEV-p,use,Human noise impacts,24776.846433011815
 recipe,2020,ICEV-p,Steel,climate change,1278.0224092717406
 recipe,2020,ICEV-p,Steel,acidification: terrestrial,3.1983021620358105
@@ -411,51 +457,74 @@ recipe,2020,ICEV-p,Graphite,photochemical oxidant formation: terrestrial ecosyst
 recipe,2020,ICEV-p,Graphite,water use,0.0
 recipe,2020,ICEV-p,Graphite,energy resources: non-renewable,0.0
 recipe,2020,ICEV-p,Graphite,energy resources: renewable,0.0
-recipe,2030,BEV,production,climate change,12303.626835951369
+recipe,2030,BEV,production,climate change,12017.513287799207
+recipe,2030,BEV,eol,climate change,286.1135481521616
 recipe,2030,BEV,use,climate change,0.03988753291895788
-recipe,2030,BEV,production,climate change w bio,12291.356365262714
+recipe,2030,BEV,production,climate change w bio,11996.394282109242
+recipe,2030,BEV,eol,climate change w bio,294.9620831534727
 recipe,2030,BEV,use,climate change w bio,0.039938332839926274
-recipe,2030,BEV,production,acidification: terrestrial,85.8412835128608
+recipe,2030,BEV,production,acidification: terrestrial,84.24612152752053
+recipe,2030,BEV,eol,acidification: terrestrial,1.5951619853402756
 recipe,2030,BEV,use,acidification: terrestrial,0.00014763281450082705
-recipe,2030,BEV,production,ecotoxicity: freshwater,7621.586694641854
+recipe,2030,BEV,production,ecotoxicity: freshwater,7581.024476565487
+recipe,2030,BEV,eol,ecotoxicity: freshwater,40.562218076367046
 recipe,2030,BEV,use,ecotoxicity: freshwater,0.010285798737264061
-recipe,2030,BEV,production,ecotoxicity: marine,9822.792897111454
+recipe,2030,BEV,production,ecotoxicity: marine,9769.65853469247
+recipe,2030,BEV,eol,ecotoxicity: marine,53.13436241898484
 recipe,2030,BEV,use,ecotoxicity: marine,0.013293977550906638
-recipe,2030,BEV,production,ecotoxicity: terrestrial,184731.81779435315
+recipe,2030,BEV,production,ecotoxicity: terrestrial,183250.56997607066
+recipe,2030,BEV,eol,ecotoxicity: terrestrial,1481.2478182824889
 recipe,2030,BEV,use,ecotoxicity: terrestrial,1.2249752329517336
-recipe,2030,BEV,production,energy resources depletion: non-renewable,3248.999899116213
+recipe,2030,BEV,production,energy resources depletion: non-renewable,3190.680500938731
+recipe,2030,BEV,eol,energy resources depletion: non-renewable,58.319398177481936
 recipe,2030,BEV,use,energy resources depletion: non-renewable,0.016245649022381042
-recipe,2030,BEV,production,eutrophication: freshwater,10.331537735173672
+recipe,2030,BEV,production,eutrophication: freshwater,10.21041270004868
+recipe,2030,BEV,eol,eutrophication: freshwater,0.12112503512499108
 recipe,2030,BEV,use,eutrophication: freshwater,1.5147144967927273e-05
-recipe,2030,BEV,production,eutrophication: marine,1.309775666816255
+recipe,2030,BEV,production,eutrophication: marine,1.2147925567805484
+recipe,2030,BEV,eol,eutrophication: marine,0.09498311003570667
 recipe,2030,BEV,use,eutrophication: marine,3.321953132880386e-06
-recipe,2030,BEV,production,human toxicity: carcinogenic,6925.79647412667
+recipe,2030,BEV,production,human toxicity: carcinogenic,6875.9242135070435
+recipe,2030,BEV,eol,human toxicity: carcinogenic,49.872260619625685
 recipe,2030,BEV,use,human toxicity: carcinogenic,0.00533936332027958
-recipe,2030,BEV,production,human toxicity: non-carcinogenic,107571.2301035259
+recipe,2030,BEV,production,human toxicity: non-carcinogenic,106681.95965817715
+recipe,2030,BEV,eol,human toxicity: non-carcinogenic,889.2704453487482
 recipe,2030,BEV,use,human toxicity: non-carcinogenic,0.13221520202785964
-recipe,2030,BEV,production,ionising radiation,923.6968748319377
+recipe,2030,BEV,production,ionising radiation,896.5550347103483
+recipe,2030,BEV,eol,ionising radiation,27.14184012158941
 recipe,2030,BEV,use,ionising radiation,0.021448060470810944
-recipe,2030,BEV,production,land use,535.2936328476642
+recipe,2030,BEV,production,land use,526.3603747547133
+recipe,2030,BEV,eol,land use,8.933258092950785
 recipe,2030,BEV,use,land use,0.0074525615940793585
-recipe,2030,BEV,production,material resources: metals/minerals,1184.6288585789127
+recipe,2030,BEV,production,material resources: metals/minerals,1165.8892185737939
+recipe,2030,BEV,eol,material resources: metals/minerals,18.73964000511888
 recipe,2030,BEV,use,material resources: metals/minerals,0.0011569722711298738
-recipe,2030,BEV,production,ozone depletion,0.006166580449373668
+recipe,2030,BEV,production,ozone depletion,0.006031387403074584
+recipe,2030,BEV,eol,ozone depletion,0.00013519304629908396
 recipe,2030,BEV,use,ozone depletion,2.0357526896342114e-08
-recipe,2030,BEV,production,particulate matter formation,29.977475635459303
+recipe,2030,BEV,production,particulate matter formation,29.338929875782835
+recipe,2030,BEV,eol,particulate matter formation,0.6385457596764693
 recipe,2030,BEV,use,particulate matter formation,6.374449349729115e-05
-recipe,2030,BEV,production,photochemical oxidant formation: human health,31.496177702820482
+recipe,2030,BEV,production,photochemical oxidant formation: human health,30.964889052543953
+recipe,2030,BEV,eol,photochemical oxidant formation: human health,0.5312886502765293
 recipe,2030,BEV,use,photochemical oxidant formation: human health,0.00012866778612904782
-recipe,2030,BEV,production,photochemical oxidant formation: terrestrial ecosystems,33.73037158397504
+recipe,2030,BEV,production,photochemical oxidant formation: terrestrial ecosystems,33.181444002834006
+recipe,2030,BEV,eol,photochemical oxidant formation: terrestrial ecosystems,0.5489275811410381
 recipe,2030,BEV,use,photochemical oxidant formation: terrestrial ecosystems,0.000141441012940298
-recipe,2030,BEV,production,water use,258.47092271901397
+recipe,2030,BEV,production,water use,254.17229402437025
+recipe,2030,BEV,eol,water use,4.298628694643724
 recipe,2030,BEV,use,water use,0.0004842282922487681
-recipe,2030,BEV,production,energy resources: non-renewable,167484.55937632537
+recipe,2030,BEV,production,energy resources: non-renewable,164277.49498124514
+recipe,2030,BEV,eol,energy resources: non-renewable,3207.0643950802432
 recipe,2030,BEV,use,energy resources: non-renewable,1.1642708249283338
-recipe,2030,BEV,production,energy resources: renewable,75765.9597522333
+recipe,2030,BEV,production,energy resources: renewable,73694.34783364805
+recipe,2030,BEV,eol,energy resources: renewable,2071.6119185852526
 recipe,2030,BEV,use,energy resources: renewable,0.7444185023172746
-recipe,2030,BEV,production,total,243250.51912855863
+recipe,2030,BEV,production,total,237971.84281489314
+recipe,2030,BEV,eol,total,5278.676313665496
 recipe,2030,BEV,use,total,1.908689327245609
 recipe,2030,BEV,production,Human noise impacts,0.0
+recipe,2030,BEV,eol,Human noise impacts,0.0
 recipe,2030,BEV,use,Human noise impacts,6753.585874882992
 recipe,2030,BEV,Steel,climate change,911.0755661392698
 recipe,2030,BEV,Steel,acidification: terrestrial,2.05785397349559
@@ -617,51 +686,74 @@ recipe,2030,BEV,Graphite,photochemical oxidant formation: terrestrial ecosystems
 recipe,2030,BEV,Graphite,water use,4.177551641827007
 recipe,2030,BEV,Graphite,energy resources: non-renewable,9626.523265523838
 recipe,2030,BEV,Graphite,energy resources: renewable,2698.3374847128043
-recipe,2030,ICEV-p,production,climate change,8835.997549073996
+recipe,2030,ICEV-p,production,climate change,8831.578804977593
+recipe,2030,ICEV-p,eol,climate change,4.4187440964032305
 recipe,2030,ICEV-p,use,climate change,0.22457319199930809
-recipe,2030,ICEV-p,production,climate change w bio,8806.013331379847
+recipe,2030,ICEV-p,production,climate change w bio,8801.49286383203
+recipe,2030,ICEV-p,eol,climate change w bio,4.520467547815768
 recipe,2030,ICEV-p,use,climate change w bio,0.2245599624297761
-recipe,2030,ICEV-p,production,acidification: terrestrial,37.55454676929739
+recipe,2030,ICEV-p,production,acidification: terrestrial,37.533640342616465
+recipe,2030,ICEV-p,eol,acidification: terrestrial,0.02090642668092567
 recipe,2030,ICEV-p,use,acidification: terrestrial,0.0003320359183628148
-recipe,2030,ICEV-p,production,ecotoxicity: freshwater,4486.022509476021
+recipe,2030,ICEV-p,production,ecotoxicity: freshwater,4485.010306337721
+recipe,2030,ICEV-p,eol,ecotoxicity: freshwater,1.0122031382996897
 recipe,2030,ICEV-p,use,ecotoxicity: freshwater,0.0025186825574530503
-recipe,2030,ICEV-p,production,ecotoxicity: marine,5791.1887628373715
+recipe,2030,ICEV-p,production,ecotoxicity: marine,5789.858472326617
+recipe,2030,ICEV-p,eol,ecotoxicity: marine,1.330290510754631
 recipe,2030,ICEV-p,use,ecotoxicity: marine,0.003965508291873681
-recipe,2030,ICEV-p,production,ecotoxicity: terrestrial,56035.97876204104
+recipe,2030,ICEV-p,production,ecotoxicity: terrestrial,56016.84514732045
+recipe,2030,ICEV-p,eol,ecotoxicity: terrestrial,19.1336147205917
 recipe,2030,ICEV-p,use,ecotoxicity: terrestrial,1.3682954599772668
-recipe,2030,ICEV-p,production,energy resources depletion: non-renewable,2287.339588336744
+recipe,2030,ICEV-p,production,energy resources depletion: non-renewable,2286.5788317814595
+recipe,2030,ICEV-p,eol,energy resources depletion: non-renewable,0.7607565552843056
 recipe,2030,ICEV-p,use,energy resources depletion: non-renewable,0.06906886695394673
-recipe,2030,ICEV-p,production,eutrophication: freshwater,5.323643139434536
+recipe,2030,ICEV-p,production,eutrophication: freshwater,5.322092118139489
+recipe,2030,ICEV-p,eol,eutrophication: freshwater,0.0015510212950467343
 recipe,2030,ICEV-p,use,eutrophication: freshwater,7.124392307923585e-06
-recipe,2030,ICEV-p,production,eutrophication: marine,0.8760813232097824
+recipe,2030,ICEV-p,production,eutrophication: marine,0.8748667004497851
+recipe,2030,ICEV-p,eol,eutrophication: marine,0.0012146227599972948
 recipe,2030,ICEV-p,use,eutrophication: marine,7.970875147539055e-06
-recipe,2030,ICEV-p,production,human toxicity: carcinogenic,5624.665214219213
+recipe,2030,ICEV-p,production,human toxicity: carcinogenic,5623.977368865297
+recipe,2030,ICEV-p,eol,human toxicity: carcinogenic,0.6878453539161782
 recipe,2030,ICEV-p,use,human toxicity: carcinogenic,0.004857887804562651
-recipe,2030,ICEV-p,production,human toxicity: non-carcinogenic,50564.01458146556
+recipe,2030,ICEV-p,production,human toxicity: non-carcinogenic,50551.19950270974
+recipe,2030,ICEV-p,eol,human toxicity: non-carcinogenic,12.815078755825207
 recipe,2030,ICEV-p,use,human toxicity: non-carcinogenic,0.06934837932837412
-recipe,2030,ICEV-p,production,ionising radiation,513.6749991076516
+recipe,2030,ICEV-p,production,ionising radiation,513.3323578412525
+recipe,2030,ICEV-p,eol,ionising radiation,0.3426412663991855
 recipe,2030,ICEV-p,use,ionising radiation,0.003395767682760824
-recipe,2030,ICEV-p,production,land use,318.3479321621955
+recipe,2030,ICEV-p,production,land use,318.20317268570744
+recipe,2030,ICEV-p,eol,land use,0.14475947648805013
 recipe,2030,ICEV-p,use,land use,0.008151559995471663
-recipe,2030,ICEV-p,production,material resources: metals/minerals,392.05496576470586
+recipe,2030,ICEV-p,production,material resources: metals/minerals,391.8133369743215
+recipe,2030,ICEV-p,eol,material resources: metals/minerals,0.24162879038434243
 recipe,2030,ICEV-p,use,material resources: metals/minerals,0.0010086954817900879
-recipe,2030,ICEV-p,production,ozone depletion,0.0042419638487019
+recipe,2030,ICEV-p,production,ozone depletion,0.004239698131685526
+recipe,2030,ICEV-p,eol,ozone depletion,2.2657170163735475e-06
 recipe,2030,ICEV-p,use,ozone depletion,7.404204364204737e-07
-recipe,2030,ICEV-p,production,particulate matter formation,14.729761661607489
+recipe,2030,ICEV-p,production,particulate matter formation,14.721504272628021
+recipe,2030,ICEV-p,eol,particulate matter formation,0.008257388979468268
 recipe,2030,ICEV-p,use,particulate matter formation,0.00011167702109216632
-recipe,2030,ICEV-p,production,photochemical oxidant formation: human health,20.625408874995316
+recipe,2030,ICEV-p,production,photochemical oxidant formation: human health,20.618123679765212
+recipe,2030,ICEV-p,eol,photochemical oxidant formation: human health,0.007285195230101982
 recipe,2030,ICEV-p,use,photochemical oxidant formation: human health,0.0002968907066624515
-recipe,2030,ICEV-p,production,photochemical oxidant formation: terrestrial ecosystems,22.45331184499711
+recipe,2030,ICEV-p,production,photochemical oxidant formation: terrestrial ecosystems,22.445784466659074
+recipe,2030,ICEV-p,eol,photochemical oxidant formation: terrestrial ecosystems,0.007527378338036502
 recipe,2030,ICEV-p,use,photochemical oxidant formation: terrestrial ecosystems,0.00035572396061903826
-recipe,2030,ICEV-p,production,water use,90.47611005116022
+recipe,2030,ICEV-p,production,water use,90.42077893918992
+recipe,2030,ICEV-p,eol,water use,0.05533111197030175
 recipe,2030,ICEV-p,use,water use,0.0003723920155560627
-recipe,2030,ICEV-p,production,energy resources: non-renewable,115348.67204276758
+recipe,2030,ICEV-p,production,energy resources: non-renewable,115307.0514537157
+recipe,2030,ICEV-p,eol,energy resources: non-renewable,41.620589051869096
 recipe,2030,ICEV-p,use,energy resources: non-renewable,3.249675655694509
-recipe,2030,ICEV-p,production,energy resources: renewable,40887.095799214534
+recipe,2030,ICEV-p,production,energy resources: renewable,40860.44230048987
+recipe,2030,ICEV-p,eol,energy resources: renewable,26.65349872466507
 recipe,2030,ICEV-p,use,energy resources: renewable,0.27080361677926
-recipe,2030,ICEV-p,production,total,156235.76784198207
+recipe,2030,ICEV-p,production,total,156167.49375420553
+recipe,2030,ICEV-p,eol,total,68.27408777653416
 recipe,2030,ICEV-p,use,total,3.5204792724737706
 recipe,2030,ICEV-p,production,Human noise impacts,0.0
+recipe,2030,ICEV-p,eol,Human noise impacts,0.0
 recipe,2030,ICEV-p,use,Human noise impacts,24776.846433011815
 recipe,2030,ICEV-p,Steel,climate change,991.0038484943705
 recipe,2030,ICEV-p,Steel,acidification: terrestrial,2.2427036863449543
@@ -823,51 +915,74 @@ recipe,2030,ICEV-p,Graphite,photochemical oxidant formation: terrestrial ecosyst
 recipe,2030,ICEV-p,Graphite,water use,0.05221939552283757
 recipe,2030,ICEV-p,Graphite,energy resources: non-renewable,120.33154081904796
 recipe,2030,ICEV-p,Graphite,energy resources: renewable,33.729218558910055
-recipe,2040,BEV,production,climate change,9459.679383386101
+recipe,2040,BEV,production,climate change,9258.093721637399
+recipe,2040,BEV,eol,climate change,201.5856617487018
 recipe,2040,BEV,use,climate change,0.03338286754219425
-recipe,2040,BEV,production,climate change w bio,9465.96436361069
+recipe,2040,BEV,production,climate change w bio,9254.93994384936
+recipe,2040,BEV,eol,climate change w bio,211.02441976132985
 recipe,2040,BEV,use,climate change w bio,0.033425707244075176
-recipe,2040,BEV,production,acidification: terrestrial,79.22700468904229
+recipe,2040,BEV,production,acidification: terrestrial,77.81911590653273
+recipe,2040,BEV,eol,acidification: terrestrial,1.407888782509554
 recipe,2040,BEV,use,acidification: terrestrial,0.00012961286966598623
-recipe,2040,BEV,production,ecotoxicity: freshwater,7412.143960625645
+recipe,2040,BEV,production,ecotoxicity: freshwater,7372.962070156476
+recipe,2040,BEV,eol,ecotoxicity: freshwater,39.1818904691694
 recipe,2040,BEV,use,ecotoxicity: freshwater,0.010477658598866076
-recipe,2040,BEV,production,ecotoxicity: marine,9556.176688478003
+recipe,2040,BEV,production,ecotoxicity: marine,9505.021047760249
+recipe,2040,BEV,eol,ecotoxicity: marine,51.15564071775495
 recipe,2040,BEV,use,ecotoxicity: marine,0.01348669168544401
-recipe,2040,BEV,production,ecotoxicity: terrestrial,184191.20564121555
+recipe,2040,BEV,production,ecotoxicity: terrestrial,182718.52434109518
+recipe,2040,BEV,eol,ecotoxicity: terrestrial,1472.6813001203568
 recipe,2040,BEV,use,ecotoxicity: terrestrial,1.2033596798430661
-recipe,2040,BEV,production,energy resources depletion: non-renewable,2569.1807983854615
+recipe,2040,BEV,production,energy resources depletion: non-renewable,2532.2796714288916
+recipe,2040,BEV,eol,energy resources depletion: non-renewable,36.90112695656968
 recipe,2040,BEV,use,energy resources depletion: non-renewable,0.014662849831543494
-recipe,2040,BEV,production,eutrophication: freshwater,8.87568305819818
+recipe,2040,BEV,production,eutrophication: freshwater,8.798732562692287
+recipe,2040,BEV,eol,eutrophication: freshwater,0.07695049550589302
 recipe,2040,BEV,use,eutrophication: freshwater,1.023928020226808e-05
-recipe,2040,BEV,production,eutrophication: marine,1.2606432148256828
+recipe,2040,BEV,production,eutrophication: marine,1.1686459054652631
+recipe,2040,BEV,eol,eutrophication: marine,0.09199730936041958
 recipe,2040,BEV,use,eutrophication: marine,3.123486429661877e-06
-recipe,2040,BEV,production,human toxicity: carcinogenic,6654.633204541202
+recipe,2040,BEV,production,human toxicity: carcinogenic,6612.443451078587
+recipe,2040,BEV,eol,human toxicity: carcinogenic,42.189753462615386
 recipe,2040,BEV,use,human toxicity: carcinogenic,0.005002783426510386
-recipe,2040,BEV,production,human toxicity: non-carcinogenic,101982.54243789929
+recipe,2040,BEV,production,human toxicity: non-carcinogenic,101181.07567490818
+recipe,2040,BEV,eol,human toxicity: non-carcinogenic,801.466762991113
 recipe,2040,BEV,use,human toxicity: non-carcinogenic,0.12734564165083218
-recipe,2040,BEV,production,ionising radiation,690.1615982690784
+recipe,2040,BEV,production,ionising radiation,673.4930370279185
+recipe,2040,BEV,eol,ionising radiation,16.668561241159818
 recipe,2040,BEV,use,ionising radiation,0.021201782536343885
-recipe,2040,BEV,production,land use,524.8876677913686
+recipe,2040,BEV,production,land use,516.2677395689216
+recipe,2040,BEV,eol,land use,8.619928222447015
 recipe,2040,BEV,use,land use,0.007427994248668684
-recipe,2040,BEV,production,material resources: metals/minerals,1177.43840592422
+recipe,2040,BEV,production,material resources: metals/minerals,1158.5646202221726
+recipe,2040,BEV,eol,material resources: metals/minerals,18.873785702047353
 recipe,2040,BEV,use,material resources: metals/minerals,0.0011763145723775901
-recipe,2040,BEV,production,ozone depletion,0.005578189196462867
+recipe,2040,BEV,production,ozone depletion,0.005464649084850786
+recipe,2040,BEV,eol,ozone depletion,0.00011354011161208005
 recipe,2040,BEV,use,ozone depletion,1.8099913164423837e-08
-recipe,2040,BEV,production,particulate matter formation,27.380157573656245
+recipe,2040,BEV,production,particulate matter formation,26.809913228821994
+recipe,2040,BEV,eol,particulate matter formation,0.5702443448342506
 recipe,2040,BEV,use,particulate matter formation,5.750230860520155e-05
-recipe,2040,BEV,production,photochemical oxidant formation: human health,27.184184340787766
+recipe,2040,BEV,production,photochemical oxidant formation: human health,26.782542500855886
+recipe,2040,BEV,eol,photochemical oxidant formation: human health,0.4016418399318805
 recipe,2040,BEV,use,photochemical oxidant formation: human health,0.00011774257797468791
-recipe,2040,BEV,production,photochemical oxidant formation: terrestrial ecosystems,29.351445882629505
+recipe,2040,BEV,production,photochemical oxidant formation: terrestrial ecosystems,28.93494850722919
+recipe,2040,BEV,eol,photochemical oxidant formation: terrestrial ecosystems,0.4164973754003134
 recipe,2040,BEV,use,photochemical oxidant formation: terrestrial ecosystems,0.00013036692609226478
-recipe,2040,BEV,production,water use,246.0435808442539
+recipe,2040,BEV,production,water use,242.14375200353538
+recipe,2040,BEV,eol,water use,3.899828840718537
 recipe,2040,BEV,use,water use,0.00045015662599925976
-recipe,2040,BEV,production,energy resources: non-renewable,132035.95600821057
+recipe,2040,BEV,production,energy resources: non-renewable,130009.08522213959
+recipe,2040,BEV,eol,energy resources: non-renewable,2026.8707860709794
 recipe,2040,BEV,use,energy resources: non-renewable,1.0877548413813023
-recipe,2040,BEV,production,energy resources: renewable,90916.82420783273
+recipe,2040,BEV,production,energy resources: renewable,88345.20952038
+recipe,2040,BEV,eol,energy resources: renewable,2571.6146874527285
 recipe,2040,BEV,use,energy resources: renewable,0.8230146231471174
-recipe,2040,BEV,production,total,222952.78021604326
+recipe,2040,BEV,production,total,218354.29474251956
+recipe,2040,BEV,eol,total,4598.485473523707
 recipe,2040,BEV,use,total,1.9107694645284197
 recipe,2040,BEV,production,Human noise impacts,0.0
+recipe,2040,BEV,eol,Human noise impacts,0.0
 recipe,2040,BEV,use,Human noise impacts,6753.585874882992
 recipe,2040,BEV,Steel,climate change,756.090742385092
 recipe,2040,BEV,Steel,acidification: terrestrial,1.7069057583331273
@@ -1029,51 +1144,74 @@ recipe,2040,BEV,Graphite,photochemical oxidant formation: terrestrial ecosystems
 recipe,2040,BEV,Graphite,water use,3.6069518986681435
 recipe,2040,BEV,Graphite,energy resources: non-renewable,7299.840184173162
 recipe,2040,BEV,Graphite,energy resources: renewable,3616.9211553803657
-recipe,2040,ICEV-p,production,climate change,6877.429706807045
+recipe,2040,ICEV-p,production,climate change,6873.936572159237
+recipe,2040,ICEV-p,eol,climate change,3.4931346478079304
 recipe,2040,ICEV-p,use,climate change,0.20438089722862074
-recipe,2040,ICEV-p,production,climate change w bio,6859.76347103878
+recipe,2040,ICEV-p,production,climate change w bio,6856.162370245818
+recipe,2040,ICEV-p,eol,climate change w bio,3.6011007929620718
 recipe,2040,ICEV-p,use,climate change w bio,0.20416593389869458
-recipe,2040,ICEV-p,production,acidification: terrestrial,33.907071405747814
+recipe,2040,ICEV-p,production,acidification: terrestrial,33.888379927515295
+recipe,2040,ICEV-p,eol,acidification: terrestrial,0.018691478232516316
 recipe,2040,ICEV-p,use,acidification: terrestrial,0.0002952082180966789
-recipe,2040,ICEV-p,production,ecotoxicity: freshwater,4428.165846791434
+recipe,2040,ICEV-p,production,ecotoxicity: freshwater,4427.083808211259
+recipe,2040,ICEV-p,eol,ecotoxicity: freshwater,1.0820385801756913
 recipe,2040,ICEV-p,use,ecotoxicity: freshwater,0.0023697672317321006
-recipe,2040,ICEV-p,production,ecotoxicity: marine,5733.251727393909
+recipe,2040,ICEV-p,production,ecotoxicity: marine,5731.831369995168
+recipe,2040,ICEV-p,eol,ecotoxicity: marine,1.4203573987416682
 recipe,2040,ICEV-p,use,ecotoxicity: marine,0.003665420451434219
-recipe,2040,ICEV-p,production,ecotoxicity: terrestrial,56630.19508434202
+recipe,2040,ICEV-p,production,ecotoxicity: terrestrial,56611.055918016114
+recipe,2040,ICEV-p,eol,ecotoxicity: terrestrial,19.139166325907766
 recipe,2040,ICEV-p,use,ecotoxicity: terrestrial,1.1731155364163777
-recipe,2040,ICEV-p,production,energy resources depletion: non-renewable,1814.5597418149473
+recipe,2040,ICEV-p,production,energy resources depletion: non-renewable,1814.0638627304309
+recipe,2040,ICEV-p,eol,energy resources depletion: non-renewable,0.4958790845163334
 recipe,2040,ICEV-p,use,energy resources depletion: non-renewable,0.06324587177198453
-recipe,2040,ICEV-p,production,eutrophication: freshwater,4.47357863562185
+recipe,2040,ICEV-p,production,eutrophication: freshwater,4.472579982922164
+recipe,2040,ICEV-p,eol,eutrophication: freshwater,0.0009986526996859733
 recipe,2040,ICEV-p,use,eutrophication: freshwater,3.791917755103279e-06
-recipe,2040,ICEV-p,production,eutrophication: marine,0.8537407065249992
+recipe,2040,ICEV-p,production,eutrophication: marine,0.8525586782484336
+recipe,2040,ICEV-p,eol,eutrophication: marine,0.0011820282765657134
 recipe,2040,ICEV-p,use,eutrophication: marine,7.4276188818663724e-06
-recipe,2040,ICEV-p,production,human toxicity: carcinogenic,5507.663736831556
+recipe,2040,ICEV-p,production,human toxicity: carcinogenic,5507.062012097382
+recipe,2040,ICEV-p,eol,human toxicity: carcinogenic,0.6017247341739578
 recipe,2040,ICEV-p,use,human toxicity: carcinogenic,0.0043933414524589785
-recipe,2040,ICEV-p,production,human toxicity: non-carcinogenic,48048.52535606481
+recipe,2040,ICEV-p,production,human toxicity: non-carcinogenic,48036.53826671638
+recipe,2040,ICEV-p,eol,human toxicity: non-carcinogenic,11.987089348430493
 recipe,2040,ICEV-p,use,human toxicity: non-carcinogenic,0.061290476622984924
-recipe,2040,ICEV-p,production,ionising radiation,353.44735461377735
+recipe,2040,ICEV-p,production,ionising radiation,353.23627524632445
+recipe,2040,ICEV-p,eol,ionising radiation,0.21107936745288333
 recipe,2040,ICEV-p,use,ionising radiation,0.0015222928431480503
-recipe,2040,ICEV-p,production,land use,318.77315364032404
+recipe,2040,ICEV-p,production,land use,318.62674975711093
+recipe,2040,ICEV-p,eol,land use,0.14640388321313005
 recipe,2040,ICEV-p,use,land use,0.007903626875837514
-recipe,2040,ICEV-p,production,material resources: metals/minerals,390.58874592136414
+recipe,2040,ICEV-p,production,material resources: metals/minerals,390.34418603871666
+recipe,2040,ICEV-p,eol,material resources: metals/minerals,0.24455988264748652
 recipe,2040,ICEV-p,use,material resources: metals/minerals,0.000996914406532452
-recipe,2040,ICEV-p,production,ozone depletion,0.003892489330593972
+recipe,2040,ICEV-p,production,ozone depletion,0.003890401210689402
+recipe,2040,ICEV-p,eol,ozone depletion,2.0881199045700783e-06
 recipe,2040,ICEV-p,use,ozone depletion,7.36285048963398e-07
-recipe,2040,ICEV-p,production,particulate matter formation,13.166155412957814
+recipe,2040,ICEV-p,production,particulate matter formation,13.158721051504884
+recipe,2040,ICEV-p,eol,particulate matter formation,0.007434361452930068
 recipe,2040,ICEV-p,use,particulate matter formation,9.940869690570947e-05
-recipe,2040,ICEV-p,production,photochemical oxidant formation: human health,17.8070908555513
+recipe,2040,ICEV-p,production,photochemical oxidant formation: human health,17.801347814567777
+recipe,2040,ICEV-p,eol,photochemical oxidant formation: human health,0.005743040983523796
 recipe,2040,ICEV-p,use,photochemical oxidant formation: human health,0.00027366197336646384
-recipe,2040,ICEV-p,production,photochemical oxidant formation: terrestrial ecosystems,19.581426475802584
+recipe,2040,ICEV-p,production,photochemical oxidant formation: terrestrial ecosystems,19.575472410323698
+recipe,2040,ICEV-p,eol,photochemical oxidant formation: terrestrial ecosystems,0.0059540654788853295
 recipe,2040,ICEV-p,use,photochemical oxidant formation: terrestrial ecosystems,0.00032913289448703706
-recipe,2040,ICEV-p,production,water use,82.23503115636464
+recipe,2040,ICEV-p,production,water use,82.18445861543918
+recipe,2040,ICEV-p,eol,water use,0.050572540925461054
 recipe,2040,ICEV-p,use,water use,0.0003252774434384329
-recipe,2040,ICEV-p,production,energy resources: non-renewable,90734.33119251751
+recipe,2040,ICEV-p,production,energy resources: non-renewable,90707.33827959011
+recipe,2040,ICEV-p,eol,energy resources: non-renewable,26.9929129273943
 recipe,2040,ICEV-p,use,energy resources: non-renewable,2.9467567658436646
-recipe,2040,ICEV-p,production,energy resources: renewable,52040.25319111632
+recipe,2040,ICEV-p,production,energy resources: renewable,52007.06631697908
+recipe,2040,ICEV-p,eol,energy resources: renewable,33.18687413723547
 recipe,2040,ICEV-p,use,energy resources: renewable,0.3042943660999694
-recipe,2040,ICEV-p,production,total,142774.5843836338
+recipe,2040,ICEV-p,production,total,142714.40459656916
+recipe,2040,ICEV-p,eol,total,60.17978706462976
 recipe,2040,ICEV-p,use,total,3.251051131943632
 recipe,2040,ICEV-p,production,Human noise impacts,0.0
+recipe,2040,ICEV-p,eol,Human noise impacts,0.0
 recipe,2040,ICEV-p,use,Human noise impacts,24776.846433011815
 recipe,2040,ICEV-p,Steel,climate change,754.3672895352653
 recipe,2040,ICEV-p,Steel,acidification: terrestrial,1.702988262426058
@@ -1235,51 +1373,74 @@ recipe,2040,ICEV-p,Graphite,photochemical oxidant formation: terrestrial ecosyst
 recipe,2040,ICEV-p,Graphite,water use,0.04508689873335178
 recipe,2040,ICEV-p,Graphite,energy resources: non-renewable,91.24800230216451
 recipe,2040,ICEV-p,Graphite,energy resources: renewable,45.21151444225456
-recipe,2050,BEV,production,climate change,7927.533988697937
+recipe,2050,BEV,production,climate change,7774.125652437479
+recipe,2050,BEV,eol,climate change,153.40833626045765
 recipe,2050,BEV,use,climate change,0.03260866701770669
-recipe,2050,BEV,production,climate change w bio,7920.756304052143
+recipe,2050,BEV,production,climate change w bio,7757.452438794936
+recipe,2050,BEV,eol,climate change w bio,163.30386525720698
 recipe,2050,BEV,use,climate change w bio,0.03234293277774308
-recipe,2050,BEV,production,acidification: terrestrial,75.1929029768745
+recipe,2050,BEV,production,acidification: terrestrial,73.88445258867597
+recipe,2050,BEV,eol,acidification: terrestrial,1.3084503881985412
 recipe,2050,BEV,use,acidification: terrestrial,0.00012613494797177722
-recipe,2050,BEV,production,ecotoxicity: freshwater,7251.72875459236
+recipe,2050,BEV,production,ecotoxicity: freshwater,7213.410022345
+recipe,2050,BEV,eol,ecotoxicity: freshwater,38.31873224736019
 recipe,2050,BEV,use,ecotoxicity: freshwater,0.010428313148548002
-recipe,2050,BEV,production,ecotoxicity: marine,9349.77183695044
+recipe,2050,BEV,production,ecotoxicity: marine,9299.856166934112
+recipe,2050,BEV,eol,ecotoxicity: marine,49.91567001632778
 recipe,2050,BEV,use,ecotoxicity: marine,0.013414474145495667
-recipe,2050,BEV,production,ecotoxicity: terrestrial,184562.08307659475
+recipe,2050,BEV,production,ecotoxicity: terrestrial,183088.9406186457
+recipe,2050,BEV,eol,ecotoxicity: terrestrial,1473.1424579490415
 recipe,2050,BEV,use,ecotoxicity: terrestrial,1.2025145158554431
-recipe,2050,BEV,production,energy resources depletion: non-renewable,2225.3426135279
+recipe,2050,BEV,production,energy resources depletion: non-renewable,2200.5626023936347
+recipe,2050,BEV,eol,energy resources depletion: non-renewable,24.78001113426534
 recipe,2050,BEV,use,energy resources depletion: non-renewable,0.014698819581602057
-recipe,2050,BEV,production,eutrophication: freshwater,7.890422914466547
+recipe,2050,BEV,production,eutrophication: freshwater,7.843053108844674
+recipe,2050,BEV,eol,eutrophication: freshwater,0.047369805621873345
 recipe,2050,BEV,use,eutrophication: freshwater,9.427468171018056e-06
-recipe,2050,BEV,production,eutrophication: marine,1.2265573038440511
+recipe,2050,BEV,production,eutrophication: marine,1.136622613968125
+recipe,2050,BEV,eol,eutrophication: marine,0.08993468987592612
 recipe,2050,BEV,use,eutrophication: marine,3.069651137794907e-06
-recipe,2050,BEV,production,human toxicity: carcinogenic,6505.322873210262
+recipe,2050,BEV,production,human toxicity: carcinogenic,6467.2523343694875
+recipe,2050,BEV,eol,human toxicity: carcinogenic,38.070538840773764
 recipe,2050,BEV,use,human toxicity: carcinogenic,0.004894682184180522
-recipe,2050,BEV,production,human toxicity: non-carcinogenic,98041.46174484845
+recipe,2050,BEV,production,human toxicity: non-carcinogenic,97294.20611865571
+recipe,2050,BEV,eol,human toxicity: non-carcinogenic,747.2556261927422
 recipe,2050,BEV,use,human toxicity: non-carcinogenic,0.12467394226411277
-recipe,2050,BEV,production,ionising radiation,537.693676144532
+recipe,2050,BEV,production,ionising radiation,527.6894033692865
+recipe,2050,BEV,eol,ionising radiation,10.00427277524543
 recipe,2050,BEV,use,ionising radiation,0.020370560406964867
-recipe,2050,BEV,production,land use,509.709551586766
+recipe,2050,BEV,production,land use,501.39724610213597
+recipe,2050,BEV,eol,land use,8.312305484630038
 recipe,2050,BEV,use,land use,0.007404574088464267
-recipe,2050,BEV,production,material resources: metals/minerals,1175.211632722296
+recipe,2050,BEV,production,material resources: metals/minerals,1156.2428404659988
+recipe,2050,BEV,eol,material resources: metals/minerals,18.96879225629711
 recipe,2050,BEV,use,material resources: metals/minerals,0.0011834007847810399
-recipe,2050,BEV,production,ozone depletion,0.005172644250485541
+recipe,2050,BEV,production,ozone depletion,0.005073852103568534
+recipe,2050,BEV,eol,ozone depletion,9.879214691700678e-05
 recipe,2050,BEV,use,ozone depletion,1.6840694188632742e-08
-recipe,2050,BEV,production,particulate matter formation,25.89700175964339
+recipe,2050,BEV,production,particulate matter formation,25.361026379419243
+recipe,2050,BEV,eol,particulate matter formation,0.5359753802241487
 recipe,2050,BEV,use,particulate matter formation,5.620641765327912e-05
-recipe,2050,BEV,production,photochemical oxidant formation: human health,24.55285549297255
+recipe,2050,BEV,production,photochemical oxidant formation: human health,24.220400333970048
+recipe,2050,BEV,eol,photochemical oxidant formation: human health,0.33245515900250133
 recipe,2050,BEV,use,photochemical oxidant formation: human health,0.00011400501286118144
-recipe,2050,BEV,production,photochemical oxidant formation: terrestrial ecosystems,26.689001940696496
+recipe,2050,BEV,production,photochemical oxidant formation: terrestrial ecosystems,26.343499697223233
+recipe,2050,BEV,eol,photochemical oxidant formation: terrestrial ecosystems,0.3455022434732619
 recipe,2050,BEV,use,photochemical oxidant formation: terrestrial ecosystems,0.00012662898234540228
-recipe,2050,BEV,production,water use,238.44140115694972
+recipe,2050,BEV,production,water use,234.8101554198929
+recipe,2050,BEV,eol,water use,3.6312457370568185
 recipe,2050,BEV,use,water use,0.000428821942779272
-recipe,2050,BEV,production,energy resources: non-renewable,113590.62646262077
+recipe,2050,BEV,production,energy resources: non-renewable,112244.99001643014
+recipe,2050,BEV,eol,energy resources: non-renewable,1345.6364461906367
 recipe,2050,BEV,use,energy resources: non-renewable,1.0751521188052016
-recipe,2050,BEV,production,energy resources: renewable,110717.54159146786
+recipe,2050,BEV,production,energy resources: renewable,107736.35397571106
+recipe,2050,BEV,eol,energy resources: renewable,2981.1876157568067
 recipe,2050,BEV,use,energy resources: renewable,0.8658668687375453
-recipe,2050,BEV,production,total,224308.16805408872
+recipe,2050,BEV,production,total,219981.34399214128
+recipe,2050,BEV,eol,total,4326.824061947444
 recipe,2050,BEV,use,total,1.9410189875427462
 recipe,2050,BEV,production,Human noise impacts,0.0
+recipe,2050,BEV,eol,Human noise impacts,0.0
 recipe,2050,BEV,use,Human noise impacts,6753.585874882992
 recipe,2050,BEV,Steel,climate change,696.0202578842399
 recipe,2050,BEV,Steel,acidification: terrestrial,1.5542969280315058
@@ -1441,51 +1602,74 @@ recipe,2050,BEV,Graphite,photochemical oxidant formation: terrestrial ecosystems
 recipe,2050,BEV,Graphite,water use,3.244694709412647
 recipe,2050,BEV,Graphite,energy resources: non-renewable,6153.400710951232
 recipe,2050,BEV,Graphite,energy resources: renewable,4213.272033118136
-recipe,2050,ICEV-p,production,climate change,5789.618195517345
+recipe,2050,ICEV-p,production,climate change,5786.735511617897
+recipe,2050,ICEV-p,eol,climate change,2.882683899448084
 recipe,2050,ICEV-p,use,climate change,0.20353461944064072
-recipe,2050,ICEV-p,production,climate change w bio,5756.479209698215
+recipe,2050,ICEV-p,production,climate change w bio,5753.48269425362
+recipe,2050,ICEV-p,eol,climate change w bio,2.9965154445944107
 recipe,2050,ICEV-p,use,climate change w bio,0.2027496573018915
-recipe,2050,ICEV-p,production,acidification: terrestrial,31.1802405765742
+recipe,2050,ICEV-p,production,acidification: terrestrial,31.162825944244457
+recipe,2050,ICEV-p,eol,acidification: terrestrial,0.0174146323297438
 recipe,2050,ICEV-p,use,acidification: terrestrial,0.00029081123367716896
-recipe,2050,ICEV-p,production,ecotoxicity: freshwater,4342.7880540320175
+recipe,2050,ICEV-p,production,ecotoxicity: freshwater,4341.718098453858
+recipe,2050,ICEV-p,eol,ecotoxicity: freshwater,1.0699555781592311
 recipe,2050,ICEV-p,use,ecotoxicity: freshwater,0.0023861923417487635
-recipe,2050,ICEV-p,production,ecotoxicity: marine,5621.502816450741
+recipe,2050,ICEV-p,production,ecotoxicity: marine,5620.099694198024
+recipe,2050,ICEV-p,eol,ecotoxicity: marine,1.4031222527175773
 recipe,2050,ICEV-p,use,ecotoxicity: marine,0.0036777407374846624
-recipe,2050,ICEV-p,production,ecotoxicity: terrestrial,56680.02318725136
+recipe,2050,ICEV-p,production,ecotoxicity: terrestrial,56660.87289224827
+recipe,2050,ICEV-p,eol,ecotoxicity: terrestrial,19.150295003088196
 recipe,2050,ICEV-p,use,ecotoxicity: terrestrial,1.1708934209163968
-recipe,2050,ICEV-p,production,energy resources depletion: non-renewable,1566.4457778450626
+recipe,2050,ICEV-p,production,energy resources depletion: non-renewable,1566.1014342127492
+recipe,2050,ICEV-p,eol,energy resources depletion: non-renewable,0.34434363231341486
 recipe,2050,ICEV-p,use,energy resources depletion: non-renewable,0.06321860127142133
-recipe,2050,ICEV-p,production,eutrophication: freshwater,3.838500330206816
+recipe,2050,ICEV-p,production,eutrophication: freshwater,3.8378758369646664
+recipe,2050,ICEV-p,eol,eutrophication: freshwater,0.000624493242149458
 recipe,2050,ICEV-p,use,eutrophication: freshwater,3.1815810385257434e-06
-recipe,2050,ICEV-p,production,eutrophication: marine,0.8366348466270663
+recipe,2050,ICEV-p,production,eutrophication: marine,0.8354788191748491
+recipe,2050,ICEV-p,eol,eutrophication: marine,0.0011560274522172368
 recipe,2050,ICEV-p,use,eutrophication: marine,7.390782314107854e-06
-recipe,2050,ICEV-p,production,human toxicity: carcinogenic,5407.4532785070805
+recipe,2050,ICEV-p,production,human toxicity: carcinogenic,5406.903906569731
+recipe,2050,ICEV-p,eol,human toxicity: carcinogenic,0.5493719373496176
 recipe,2050,ICEV-p,use,human toxicity: carcinogenic,0.004331616912205391
-recipe,2050,ICEV-p,production,human toxicity: non-carcinogenic,45594.91577581961
+recipe,2050,ICEV-p,production,human toxicity: non-carcinogenic,45583.626023429504
+recipe,2050,ICEV-p,eol,human toxicity: non-carcinogenic,11.289752390101324
 recipe,2050,ICEV-p,use,human toxicity: non-carcinogenic,0.059643119514131426
-recipe,2050,ICEV-p,production,ionising radiation,243.21874158047515
+recipe,2050,ICEV-p,production,ionising radiation,243.09182192977607
+recipe,2050,ICEV-p,eol,ionising radiation,0.12691965069906963
 recipe,2050,ICEV-p,use,ionising radiation,0.0005826774151326474
-recipe,2050,ICEV-p,production,land use,308.79119507033533
+recipe,2050,ICEV-p,production,land use,308.6489791969451
+recipe,2050,ICEV-p,eol,land use,0.1422158733902118
 recipe,2050,ICEV-p,use,land use,0.007867169279767742
-recipe,2050,ICEV-p,production,material resources: metals/minerals,387.1164950627562
+recipe,2050,ICEV-p,production,material resources: metals/minerals,386.87074815294557
+recipe,2050,ICEV-p,eol,material resources: metals/minerals,0.24574690981065037
 recipe,2050,ICEV-p,use,material resources: metals/minerals,0.0010056294389721395
-recipe,2050,ICEV-p,production,ozone depletion,0.0036189490323149656
+recipe,2050,ICEV-p,production,ozone depletion,0.0036170531793132603
+recipe,2050,ICEV-p,eol,ozone depletion,1.8958530017052684e-06
 recipe,2050,ICEV-p,use,ozone depletion,7.350301436239536e-07
-recipe,2050,ICEV-p,production,particulate matter formation,12.151732851299883
+recipe,2050,ICEV-p,production,particulate matter formation,12.144739281506588
+recipe,2050,ICEV-p,eol,particulate matter formation,0.006993569793295193
 recipe,2050,ICEV-p,use,particulate matter formation,9.78068255211185e-05
-recipe,2050,ICEV-p,production,photochemical oxidant formation: human health,15.97627629834727
+recipe,2050,ICEV-p,production,photochemical oxidant formation: human health,15.971423144560365
+recipe,2050,ICEV-p,eol,photochemical oxidant formation: human health,0.004853153786905805
 recipe,2050,ICEV-p,use,photochemical oxidant formation: human health,0.0002692699410729394
-recipe,2050,ICEV-p,production,photochemical oxidant formation: terrestrial ecosystems,17.725518959398723
+recipe,2050,ICEV-p,production,photochemical oxidant formation: terrestrial ecosystems,17.720477246584043
+recipe,2050,ICEV-p,eol,photochemical oxidant formation: terrestrial ecosystems,0.005041712814680668
 recipe,2050,ICEV-p,use,photochemical oxidant formation: terrestrial ecosystems,0.000324558291906446
-recipe,2050,ICEV-p,production,water use,77.00366103212315
+recipe,2050,ICEV-p,production,water use,76.95648201523743
+recipe,2050,ICEV-p,eol,water use,0.04717901688572631
 recipe,2050,ICEV-p,use,water use,0.00030630849143210425
-recipe,2050,ICEV-p,production,energy resources: non-renewable,77398.77125323539
+recipe,2050,ICEV-p,production,energy resources: non-renewable,77380.30356527992
+recipe,2050,ICEV-p,eol,energy resources: non-renewable,18.467687955473195
 recipe,2050,ICEV-p,use,energy resources: non-renewable,2.9295266620240725
-recipe,2050,ICEV-p,production,energy resources: renewable,66364.49988560601
+recipe,2050,ICEV-p,production,energy resources: renewable,66325.91841160723
+recipe,2050,ICEV-p,eol,energy resources: renewable,38.58147399878864
 recipe,2050,ICEV-p,use,energy resources: renewable,0.346744533650556
-recipe,2050,ICEV-p,production,total,143763.27113884143
+recipe,2050,ICEV-p,production,total,143706.22197688717
+recipe,2050,ICEV-p,eol,total,57.049161954261834
 recipe,2050,ICEV-p,use,total,3.276271195674623
 recipe,2050,ICEV-p,production,Human noise impacts,0.0
+recipe,2050,ICEV-p,eol,Human noise impacts,0.0
 recipe,2050,ICEV-p,use,Human noise impacts,24776.846433011815
 recipe,2050,ICEV-p,Steel,climate change,694.4476149855192
 recipe,2050,ICEV-p,Steel,acidification: terrestrial,1.5507929807646794

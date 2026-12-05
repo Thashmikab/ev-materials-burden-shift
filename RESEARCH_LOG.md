@@ -944,7 +944,56 @@ Feature: in 2043-44 the FES stock plateaus, so registrations drop from
 stock path, not of the model.
 
 Copper demand of all new UK cars peaks at about 280 kt in 2035. The
-GSSE-2050 recycled share covers about 21% of it then. Copper recovered
+GSSE-2050 recycled-content share is 27% then (about 76 of 278 kt;
+denominator = copper in all new UK cars, BEV and petrol). [Corrected
+from 21% in round 13.] Copper recovered
 from UK car retirements overtakes new-car demand around 2046 (closed
 market).
 
+
+
+## Round 13 — ChatGPT review of D15 fleet results, and fixes (2026-12-05)
+
+ChatGPT agreed with: BEV-only lever scope as main case (both fleets as
+sensitivity); a qualified annual-crossover claim; replacing Fig 5 with the
+fleet figures and moving the static lever bars to the SI. It required
+(A) EoL in the retirement year, (B) a cohort-consistent window, (C) the
+one-for-one equivalence stated, (D) the production split described as a
+split of the production difference, (E) recycled-content share kept
+distinct from physical supply with its denominator, (F) similar % across
+pathways described as relative only, (G) the 2043 dip described as a
+deployment effect.
+
+Fixes (Claude):
+- fleet_factors.py: EoL block per car = waste outputs of the car activity
+  ("market for used ..." : used Li-ion battery, used powertrain) x their
+  cumulative impact; subtracted from production. BEV EoL about 0.41 t CO2e
+  per car (2020), 0.29 t (2030). ICEV about 0.
+- fleet_net.py: Net = N dP + V dU + R dE; V and R from cohorts registered
+  2024+ only (pre-2024 BEVs excluded for production and use).
+- Copper share corrected to 27% (A above, log line under fleet results).
+- Paper: Methods 2.7 Dynamic fleet accounting (Eq. 5); Results 3.5 Net
+  impact of the UK BEV fleet (Fig 5 cumulative) and 3.6 Levers in the fleet
+  (Fig 6); old lever figure -> Supplementary Fig. S1; abstract, highlight 5,
+  discussion 4.x lever paragraphs and conclusions updated. Points C-G
+  written into the text.
+
+Corrected results, Holistic Transition, ReCiPe, REF, 2024-2050 cumulative:
+climate -1.02 Gt CO2e (pathways -0.84 to -1.05); non-cancer tox +3.29 Gt
+1,4-DCB; acidification +1.26 Mt SO2e (1.26-1.42); FW eutrophication
++0.28 Mt P; water +9.3 bn m3; metals +42 Mt Cu-eq. Annual climate net
+positive 2024-25, benefit from 2026. Acidification annual peak 94 kt in
+2034. Acidification carriers (% of net): Cu 62, Ni 17, Al 9, other
+materials 43 (graphite 39), other production + EoL 60, use -89.
+Levers (BEV-only): acid L1 -19%, L1+L2k2 -35%; PM -16/-31; non-cancer
+tox -7/-16; FW eutroph -8/-17; FW ecotox -2/-13; climate benefit +1%.
+Pathways 34-35% (acid) and 16-17% (tox) with both levers. Declining
+mileage within 1 point; both fleets: acid -9/-19, tox -4/-10.
+L1+L2k2 annual acidification below the petrol line from 2043 (qualified in
+text). UK recovered Cu exceeds new-car demand from 2047 (was ~2046).
+Note: EF PM lever shows -44% only because the EF PM net is near zero
+(use phase cancels production); not reported as a percentage.
+
+Open for ChatGPT round 14: check the new Methods 2.7 and Results 3.5-3.6
+wording; graphite carries 39% of net acidification as production
+difference, which deserves a sentence in the discussion.

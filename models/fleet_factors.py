@@ -2,7 +2,9 @@
 
 For each car (BEV, ICEV-p), model year (2020, 2030, 2040, 2050) and LCIA method:
   production per car = cumulative impact of one unit of "car, <PT>, Medium"
-                       (vehicle and battery manufacture, as carculator models them)
+                       minus its end-of-life block (vehicle and battery manufacture)
+  end of life per car = waste outputs of the car activity (used Li-ion battery,
+                       used powertrain), booked in the retirement year
   use per km         = total impact per vkm - production per car x (car units per vkm)
                        (energy chain, direct emissions, road, maintenance, end of life)
 Material production per car is taken from the traced material impacts per vkm
@@ -47,8 +49,15 @@ def factors(year, method):
         total = B @ x
         prod_car = M[:, jc]
         use_km = total - prod_car * units
+        # end-of-life: waste outputs of the car activity (used battery, used powertrain)
+        col = A[:, jc].toarray().ravel()
+        eol_car = np.zeros(len(cats))
+        for k in np.nonzero(col)[0]:
+            if k != jc and col[k] > 0 and names[k][0].startswith("market for used"):
+                eol_car += -col[k] * M[:, k]
         for c, cat in enumerate(cats):
-            rows.append((method, year, pt, "production", cat, prod_car[c]))
+            rows.append((method, year, pt, "production", cat, prod_car[c] - eol_car[c]))
+            rows.append((method, year, pt, "eol", cat, eol_car[c]))
             rows.append((method, year, pt, "use", cat, use_km[c]))
         wb = bev_wb if pt == "BEV" else ib_wb
         for m in MATS:

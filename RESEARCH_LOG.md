@@ -892,3 +892,59 @@ paper to be written by both of us.
   repository link, the title, and the generative-AI declaration
   wording.
 
+5 Dec \[Claude\]: D15 built. New files: models/fleet_factors.py and
+models/fleet_net.py, results/fleet_factors_*.csv and fleet_net_*.csv,
+and figures fig_fleet_cumulative.png and fig_fleet_levers.png.
+
+Per-car factors (ReCiPe climate change):
+- Production: BEV 18.0 / 12.3 / 9.5 / 7.9 t CO2-eq (2020/30/40/50);
+  petrol 11.3 / 8.8 / 6.9 / 5.8 t.
+- Use: BEV 0.079 / 0.040 / 0.033 / 0.033 kg/km; petrol 0.26 / 0.22 /
+  0.20 / 0.20 kg/km.
+
+Fleet net impact, Holistic Transition, ReCiPe, reference supply,
+cumulative 2024-2050:
+- climate -1.03 Gt CO2-eq (benefit);
+- non-cancer toxicity +3.3 Mt 1,4-DCB-eq;
+- acidification +1.29 Mt SO2-eq;
+- freshwater eutrophication +0.29 Mt P-eq;
+- water +9.4 billion m3;
+- metals/minerals +42.7 Mt Cu-eq.
+Every burden category is above the petrol counterfactual in every year.
+The annual burden peaks in 2034-2036 with the FES registration peak.
+FB is lower to the 2040s, and all pathways are similar by 2050.
+
+Acidification, carriers of the cumulative net: Cu +60%, Ni +16%,
+Al +9%, other production +62%, use phase -89% (the BEV causes less per
+km).
+
+Levers, applied to the BEV fleet only, petrol counterfactual at the
+reference supply (cumulative, HT, ReCiPe):
+- acidification: L1 -18%, L1+L2k2 -34%;
+- PM: -16% / -30%;
+- non-cancer toxicity: -7% / -16%;
+- freshwater eutrophication: -8% / -16%;
+- freshwater ecotoxicity: -2% / -13%;
+- climate benefit: +1.2% / +1.3%.
+The same in all four pathways (within about 1 point).
+With the levers, annual acidification falls below the petrol
+counterfactual from 2043.
+EF: effects are about 0-6% because only Al has EF lever factors
+(copper is ReCiPe only, provisional).
+
+Sensitivities:
+- age-declining mileage (15,000 exp(-0.05 a)) changes the lever
+  effects by at most about 1 point;
+- applying the levers to the petrol counterfactual as well roughly
+  halves them (acidification -9% / -19%; non-cancer toxicity
+  -4% / -10%).
+
+Feature: in 2043-44 the FES stock plateaus, so registrations drop from
+2.1M to 1.6M and the annual curves dip. This is a property of the FES
+stock path, not of the model.
+
+Copper demand of all new UK cars peaks at about 280 kt in 2035. The
+GSSE-2050 recycled share covers about 21% of it then. Copper recovered
+from UK car retirements overtakes new-car demand around 2046 (closed
+market).
+
